@@ -1,0 +1,141 @@
+/* codex-layout.css (cx3: plates column | wider lore | Particulars; cx7: on every Index article, Dossier host when no Lore, differing Description kept visible): the opt-in "Codex" article layout (body.article.art-codex), built
+   by codex-layout.js. Only while html.cx-on (never in edit mode): hides the originals that the
+   generated copies stand in for, widens Plates + Lore past the reading column, and styles the
+   plates row, ornament headings, drop cap and sticky side box. Hero, title and Dossier untouched. */
+html.cx-on body.art-codex #description,
+html.cx-on body.art-codex #lore > blockquote.art-quote,
+html.cx-on body.art-codex #lore > ul.art-facts,
+html.cx-on body.art-codex #related,
+html.cx-on.cx-dos body.art-codex #dossier > blockquote.art-quote,
+html.cx-on.cx-dos body.art-codex #dossier > ul.art-facts { display: none !important; }
+
+/* Wider band for Plates + Lore, centred on the reading column (same centre, rail or not). */
+html.cx-on body.art-codex { --cx-w: min(1320px, calc(100vw - 48px)); }
+@media (min-width: 801px) {
+  html.cx-on.cats-rail-pinned body.art-codex,
+  html.cx-on body.art-codex.art-index-open { --cx-w: min(1320px, calc(100vw - var(--rail-w, 220px) - 48px)); }
+  html.cx-on body.art-codex #lore,
+  html.cx-on.cx-dos body.art-codex #dossier { width: var(--cx-w); margin-left: calc((100% - var(--cx-w)) / 2); box-sizing: border-box; }
+}
+
+/* Ornament headings: small caps between hairlines, gold diamonds. */
+html.cx-on body.art-codex .cx-orn,
+html.cx-on body.art-codex #lore > h2,
+html.cx-on.cx-dos body.art-codex #dossier > h2 {
+  display: flex; align-items: center; gap: 18px; margin: 0 0 34px; padding: 0; border: 0;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, serif; font-weight: 400;
+  font-size: calc(17px * var(--fs, 1.5094)); line-height: 1; letter-spacing: .08em;
+  font-variant: small-caps; text-transform: lowercase; color: #efe8dc;
+}
+html.cx-on body.art-codex #lore > h2,
+html.cx-on.cx-dos body.art-codex #dossier > h2 { grid-column: 1 / -1; justify-content: center; }
+html.cx-on body.art-codex .cx-orn i,
+html.cx-on body.art-codex #lore > h2::before,
+html.cx-on body.art-codex #lore > h2::after,
+html.cx-on.cx-dos body.art-codex #dossier > h2::before,
+html.cx-on.cx-dos body.art-codex #dossier > h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(243,238,230,.22)); }
+html.cx-on body.art-codex .cx-orn i:last-child,
+html.cx-on body.art-codex #lore > h2::after,
+html.cx-on.cx-dos body.art-codex #dossier > h2::after { background: linear-gradient(90deg, rgba(243,238,230,.22), transparent); }
+html.cx-on body.art-codex .cx-orn span { display: flex; align-items: center; gap: 18px; }
+html.cx-on body.art-codex .cx-orn span::before,
+html.cx-on body.art-codex .cx-orn span::after { content: ""; width: 6px; height: 6px; border: 1px solid #cdb48a; transform: rotate(45deg); }
+
+/* Plates (cx3): small framed thumbnails, tiny captions. Desktop: a slim sticky column left of
+   the lore text. Phone: a compact snap row above the lore. Tap = fade the hero to that art. */
+body.article .art-body .cx-plates h3 { margin: 0 0 12px; font: 500 10px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .3em; text-transform: uppercase; color: #8f887c; }
+.cx-row { display: flex; gap: 14px; outline: none; }
+.cx-row.cx-drag { scroll-snap-type: none; scroll-behavior: auto; cursor: grabbing; user-select: none; }
+.cx-row > figure.cx-plate {
+  margin: 0 !important; cursor: pointer; box-sizing: border-box; padding: 4px;
+  border: 1px solid rgba(243,238,230,.12); background: linear-gradient(#0d0d0c, #0a0a09); transition: border-color .4s ease;
+}
+.cx-row > figure.cx-plate.on { border-color: rgba(205,180,138,.6); }
+.cx-row > figure.cx-plate:hover { border-color: rgba(243,238,230,.28); }
+.cx-row > figure.cx-plate.on:hover { border-color: rgba(205,180,138,.8); }
+.cx-pic { display: block; aspect-ratio: 3 / 2; background-size: cover; background-position: center 30%; opacity: .6; transition: opacity .4s ease; }
+.cx-plate.on .cx-pic, .cx-plate:hover .cx-pic { opacity: 1; }
+body.article .art-body .cx-plate figcaption { display: block; padding: 6px 2px 1px; margin: 0; text-align: left; line-height: 1.3; }
+.cx-cap { display: block; font: italic 12.5px/1.3 "Iowan Old Style", "Palatino Linotype", Palatino, serif; color: #a39c90; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cx-no { display: block; margin-top: 2px; font: 500 8.5px "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .28em; text-transform: uppercase; color: #cdb48a; }
+@media (min-width: 801px) {
+  .cx-row { flex-direction: column; max-height: calc(100vh - 150px); overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain; }
+  .cx-row::-webkit-scrollbar { display: none; }
+}
+@media (max-width: 800px) {
+  .cx-plates { margin: 0 0 34px; }
+  .cx-row {
+    overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch; scrollbar-width: none; margin: 0 -12px; padding: 0 12px 4px; scroll-padding: 0 12px; gap: 10px;
+  }
+  .cx-row::-webkit-scrollbar { display: none; }
+  .cx-row > figure.cx-plate { flex: 0 0 42%; scroll-snap-align: start; }
+}
+
+/* Lore + sticky side box. */
+@media (min-width: 801px) {
+  /* cx3: plates | lore text | Particulars. */
+  html.cx-on body.art-codex #lore,
+  html.cx-on.cx-dos body.art-codex #dossier { display: grid; grid-template-columns: 96px minmax(0, 820px) 300px; column-gap: 36px; justify-content: center; align-items: start; }
+  html.cx-on body.art-codex #lore > *,
+  html.cx-on.cx-dos body.art-codex #dossier > * { grid-column: 2; }
+  html.cx-on body.art-codex #lore > .cx-plates,
+  html.cx-on.cx-dos body.art-codex #dossier > .cx-plates { grid-column: 1; grid-row: 2 / span 200; position: sticky; top: 96px; align-self: start; margin: 0; }
+  html.cx-on body.art-codex #lore > .cx-side,
+  html.cx-on.cx-dos body.art-codex #dossier > .cx-side { grid-column: 3; grid-row: 2 / span 200; position: sticky; top: 96px; align-self: start; }
+}
+html.cx-on body.art-codex #lore > p.art-life:first-of-type::first-letter,
+html.cx-on.cx-dos body.art-codex #dossier > p.art-life:first-of-type::first-letter {
+  float: left; font-size: 4.1em; line-height: .8; padding: .08em .12em 0 0; color: #cdb48a;
+}
+.cx-side { border: 1px solid rgba(243,238,230,.12); background: rgba(6,6,6,.82); padding: 26px 24px; font-family: "Iowan Old Style", "Palatino Linotype", Palatino, serif; box-sizing: border-box; }
+body.article .art-body .cx-side h3, body.article .art-body .cx-links h4 { margin: 0 0 14px; font: 500 10.5px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .3em; text-transform: uppercase; color: #b7b0a4; text-align: center; }
+body.article .art-body .cx-links h4 { text-align: left; margin-bottom: 8px; }
+.cx-facts { list-style: none; margin: 0; padding: 0; }
+.cx-facts li { padding: 10px 0; border-top: 1px solid rgba(243,238,230,.12); font-size: 16px; line-height: 1.4; color: #efe8dc; }
+.cx-quote { margin: 20px 0 0; padding: 20px 0 0; border-top: 1px solid rgba(243,238,230,.12); text-align: left; }
+.cx-quote p { margin: 0; font-style: italic; font-size: 16px; line-height: 1.55; color: #efe8dc; }
+.cx-quote cite { display: block; margin-top: 12px; font: 500 9.5px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .3em; text-transform: uppercase; color: #8f887c; font-style: normal; }
+.cx-links { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(243,238,230,.12); }
+.cx-links a { display: block; font-size: 15px; line-height: 1.5; color: #b7b0a4; padding: 2px 0; text-decoration: none; }
+.cx-links a:hover { color: #f3eee6; }
+/* cx8: a side box with only Related links (no Particulars or quote) starts without a divider. */
+.cx-side > .cx-links:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+
+/* Phone: plates row first, then the side box above the lore text. */
+@media (max-width: 800px) {
+  .cx-side { margin: 0 0 40px; }
+  html.cx-on body.art-codex #lore,
+  html.cx-on.cx-dos body.art-codex #dossier { display: flex; flex-direction: column; }
+  html.cx-on body.art-codex #lore > .cx-plates,
+  html.cx-on.cx-dos body.art-codex #dossier > .cx-plates { order: -1; }
+  .cx-links a { display: inline-block; margin-right: 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .cx-row { scroll-behavior: auto; } .cx-pic, .cx-row > figure.cx-plate { transition: none; } }
+
+/* cx7: a Description that differs from the hero epithet stays visible (codex-layout.js sets html.cx-desc). */
+html.cx-on.cx-desc body.art-codex #description { display: block !important; }
+/* cx7: a Lore whose first paragraph is empty still gets the drop cap on its first written paragraph. */
+html.cx-on body.art-codex #lore > p.art-life:first-of-type:empty + p.art-life::first-letter {
+  float: left; font-size: 4.1em; line-height: .8; padding: .08em .12em 0 0; color: #cdb48a;
+}
+
+/* cx6: edit mode (html.cx-edit) keeps the Art column beside the lore text; the text keeps its reading column (an empty column
+   of the same width on the right keeps it centred), nothing else is hidden or moved. Phone: the compact row above the lore. */
+@media (min-width: 801px) {
+  html.cx-edit body.art-codex { --cx-we: min(1000px, calc(100vw - 48px)); }
+  html.cx-edit body.art-codex #lore,
+  html.cx-edit.cx-dos body.art-codex #dossier { width: var(--cx-we); margin-left: calc((100% - var(--cx-we)) / 2); box-sizing: border-box;
+    display: grid; grid-template-columns: 96px minmax(0, 1fr) 96px; column-gap: 36px; align-items: start; }
+  html.cx-edit body.art-codex #lore > *,
+  html.cx-edit.cx-dos body.art-codex #dossier > * { grid-column: 2; }
+  html.cx-edit body.art-codex #lore > .cx-plates,
+  html.cx-edit.cx-dos body.art-codex #dossier > .cx-plates { grid-column: 1; grid-row: 2 / span 200; position: sticky; top: 96px; align-self: start; margin: 0; }
+}
+@media (max-width: 800px) {
+  html.cx-edit body.art-codex #lore,
+  html.cx-edit.cx-dos body.art-codex #dossier { display: flex; flex-direction: column; }
+  html.cx-edit body.art-codex #lore > .cx-plates,
+  html.cx-edit.cx-dos body.art-codex #dossier > .cx-plates { order: -1; }
+}
+html.cx-edit body.art-codex .cx-plates { user-select: none; }

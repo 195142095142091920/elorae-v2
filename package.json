@@ -1,0 +1,20 @@
+{
+  "name": "elorae-v2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "migrate:local": "wrangler d1 migrations apply elorae-db --local",
+    "migrate:remote": "wrangler d1 migrations apply elorae-db --remote",
+    "export:v1": "node scripts/migrate-from-v1.mjs",
+    "types": "wrangler types"
+  },
+  "dependencies": {
+    "hono": "^4.7.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

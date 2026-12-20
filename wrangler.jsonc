@@ -1,0 +1,29 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "elorae-v2",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-19",
+  "compatibility_flags": ["nodejs_compat"],
+  "routes": [
+    { "pattern": "elorae.world", "custom_domain": true },
+    { "pattern": "www.elorae.world", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "elorae-db",
+      "database_id": "ed4ce931-be69-48bc-9c3d-5dc62d731c26",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

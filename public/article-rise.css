@@ -1,0 +1,105 @@
+/* article-rise.css (ar2, Dec 8 2026): the Rise reading view on article pages. The page opens on the full-screen art (the hero is
+   already pinned); as you scroll, the text rises over it with no panel behind it, while the art darkens (a veil drawn by the hero's
+   ::before, driven by article-rise.js through --ar-veil) and the title / switcher fade out (--ar-hero). Nothing is added to the page:
+   no nodes, no classes on content. Articles with no art (hero.no-art) keep the old solid panel. The Index sidebar is untouched.
+   ar4 (D, Dec 8 2026): this is also the edit view (the classic hero + solid panel is gone): the text is edited where it is
+   read, the hero's switcher gives way to the art button + panel at the top (built by article-rise.js, same look as the
+   journals'), and the old Art strip button in the edit bar is hidden. */
+html body.article > section.art-hero:not(.no-art)::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: 0; z-index: 1; pointer-events: none;
+  background: #070707; opacity: var(--ar-veil, 0);
+}
+html body.article > section.art-hero:not(.no-art)::after { opacity: var(--ar-hero, 1); }
+html body.article > section.art-hero:not(.no-art) .art-swap { opacity: var(--ar-hero, 1); }
+/* the title: when title-travel.js has its copy on (html.tt-on) the real title stays hidden and the copy travels with the text, so
+   only one title shows; without it (no JS / reduced motion / editor rebuild) the title fades with the scroll as before */
+html:not(.tt-on) body.article > section.art-hero:not(.no-art) .art-title,
+html.tt-reduce body.article > section.art-hero:not(.no-art) .art-title { opacity: var(--ar-hero, 1); }
+html.ar-past body.article > section.art-hero:not(.no-art) .art-title,
+html.ar-past body.article > section.art-hero:not(.no-art) .art-swap { visibility: hidden !important; }
+/* the text: no solid panel; readable over the art */
+html body.article > section.art-hero:not(.no-art) ~ main.art-body {
+  border-image: none; background: transparent;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, .75), 0 0 2px rgba(0, 0, 0, .5);
+}
+
+/* ar3: an article's symbol picture sits beside its description (a figure whose picture is .art-symbol): picture left, text right on
+   desktop, stacked and centred on phones. Plain markup: <figure><img class="art-symbol"><figcaption>…</figcaption></figure>. */
+body.article .art-body figure:has(> img.art-symbol) { display: flex; align-items: center; gap: 2.2em; }
+body.article .art-body figure > img.art-symbol { width: 230px; max-width: 38%; flex: none; }
+body.article .art-body figure:has(> img.art-symbol) figcaption {
+  text-align: left; margin: 0; font: inherit; font-size: .88em; line-height: 1.7; color: #cfc6b8;
+}
+body.article .art-body .art-life + .art-quote { margin-top: 1.8em; }
+body.article .art-body ul.art-list { margin: 1.1em 0 0; padding-left: 1.3em; }
+body.article .art-body ul.art-list li + li { margin-top: .9em; }
+@media (max-width: 800px) {
+  body.article .art-body figure:has(> img.art-symbol) { flex-direction: column; gap: 1.2em; }
+  body.article .art-body figure > img.art-symbol { width: 200px; max-width: 70%; }
+}
+
+/* ar4: edit mode in the Rise view. The art button sits at the top of the page over the text column (no pill on articles);
+   its panel is the journals' (same classes and look, copied from journal-rise.css). The hero's own switcher and the edit
+   bar's Art strip button give way to it. */
+.ar-ednav, .ar-ap { display: none; }
+html.ee-editing .ar-ednav.on { display: block; position: fixed; z-index: 16; transform: translateX(-50%); }
+html.ee-editing .ar-ap { display: block; transform: translate(-50%, -4px); }
+html.ee-editing .ar-ap.on { transform: translate(-50%, 0); }
+html.ee-editing body.article > section.art-hero .art-swap,
+html.ee-editing #ee-arts-btn, html.ee-editing #ee-arts { display: none !important; }
+html.ee-editing body.article main.art-body.ee-page { outline: none !important; }
+html.ee-editing body.article main.art-body { caret-color: #e6c98d; }
+.ar-ednav .jr-apbtn { display: grid; margin-left: 0; }
+.ar-ap-star { font-size: 17px; line-height: 1; color: #cdb48a; }
+.ar-ap-star.on { color: #e6c98d; }
+.ar-ap-capl { margin: 8px 3px 0; min-height: 1.4em; max-width: 520px; font: italic 14px/1.4 "Iowan Old Style", "Palatino Linotype", Palatino, serif; color: #e8e1d6; outline: none; cursor: text; }
+.ar-ap-capl:empty::after { content: "Caption"; color: rgba(214,207,195,.45); }
+.ar-ap-capl:focus { box-shadow: 0 1px 0 rgba(230,201,141,.7); }
+.jr-apbtn { position: relative; box-sizing: border-box; height: 34px; min-width: 34px; padding: 0 9px; margin-left: 4px; place-items: center; grid-auto-flow: column; gap: 6px; border-radius: 17px; cursor: pointer;
+  color: #d8d1c5; background: rgba(7,7,7,.8); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid rgba(243,238,230,.14); font: inherit; letter-spacing: .08em; }
+.jr-apbtn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.jr-apbtn:hover, .jr-apbtn:focus-visible, .jr-apbtn[aria-expanded="true"] { color: #fff; border-color: rgba(230,201,141,.55); outline: none; }
+.jr-apn:empty { display: none; }
+.jr-ap { position: fixed; z-index: 17; left: 50%; top: calc(var(--jr-mast, 72px) + 60px); transform: translate(-50%, -4px); box-sizing: border-box; width: max-content; max-width: min(92vw, 760px); padding: 12px; border-radius: 12px;
+  background: rgba(10,10,10,.94); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border: 1px solid rgba(243,238,230,.14); box-shadow: 0 18px 60px rgba(0,0,0,.7);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #d8d1c5; opacity: 0; pointer-events: none; visibility: hidden; transition: opacity .18s, transform .18s, visibility 0s .18s; }
+.jr-ap.on { opacity: 1; pointer-events: auto; visibility: visible; transform: translate(-50%, 0); transition: opacity .18s, transform .18s; }
+.jr-ap-strip { display: flex; gap: 8px; overflow-x: auto; overscroll-behavior: contain; padding: 3px 3px 6px; scrollbar-width: thin; scrollbar-color: rgba(207,198,184,.35) transparent; }
+.jr-ap-th { position: relative; flex: none; box-sizing: border-box; width: 96px; height: 60px; padding: 0; border-radius: 6px; overflow: hidden; cursor: pointer; background: #050505; border: 1px solid rgba(243,238,230,.16); color: #d8d1c5; }
+.jr-ap-th img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; opacity: .78; transition: opacity .15s; }
+.jr-ap-th:hover img, .jr-ap-th.on img { opacity: 1; }
+.jr-ap-th.on { border-color: #c9a96a; box-shadow: 0 0 0 1px #c9a96a; }
+.jr-ap-th:focus-visible { outline: 1px solid rgba(243,238,230,.6); outline-offset: 2px; }
+.jr-ap-th.jr-drag { opacity: .4; }
+.jr-ap-th.jr-drop { box-shadow: -3px 0 0 0 #e6c98d; }
+.jr-ap-num { position: absolute; left: 5px; bottom: 3px; font-size: 10px; letter-spacing: .1em; color: #f3eee6; text-shadow: 0 1px 3px #000, 0 0 6px #000; }
+.jr-ap-add { display: grid; place-items: center; background: rgba(243,238,230,.03); border-style: dashed; }
+.jr-ap-add svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; }
+.jr-ap-add:hover, .jr-ap-add:focus-visible { color: #fff; border-color: rgba(230,201,141,.6); }
+.jr-ap-row { display: flex; align-items: center; gap: 4px; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(243,238,230,.08); }
+.jr-ap-b { box-sizing: border-box; width: 32px; height: 32px; display: grid; place-items: center; padding: 0; border-radius: 50%; background: none; border: 0; color: inherit; cursor: pointer; }
+.jr-ap-b svg { width: 8px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.jr-ap-del svg { width: 12px; height: 12px; }
+.jr-ap-b:hover, .jr-ap-b:focus-visible { color: #fff; background: rgba(243,238,230,.1); outline: none; }
+.jr-ap-del:hover, .jr-ap-del:focus-visible { color: #e8a287; }
+.jr-ap-b:disabled { opacity: .28; pointer-events: none; }
+.jr-ap-sp { flex: 1; min-width: 12px; }
+.jr-ap-cyc { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #8f8a82; }
+.jr-ap-cyc select { appearance: none; -webkit-appearance: none; background: transparent; border: 0; border-bottom: 1px solid rgba(143,138,130,.35); border-radius: 0; color: #f3eee6;
+  font: 12px/1.3 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .06em; padding: 4px 14px 4px 2px; cursor: pointer;
+  background-image: linear-gradient(45deg, transparent 50%, #8f8a82 50%), linear-gradient(135deg, #8f8a82 50%, transparent 50%); background-position: right 5px center, right 1px center; background-size: 4px 4px; background-repeat: no-repeat; }
+.jr-ap-cyc select:focus { outline: none; border-bottom-color: rgba(243,238,230,.55); }
+.jr-ap-cyc select option { background: #0b0b0b; color: #f3eee6; }
+.jr-ap-cyc select:disabled { opacity: .4; }
+@media (max-width: 800px) {
+  .jr-ap { max-width: calc(100vw - 16px); padding: 10px; }
+  .jr-ap-th { width: 80px; height: 52px; }
+}
+/* ar4: the hero stays pinned behind the text while editing too (the editor used to let it scroll away) */
+html.ee-editing body.article > section.art-hero:not(.no-art) { position: sticky !important; top: 0; }
+
+/* mt1: phone tidy (<=800px only). The title copy that travels into the text is laid out wider than a phone screen, which
+   made the whole article page ~80px wider than the screen (header nav shifted off-center, page zoomed out). Clip it sideways. */
+@media (max-width: 800px) {
+  body.article main.art-body { overflow-x: clip; }
+}

@@ -1,0 +1,2824 @@
+{
+ "_readme": "Auto-link map, built by edit/autolink.js (tools/build-autolink.js; refreshed by admin edit-mode saves). Words in 'terms' link to that article site-wide. Add a word: give one of the article's hero/Art images a Capitalised tag in the Gallery.",
+ "version": 1,
+ "articles": {
+  "abilene-castle": {
+   "n": "Abilene Castle",
+   "o": "devin"
+  },
+  "abor-rylith": {
+   "n": "Abor’rylith",
+   "o": "devin"
+  },
+  "aborog": {
+   "n": "Aborog",
+   "o": "devin"
+  },
+  "adelaire": {
+   "n": "Adelaire",
+   "o": "devin"
+  },
+  "adelbern-naba": {
+   "n": "Adelbern Naba",
+   "o": "devin"
+  },
+  "aelyn": {
+   "n": "Aelyn",
+   "o": "devin"
+  },
+  "aghor": {
+   "n": "Aghor",
+   "a": "/assets/Aghor.png"
+  },
+  "aghoras": {
+   "n": "Aghoras",
+   "o": "devin"
+  },
+  "ai-ishi": {
+   "n": "Ai Ishi",
+   "o": "devin"
+  },
+  "ajin-tatel": {
+   "n": "Ajin’tatel",
+   "o": "devin"
+  },
+  "akath": {
+   "n": "Akath",
+   "o": "devin"
+  },
+  "ala-nahri": {
+   "n": "Ala Nahri",
+   "o": "devin"
+  },
+  "alabaster-blade": {
+   "n": "Alabaster Blade",
+   "o": "devin"
+  },
+  "alananta": {
+   "n": "Alananta",
+   "o": "devin"
+  },
+  "alaric": {
+   "n": "Alaric Morn",
+   "a": "/assets/alaric-morn-2.webp"
+  },
+  "alcazar": {
+   "n": "Alcazar",
+   "o": "devin"
+  },
+  "amberhill": {
+   "n": "Amberhill",
+   "o": "devin"
+  },
+  "amora": {
+   "n": "Amora",
+   "a": "/assets/amora-2.webp"
+  },
+  "anahita": {
+   "n": "Anahita",
+   "o": "devin"
+  },
+  "andos": {
+   "n": "Andos",
+   "o": "devin"
+  },
+  "annbokar": {
+   "n": "Annbokar",
+   "o": "devin"
+  },
+  "anoram-s-trust": {
+   "n": "Anoram’s Trust",
+   "o": "devin"
+  },
+  "aoife": {
+   "n": "Aoife",
+   "o": "devin"
+  },
+  "ara-tess": {
+   "n": "Ara Tess",
+   "a": "/assets/ara-tess.webp"
+  },
+  "arboretum": {
+   "n": "Arboretum",
+   "o": "devin"
+  },
+  "archwood": {
+   "n": "Archwood",
+   "o": "devin"
+  },
+  "arleth": {
+   "n": "Arleth",
+   "a": "/assets/arleth-banner.webp"
+  },
+  "arrow-true": {
+   "n": "Arrow True",
+   "o": "devin"
+  },
+  "asenia": {
+   "n": "Asenia",
+   "a": "/assets/asenia.webp"
+  },
+  "ash-forge": {
+   "n": "Ash-Forge",
+   "o": "devin"
+  },
+  "astar": {
+   "n": "Astar",
+   "a": "/assets/astar.jpg"
+  },
+  "aszurithice": {
+   "n": "Aszurithice",
+   "a": "/assets/Aszurithice.png"
+  },
+  "athag-ir": {
+   "n": "Athag’ir",
+   "o": "devin"
+  },
+  "athenaeum": {
+   "n": "Athenaeum",
+   "o": "devin"
+  },
+  "auralon": {
+   "n": "Auralon",
+   "a": "/assets/Auralon.png"
+  },
+  "avori": {
+   "n": "Avori",
+   "o": "devin"
+  },
+  "azrat": {
+   "n": "Azrat",
+   "o": "devin"
+  },
+  "baiji": {
+   "n": "Baiji En",
+   "a": "/assets/Baiji.png"
+  },
+  "balam-river": {
+   "n": "Balam River",
+   "o": "devin"
+  },
+  "balamad": {
+   "n": "Balamad",
+   "a": "/assets/balamad.jpg"
+  },
+  "balambrew": {
+   "n": "Balambrew",
+   "o": "devin"
+  },
+  "balamwood": {
+   "n": "Balamwood",
+   "o": "devin"
+  },
+  "balos": {
+   "n": "Balos",
+   "o": "devin"
+  },
+  "banarri": {
+   "n": "Banarri",
+   "o": "devin"
+  },
+  "baram": {
+   "n": "Baram",
+   "o": "devin"
+  },
+  "bel-harath": {
+   "n": "Bel Harath",
+   "o": "devin",
+   "a": "/assets/Bel Harath.png"
+  },
+  "belna": {
+   "n": "Belna",
+   "o": "devin"
+  },
+  "benedine": {
+   "n": "Benedine",
+   "a": "/assets/benedine.webp"
+  },
+  "blessing-of-cressana": {
+   "n": "Blessing of Cressana",
+   "o": "devin"
+  },
+  "bloodlands": {
+   "n": "Bloodlands",
+   "o": "devin"
+  },
+  "blue-vine": {
+   "n": "Blue Vine",
+   "o": "devin"
+  },
+  "boots-of-bounding": {
+   "n": "Boots of Bounding",
+   "o": "devin"
+  },
+  "branach": {
+   "n": "Branach",
+   "o": "devin"
+  },
+  "brigh": {
+   "n": "Brigh",
+   "o": "devin"
+  },
+  "brinholm": {
+   "n": "Brinholm",
+   "o": "devin"
+  },
+  "brogan": {
+   "n": "Brogan",
+   "o": "devin"
+  },
+  "broodmother": {
+   "n": "Broodmother",
+   "o": "devin"
+  },
+  "bubbling-vial": {
+   "n": "Bubbling Vial",
+   "o": "devin"
+  },
+  "cadarinost": {
+   "n": "Cadarinost",
+   "o": "devin"
+  },
+  "cadarinost-falls": {
+   "n": "Cadarinost Falls",
+   "a": "/assets/Cadarinost Falls.png"
+  },
+  "callenrose": {
+   "n": "Callenrose",
+   "o": "devin"
+  },
+  "calor": {
+   "n": "Calor",
+   "a": "/assets/calor.webp"
+  },
+  "candlelight-tomes": {
+   "n": "Candlelight Tomes",
+   "o": "devin"
+  },
+  "caurobor": {
+   "n": "Caurobor",
+   "a": "/assets/Caurobor.png"
+  },
+  "celestial-sands": {
+   "n": "Celestial Sands",
+   "o": "devin"
+  },
+  "celurna": {
+   "n": "Celurna",
+   "a": "/assets/celurna.webp"
+  },
+  "clarisse": {
+   "n": "Clarisse",
+   "o": "devin"
+  },
+  "corvyr-norntide": {
+   "n": "Corvyr Norntide",
+   "o": "devin"
+  },
+  "corwin-norntide": {
+   "n": "Corwin Norntide",
+   "o": "devin"
+  },
+  "cressana": {
+   "n": "Cressana",
+   "o": "devin",
+   "a": "/assets/Ghostly Wanderer - Cressana Sacrificed.png"
+  },
+  "cursebloods": {
+   "n": "Cursebloods",
+   "o": "devin"
+  },
+  "cursed-of-olesh": {
+   "n": "Cursed of Olesh",
+   "o": "devin",
+   "a": "/assets/Cursed of Olesh.png"
+  },
+  "cyrus": {
+   "n": "Cyrus",
+   "o": "devin"
+  },
+  "daeloth": {
+   "n": "Daeloth",
+   "a": "/assets/daeloth.webp"
+  },
+  "dajin": {
+   "n": "Dajin",
+   "o": "devin"
+  },
+  "dalamand": {
+   "n": "Dalamand",
+   "o": "devin"
+  },
+  "darcdressil": {
+   "n": "Darcdressil",
+   "o": "devin",
+   "a": "/assets/darcdressil.webp"
+  },
+  "dark-divinities": {
+   "n": "Dark Divinities",
+   "o": "devin"
+  },
+  "darkrise": {
+   "n": "Darkrise",
+   "o": "devin"
+  },
+  "darmstadt": {
+   "n": "Darmstadt",
+   "o": "devin",
+   "a": "/assets/Darmstadt.png"
+  },
+  "darril": {
+   "n": "Darril",
+   "o": "devin"
+  },
+  "dathenor": {
+   "n": "Dathenor",
+   "o": "devin"
+  },
+  "deinard": {
+   "n": "Deinard",
+   "o": "devin"
+  },
+  "delphine": {
+   "n": "Delphine",
+   "o": "devin"
+  },
+  "disciples-of-the-void": {
+   "n": "Disciples of the Void",
+   "o": "devin"
+  },
+  "dragonguard-of-nathalor": {
+   "n": "Dragonguard of Nathalor",
+   "o": "devin"
+  },
+  "dragonlords": {
+   "n": "Dragonlords",
+   "o": "devin"
+  },
+  "dragonslayers-of-raim": {
+   "n": "Dragonslayers of Raim",
+   "o": "devin"
+  },
+  "druid-s-instruction": {
+   "n": "Druid’s Instruction",
+   "o": "devin"
+  },
+  "dul-haarnon": {
+   "n": "Dul-Haarnon",
+   "o": "devin",
+   "a": "/assets/dul-haarnon.webp"
+  },
+  "eig": {
+   "n": "Eig",
+   "o": "devin"
+  },
+  "elemental-instruction": {
+   "n": "Elemental Instruction",
+   "o": "devin"
+  },
+  "elen-asva": {
+   "n": "Elen Asva",
+   "o": "devin"
+  },
+  "elias": {
+   "n": "Elias",
+   "o": "devin"
+  },
+  "elraim": {
+   "n": "Elraim",
+   "o": "devin",
+   "a": "/assets/Elraim.jpg"
+  },
+  "elrinal": {
+   "n": "Elrinal",
+   "o": "devin"
+  },
+  "entet-thalane": {
+   "n": "Entet Thalane",
+   "o": "devin",
+   "a": "/assets/entet-thalane.webp"
+  },
+  "enthar": {
+   "n": "Enthar",
+   "o": "devin"
+  },
+  "eremir": {
+   "n": "Eremir",
+   "o": "devin"
+  },
+  "eren-dominion": {
+   "n": "Eren Dominion",
+   "o": "devin"
+  },
+  "erenar": {
+   "n": "Erenar",
+   "a": "/assets/erenar.webp"
+  },
+  "eshrag": {
+   "n": "Eshrag",
+   "a": "/assets/eshrag-2.webp"
+  },
+  "etyana": {
+   "n": "Etyana",
+   "a": "/assets/etyana.webp"
+  },
+  "evresh": {
+   "n": "Evresh",
+   "o": "devin"
+  },
+  "fala": {
+   "n": "Fala",
+   "o": "devin"
+  },
+  "falan-empire": {
+   "n": "Falan Empire",
+   "o": "devin"
+  },
+  "falan-sea": {
+   "n": "Falan Sea",
+   "o": "devin"
+  },
+  "fanastan": {
+   "n": "Fanastan",
+   "o": "devin"
+  },
+  "fell": {
+   "n": "Fell",
+   "a": "/assets/fell.webp"
+  },
+  "fena": {
+   "n": "Fena",
+   "a": "/assets/fena.webp"
+  },
+  "fifth-era": {
+   "n": "Fifth Era",
+   "o": "devin"
+  },
+  "filibeth": {
+   "n": "Filibeth",
+   "a": "/assets/Filibeth.png"
+  },
+  "fire-wine": {
+   "n": "Fire Wine",
+   "o": "devin"
+  },
+  "forsmith": {
+   "n": "Forsmith",
+   "o": "devin"
+  },
+  "fort-red-eve": {
+   "n": "Fort Red Eve",
+   "o": "devin"
+  },
+  "frostfell-reach": {
+   "n": "Frostfell Reach",
+   "o": "devin"
+  },
+  "fyrus": {
+   "n": "Fyrus",
+   "o": "devin"
+  },
+  "gadros": {
+   "n": "Gadros",
+   "o": "devin"
+  },
+  "gaff-ban": {
+   "n": "Gaff Ban",
+   "o": "devin"
+  },
+  "gajid": {
+   "n": "Gajid",
+   "o": "devin"
+  },
+  "galand-helviath": {
+   "n": "Galand Helviath",
+   "a": "/assets/Galand's First Flight.png"
+  },
+  "galand-s-clarity": {
+   "n": "Galand’s Clarity",
+   "o": "devin"
+  },
+  "galand-s-divine-spark": {
+   "n": "Galand’s Divine Spark",
+   "o": "devin"
+  },
+  "galand-s-maul": {
+   "n": "Galand’s Maul",
+   "o": "devin"
+  },
+  "galand-s-red-scarf": {
+   "n": "Galand’s Red Scarf",
+   "o": "devin"
+  },
+  "galand-s-wings-of-light": {
+   "n": "Galand’s Wings of Light",
+   "o": "devin"
+  },
+  "gamorth": {
+   "n": "Gamorth",
+   "o": "devin"
+  },
+  "gangaran-expanse": {
+   "n": "Gangaran Expanse",
+   "o": "devin"
+  },
+  "gannicus": {
+   "n": "Gannicus",
+   "o": "devin"
+  },
+  "gimithrie": {
+   "n": "Gimithrie",
+   "a": "/assets/gimithrie.jpg"
+  },
+  "glaidrogh": {
+   "n": "Glaidrogh",
+   "o": "devin"
+  },
+  "godtree": {
+   "n": "Godtree",
+   "o": "devin"
+  },
+  "golden-bastille": {
+   "n": "Golden Bastille",
+   "o": "devin"
+  },
+  "grand-porter": {
+   "n": "Grand Porter",
+   "o": "devin"
+  },
+  "greeb": {
+   "n": "Greeb",
+   "o": "devin"
+  },
+  "greenbank": {
+   "n": "Greenbank",
+   "o": "devin"
+  },
+  "gren": {
+   "n": "Gren",
+   "o": "devin"
+  },
+  "greymoor": {
+   "n": "Greymoor",
+   "o": "devin"
+  },
+  "grove-of-shiok": {
+   "n": "Grove of Shiok",
+   "o": "devin"
+  },
+  "haethlin": {
+   "n": "Haethlin",
+   "a": "/assets/Haethlin.png"
+  },
+  "haethlin-dream": {
+   "n": "Haethlin in the Dream",
+   "o": "devin",
+   "a": "/assets/Haethlin in the Dream .png"
+  },
+  "hall-of-diplomats": {
+   "n": "Hall of Diplomats",
+   "o": "devin"
+  },
+  "hanto-han": {
+   "n": "Hanto Han",
+   "a": "/assets/Hanto Han.png"
+  },
+  "harith": {
+   "n": "Harith",
+   "o": "devin"
+  },
+  "harrison": {
+   "n": "Harrison",
+   "o": "devin"
+  },
+  "haru": {
+   "n": "Haru",
+   "o": "devin"
+  },
+  "heavy-helm": {
+   "n": "Heavy Helm",
+   "o": "devin"
+  },
+  "heldranc": {
+   "n": "Heldranc",
+   "a": "/assets/Heldranc, Human Form.webp"
+  },
+  "heldranc-s-fury": {
+   "n": "Heldranc’s Fury",
+   "o": "devin"
+  },
+  "heldranc-s-presence": {
+   "n": "Heldranc’s Presence",
+   "o": "devin"
+  },
+  "hesk": {
+   "n": "Hesk",
+   "a": "/assets/Hesk.png"
+  },
+  "high-crown": {
+   "n": "High Crown",
+   "o": "devin"
+  },
+  "high-guard": {
+   "n": "High Guard",
+   "o": "devin"
+  },
+  "high-shasir": {
+   "n": "High Shasir",
+   "o": "devin"
+  },
+  "highborne": {
+   "n": "Highborne",
+   "o": "devin"
+  },
+  "holy-three": {
+   "n": "Holy Three",
+   "o": "devin"
+  },
+  "horlg": {
+   "n": "Horlg",
+   "a": "/assets/horlg.webp"
+  },
+  "ilium-legendarium": {
+   "n": "Ilium Legendarium",
+   "o": "devin"
+  },
+  "iliumagor": {
+   "n": "Iliumagor",
+   "o": "devin"
+  },
+  "illuminating-lantern": {
+   "n": "Illuminating Lantern",
+   "o": "devin"
+  },
+  "imani-valash": {
+   "n": "Imani Valash",
+   "o": "devin",
+   "a": "/assets/Imani Valash.png"
+  },
+  "imroten": {
+   "n": "Imroten",
+   "a": "/assets/imroten.webp"
+  },
+  "ink-and-ember": {
+   "n": "Ink and Ember",
+   "o": "devin"
+  },
+  "interval": {
+   "n": "Interval",
+   "o": "devin"
+  },
+  "ito-gangara": {
+   "n": "Ito Gangara",
+   "o": "devin",
+   "a": "/assets/Ito Gangara.png"
+  },
+  "izil": {
+   "n": "Izil",
+   "a": "/assets/izil.webp"
+  },
+  "jade-cat": {
+   "n": "Jade Cat",
+   "o": "devin"
+  },
+  "jakor": {
+   "n": "Jakor",
+   "o": "devin"
+  },
+  "jalal": {
+   "n": "Jalal",
+   "o": "devin"
+  },
+  "jiatra": {
+   "n": "Jiatra",
+   "o": "devin"
+  },
+  "kaedmon": {
+   "n": "Kaedmon",
+   "o": "devin"
+  },
+  "kaiden": {
+   "n": "Kaiden",
+   "o": "devin"
+  },
+  "kalle-golos": {
+   "n": "Kalle Golos",
+   "o": "devin"
+  },
+  "kanani": {
+   "n": "Kanani",
+   "o": "devin"
+  },
+  "kasim": {
+   "n": "Kasim",
+   "o": "devin"
+  },
+  "kennis": {
+   "n": "Kennis",
+   "o": "devin"
+  },
+  "khazari": {
+   "n": "Khazari",
+   "o": "devin"
+  },
+  "kiara": {
+   "n": "Kiara",
+   "o": "devin"
+  },
+  "kindred": {
+   "n": "Kindred",
+   "o": "devin"
+  },
+  "kireji": {
+   "n": "Kireji",
+   "o": "devin"
+  },
+  "kojin": {
+   "n": "Kojin En",
+   "a": "/assets/Kojin.png"
+  },
+  "korath": {
+   "n": "Korath",
+   "o": "devin"
+  },
+  "krael": {
+   "n": "Krael",
+   "a": "/assets/krael.webp"
+  },
+  "krim": {
+   "n": "Krim",
+   "o": "devin"
+  },
+  "kuranata": {
+   "n": "Kuranata",
+   "o": "devin"
+  },
+  "kuroishi": {
+   "n": "Kuroishi",
+   "a": "/assets/Ashforge Kuroishi.png"
+  },
+  "lana": {
+   "n": "Lana",
+   "o": "devin"
+  },
+  "larellan": {
+   "n": "Larellan",
+   "a": "/assets/larellan.webp"
+  },
+  "legacy-of-aghoras": {
+   "n": "Legacy of Aghoras",
+   "o": "devin"
+  },
+  "leonis": {
+   "n": "Leonis",
+   "o": "devin"
+  },
+  "light-and-shadow": {
+   "n": "Light and Shadow",
+   "o": "devin"
+  },
+  "lord-of-the-four": {
+   "n": "Lord of the Four",
+   "o": "devin"
+  },
+  "lord-s-wood": {
+   "n": "Lord’s Wood",
+   "o": "devin"
+  },
+  "maegoroth": {
+   "n": "Maegoroth",
+   "a": "/assets/Maegoroth.png"
+  },
+  "magara": {
+   "n": "Magara",
+   "o": "devin"
+  },
+  "maius": {
+   "n": "Maius",
+   "o": "devin"
+  },
+  "malicator": {
+   "n": "Malicator",
+   "o": "devin"
+  },
+  "malyr": {
+   "n": "Malyr",
+   "a": "/assets/malyr.webp"
+  },
+  "mano": {
+   "n": "Mano",
+   "a": "/assets/Mano.png"
+  },
+  "marisha-norntide": {
+   "n": "Marisha Norntide",
+   "o": "devin"
+  },
+  "massimo": {
+   "n": "Massimo",
+   "o": "devin"
+  },
+  "megana": {
+   "n": "Megana",
+   "a": "/assets/megana.webp"
+  },
+  "ment": {
+   "n": "Ment",
+   "o": "devin"
+  },
+  "merv-s-crossing": {
+   "n": "Merv’s Crossing",
+   "o": "devin"
+  },
+  "milana": {
+   "n": "Milana",
+   "o": "devin"
+  },
+  "minashi": {
+   "n": "Minashi",
+   "a": "/assets/minashi.webp"
+  },
+  "mintas-fae": {
+   "n": "Mintas Fae",
+   "a": "/assets/Mintas Fae.png"
+  },
+  "montmorian": {
+   "n": "Montmorian",
+   "a": "/assets/Montmorian and the Alabaster Blade.png"
+  },
+  "mora": {
+   "n": "Mora",
+   "o": "devin"
+  },
+  "mora-mora": {
+   "n": "Mora Mora",
+   "o": "devin"
+  },
+  "morath": {
+   "n": "Morath",
+   "o": "devin"
+  },
+  "morrigan": {
+   "n": "Morrigan",
+   "o": "devin"
+  },
+  "morwenna": {
+   "n": "Morwenna",
+   "o": "devin"
+  },
+  "mycona": {
+   "n": "Mycona",
+   "o": "devin"
+  },
+  "myrna": {
+   "n": "Myrna",
+   "o": "devin"
+  },
+  "nachir": {
+   "n": "Nachir",
+   "o": "devin"
+  },
+  "nadra": {
+   "n": "Nadra",
+   "a": "/assets/nadra.webp"
+  },
+  "nathalor": {
+   "n": "Nathalor",
+   "o": "devin"
+  },
+  "nereb": {
+   "n": "Nereb",
+   "a": "/assets/nereb.webp"
+  },
+  "nerian": {
+   "n": "Nerian",
+   "o": "devin"
+  },
+  "nil-heen": {
+   "n": "Nil Heen",
+   "o": "devin"
+  },
+  "nilarem-kavari": {
+   "n": "Nilarem Kavari",
+   "o": "devin",
+   "a": "/assets/nilarem-kavari.webp"
+  },
+  "nischatel": {
+   "n": "Nischatel",
+   "o": "devin"
+  },
+  "nobunaga-yudai": {
+   "n": "Nobunaga Yudai"
+  },
+  "nul": {
+   "n": "Nul",
+   "a": "/assets/Ghostly Wanderer - Nul.jpg"
+  },
+  "nura": {
+   "n": "Nura",
+   "o": "devin"
+  },
+  "nyralshirad": {
+   "n": "Nyralshirad",
+   "a": "/assets/Nyralshirad.png"
+  },
+  "ochre-depths": {
+   "n": "Ochre Depths",
+   "o": "devin"
+  },
+  "olesh": {
+   "n": "Olesh",
+   "a": "/assets/olesh.webp"
+  },
+  "olesh-in-the-basin-of-tears": {
+   "n": "Olesh in the Basin of Tears",
+   "a": "/assets/face-in-the-cursed-tree.png"
+  },
+  "paragard": {
+   "n": "Paragard",
+   "o": "devin"
+  },
+  "perstrin-naba": {
+   "n": "Perstrin Naba",
+   "a": "/assets/Perstrin Naba.png"
+  },
+  "perstrin-s-tattoos": {
+   "n": "Perstrin’s Tattoos",
+   "o": "devin"
+  },
+  "pethengorom": {
+   "n": "Pethengorom",
+   "a": "/assets/Pethengorom.png"
+  },
+  "pethengorom-s-protective-prism": {
+   "n": "Pethengorom’s Protective Prism",
+   "o": "devin"
+  },
+  "petra-blaine": {
+   "n": "Petra Blaine",
+   "o": "devin"
+  },
+  "phantom-cavern": {
+   "n": "Phantom Cavern",
+   "a": "/assets/Phantom Cavern.png"
+  },
+  "pink-sapling": {
+   "n": "Pink Sapling",
+   "o": "devin"
+  },
+  "port-ungoric": {
+   "n": "Port Ungoric",
+   "o": "devin"
+  },
+  "primwyn": {
+   "n": "Primwyn",
+   "o": "devin"
+  },
+  "primwyn-s-throne-room": {
+   "n": "Primwyn’s Throne Room",
+   "o": "devin"
+  },
+  "quenala": {
+   "n": "Quenala",
+   "a": "/assets/quenala.webp"
+  },
+  "raith": {
+   "n": "Raith",
+   "a": "/assets/raith.webp"
+  },
+  "rallice-anoram": {
+   "n": "Rallice Anoram",
+   "o": "devin"
+  },
+  "rallice-s-cloak": {
+   "n": "Rallice’s Cloak",
+   "o": "devin"
+  },
+  "ramona": {
+   "n": "Ramona",
+   "o": "devin"
+  },
+  "rathalon": {
+   "n": "Rathalon",
+   "o": "devin",
+   "a": "/assets/Rathalon.png"
+  },
+  "raznas-honormail": {
+   "n": "Raznas Honormail",
+   "o": "devin"
+  },
+  "red-army": {
+   "n": "Red Army",
+   "o": "devin"
+  },
+  "red-hill": {
+   "n": "Red Hill",
+   "o": "devin"
+  },
+  "red-scourge": {
+   "n": "Red Scourge",
+   "o": "devin"
+  },
+  "redroot": {
+   "n": "Redroot",
+   "o": "devin"
+  },
+  "reliquary": {
+   "n": "Reliquary",
+   "o": "devin"
+  },
+  "remnants-of-thalane": {
+   "n": "Remnants of Thalane",
+   "o": "devin"
+  },
+  "remsfall-harbour": {
+   "n": "Remsfall Harbour",
+   "o": "devin"
+  },
+  "revenant-host": {
+   "n": "Revenant Host",
+   "a": "/assets/Revenant Host.png"
+  },
+  "rippling-river": {
+   "n": "Rippling River",
+   "o": "devin"
+  },
+  "road-of-victory": {
+   "n": "Road of Victory",
+   "o": "devin"
+  },
+  "rojad": {
+   "n": "Rojad",
+   "o": "devin"
+  },
+  "romels": {
+   "n": "Romels",
+   "o": "devin"
+  },
+  "ronan": {
+   "n": "Ronan",
+   "o": "devin"
+  },
+  "ruins-of-dhe-buad": {
+   "n": "Ruins of Dhe Buad",
+   "o": "devin"
+  },
+  "salaseth": {
+   "n": "Salaseth",
+   "a": "/assets/Salaseth II.png"
+  },
+  "salhinurash": {
+   "n": "Salhinurash",
+   "o": "devin"
+  },
+  "salty-sands": {
+   "n": "Salty Sands",
+   "o": "devin"
+  },
+  "salyo": {
+   "n": "Salyo",
+   "o": "devin"
+  },
+  "salyon-din": {
+   "n": "Salyon Din",
+   "o": "devin"
+  },
+  "samafi": {
+   "n": "Samafi",
+   "o": "devin"
+  },
+  "samara": {
+   "n": "Samara",
+   "o": "devin"
+  },
+  "sanctum-ward": {
+   "n": "Sanctum Ward",
+   "o": "devin"
+  },
+  "sandstorm": {
+   "n": "Sandstorm",
+   "o": "devin"
+  },
+  "saoirse": {
+   "n": "Saoirse",
+   "a": "/assets/Saoirse.png"
+  },
+  "saoirse-s-arlethian-tide": {
+   "n": "Saoirse's Arlethian Tide",
+   "a": "/assets/saoirses-arlethian-tide.webp"
+  },
+  "sar-sareen": {
+   "n": "Sar Sareen",
+   "a": "/assets/sar-sareen.webp"
+  },
+  "saystone-road": {
+   "n": "Saystone Road",
+   "o": "devin"
+  },
+  "sceeia": {
+   "n": "Sceeia",
+   "o": "devin"
+  },
+  "scourgeslayers": {
+   "n": "Scourgeslayers",
+   "o": "devin"
+  },
+  "second-age": {
+   "n": "Second Age",
+   "o": "devin"
+  },
+  "sen-teloch-ini": {
+   "n": "Sen Teloch Ini",
+   "o": "devin",
+   "a": "/assets/Sen Teloch Ini.png"
+  },
+  "serana": {
+   "n": "Serana",
+   "o": "devin"
+  },
+  "shiok": {
+   "n": "Shiok",
+   "a": "/assets/shiok.webp"
+  },
+  "shune": {
+   "n": "Shune",
+   "a": "/assets/shune.webp"
+  },
+  "shune-s-basin": {
+   "n": "Shune's Basin",
+   "a": "/assets/flowers-upon-a-river.png"
+  },
+  "shune-s-sap": {
+   "n": "Shune’s Sap",
+   "o": "devin"
+  },
+  "silar-s-spectral-claw": {
+   "n": "Silar’s Spectral Claw",
+   "o": "devin"
+  },
+  "silar-scorria": {
+   "n": "Silar Scorria",
+   "a": "/assets/Silar Scorria.png"
+  },
+  "silent-city": {
+   "n": "Silent City",
+   "o": "devin"
+  },
+  "silver-forest": {
+   "n": "Silver Forest",
+   "o": "devin"
+  },
+  "silver-hole": {
+   "n": "Silver Hole",
+   "o": "devin"
+  },
+  "sindel": {
+   "n": "Sindelvasymor",
+   "o": "devin",
+   "a": "/assets/sindelvasymors-demise.webp"
+  },
+  "sindelvasymor": {
+   "n": "Sindelvasymor"
+  },
+  "sorok": {
+   "n": "Sorok",
+   "o": "devin"
+  },
+  "sthistu": {
+   "n": "Sthistu",
+   "a": "/assets/Sthistu.png"
+  },
+  "sura-and-sana": {
+   "n": "Sura and Sana",
+   "o": "devin"
+  },
+  "sword-of-torados": {
+   "n": "Sword of Torados",
+   "o": "devin"
+  },
+  "syr-sable": {
+   "n": "Syr Sable",
+   "o": "devin"
+  },
+  "taer-para": {
+   "n": "Taer Para",
+   "o": "devin"
+  },
+  "talar": {
+   "n": "Talar",
+   "o": "devin"
+  },
+  "taleera": {
+   "n": "Taleera",
+   "o": "devin"
+  },
+  "talke": {
+   "n": "Talke",
+   "o": "devin"
+  },
+  "tameth": {
+   "n": "Tameth",
+   "o": "devin"
+  },
+  "tariq": {
+   "n": "Tariq",
+   "o": "devin"
+  },
+  "tarkal": {
+   "n": "Tarkal",
+   "o": "devin"
+  },
+  "tarmelian": {
+   "n": "Tarmelian",
+   "o": "devin"
+  },
+  "tarn": {
+   "n": "Tarn",
+   "o": "devin"
+  },
+  "tasi": {
+   "n": "Tasi",
+   "o": "devin"
+  },
+  "tears-of-the-rains": {
+   "n": "Tears of the Rains",
+   "o": "devin"
+  },
+  "telorin": {
+   "n": "Telorin Nelis",
+   "a": "/assets/telorin-nelis-2.webp"
+  },
+  "telorin-s-appraisal-lens": {
+   "n": "Telorin’s Appraisal Lens",
+   "o": "devin"
+  },
+  "telorin-s-rune-catalog": {
+   "n": "Telorin’s Rune Catalog",
+   "o": "devin"
+  },
+  "telorin-s-workshop": {
+   "n": "Telorin’s Workshop",
+   "o": "devin"
+  },
+  "tenn": {
+   "n": "Tenn",
+   "o": "devin"
+  },
+  "thalancord": {
+   "n": "Thalancord",
+   "o": "devin"
+  },
+  "thalancord-s-arrival": {
+   "n": "Thalancord's Arrival",
+   "a": "/assets/thalancords-arrival.webp"
+  },
+  "the-accursed-altar": {
+   "n": "The Accursed Altar",
+   "o": "devin"
+  },
+  "the-adarans": {
+   "n": "The Adarans",
+   "o": "devin"
+  },
+  "the-air-wisps": {
+   "n": "The Air Wisps",
+   "o": "devin"
+  },
+  "the-archive-of-pethengorom": {
+   "n": "The Archive of Pethengorom",
+   "o": "devin"
+  },
+  "the-armor-potency-runes": {
+   "n": "The Armor Potency Runes",
+   "o": "devin"
+  },
+  "the-ashen-houses": {
+   "n": "The Ashen Houses",
+   "o": "devin"
+  },
+  "the-aviary-of-nathalor": {
+   "n": "The Aviary of Nathalor",
+   "o": "devin"
+  },
+  "the-axe-of-mano": {
+   "n": "The Axe of Mano",
+   "o": "devin"
+  },
+  "the-battle-cant": {
+   "n": "The Battle Cant",
+   "o": "devin"
+  },
+  "the-beastmaster": {
+   "n": "The Beastmaster",
+   "o": "devin"
+  },
+  "the-beckoning-bell": {
+   "n": "The Beckoning Bell",
+   "o": "devin",
+   "a": "/assets/Ghostly Wanderer - Vorn's Congregation.png"
+  },
+  "the-bewitching-bloom": {
+   "n": "The Bewitching Bloom",
+   "o": "devin"
+  },
+  "the-bloated-one": {
+   "n": "The Bloated One",
+   "o": "devin"
+  },
+  "the-bloom-tenders": {
+   "n": "The Bloom Tenders",
+   "o": "devin"
+  },
+  "the-blooms-of-the-celestial-sands": {
+   "n": "The Blooms of the Celestial Sands",
+   "o": "devin"
+  },
+  "the-boon-of-the-crimson-moon": {
+   "n": "The Boon of the Crimson Moon",
+   "o": "devin"
+  },
+  "the-breach": {
+   "n": "The Breach",
+   "o": "devin"
+  },
+  "the-breath-of-aszurithice": {
+   "n": "The Breath of Aszurithice",
+   "o": "devin"
+  },
+  "the-broken-black-gem": {
+   "n": "The Broken Black Gem",
+   "o": "devin"
+  },
+  "the-cage-over-the-pit": {
+   "n": "The Cage over the Pit",
+   "o": "devin"
+  },
+  "the-chamber-of-the-fallen": {
+   "n": "The Chamber of the Fallen",
+   "o": "devin"
+  },
+  "the-champions-of-celurna": {
+   "n": "The Champions of Celurna",
+   "o": "devin"
+  },
+  "the-chapel-of-amora": {
+   "n": "The Chapel of Amora",
+   "o": "devin"
+  },
+  "the-chapel-of-astar": {
+   "n": "The Chapel of Astar",
+   "o": "devin"
+  },
+  "the-city-of-pine": {
+   "n": "The City of Pine",
+   "o": "devin"
+  },
+  "the-cleansing-scroll": {
+   "n": "The Cleansing Scroll",
+   "o": "devin"
+  },
+  "the-conversion-rite": {
+   "n": "The Conversion Rite",
+   "o": "devin"
+  },
+  "the-curse-of-the-huntress": {
+   "n": "The Curse of the Huntress",
+   "o": "devin"
+  },
+  "the-curseblood-hunters": {
+   "n": "The Curseblood Hunters",
+   "o": "devin"
+  },
+  "the-cursebreakers": {
+   "n": "The Cursebreakers",
+   "o": "devin"
+  },
+  "the-damura": {
+   "n": "The Damura",
+   "o": "devin"
+  },
+  "the-deadstone-cells": {
+   "n": "The Deadstone Cells",
+   "o": "devin"
+  },
+  "the-desecrated-tree": {
+   "n": "The Desecrated Tree",
+   "o": "devin"
+  },
+  "the-dimensional-portals": {
+   "n": "The Dimensional Portals",
+   "o": "devin"
+  },
+  "the-dragonfire-of-heldranc": {
+   "n": "The Dragonfire of Heldranc",
+   "o": "devin"
+  },
+  "the-dragonslayer-s-glaive": {
+   "n": "The Dragonslayer’s Glaive",
+   "o": "devin"
+  },
+  "the-dreamless-elixirs": {
+   "n": "The Dreamless Elixirs",
+   "o": "devin"
+  },
+  "the-druids-of-athag-ir": {
+   "n": "The Druids of Athag’ir",
+   "o": "devin"
+  },
+  "the-ebon-raiment": {
+   "n": "The Ebon Raiment",
+   "o": "devin"
+  },
+  "the-elder-gods": {
+   "n": "The Elder Gods",
+   "o": "devin"
+  },
+  "the-elite": {
+   "n": "The Elite",
+   "o": "devin"
+  },
+  "the-embered-sword": {
+   "n": "The Embered Sword",
+   "o": "devin"
+  },
+  "the-empire-of-raim": {
+   "n": "The Empire of Raim",
+   "a": "/assets/Ghostly Wanderer - Lords of the Raim Empire.png"
+  },
+  "the-empire-of-reim": {
+   "n": "The Empire of Reim",
+   "o": "devin"
+  },
+  "the-entertainer-s-lute": {
+   "n": "The Entertainer’s Lute",
+   "o": "devin"
+  },
+  "the-everdark": {
+   "n": "The Everdark",
+   "o": "devin"
+  },
+  "the-extending-blade": {
+   "n": "The Extending Blade",
+   "o": "devin"
+  },
+  "the-eyes-of-the-red-scourge": {
+   "n": "The Eyes of the Red Scourge",
+   "o": "devin"
+  },
+  "the-fade-root": {
+   "n": "The Fade Root",
+   "o": "devin"
+  },
+  "the-fading": {
+   "n": "The Fading",
+   "o": "devin"
+  },
+  "the-five-paths": {
+   "n": "The Five Paths",
+   "o": "devin"
+  },
+  "the-forest-folk": {
+   "n": "The Forest Folk",
+   "o": "devin"
+  },
+  "the-fourth-age": {
+   "n": "The Fourth Age",
+   "o": "devin"
+  },
+  "the-fourth-rank-spell-scrolls": {
+   "n": "The Fourth-Rank Spell Scrolls",
+   "o": "devin"
+  },
+  "the-fragments-of-the-god-stone": {
+   "n": "The Fragments of the God Stone",
+   "o": "devin"
+  },
+  "the-game-of-gambit": {
+   "n": "The Game of Gambit",
+   "o": "devin"
+  },
+  "the-giant-scorpions": {
+   "n": "The Giant Scorpions",
+   "o": "devin"
+  },
+  "the-glaurfeldt": {
+   "n": "The Glaurfeldt",
+   "a": "/assets/the-glaurfeldt.webp"
+  },
+  "the-gnawing-worms": {
+   "n": "The Gnawing Worms",
+   "o": "devin"
+  },
+  "the-god-tree-cutting": {
+   "n": "The God Tree Cutting",
+   "o": "devin"
+  },
+  "the-godfall": {
+   "n": "The Godfall",
+   "o": "devin"
+  },
+  "the-golden-apples": {
+   "n": "The Golden Apples",
+   "o": "devin"
+  },
+  "the-grappling-arrows": {
+   "n": "The Grappling Arrows",
+   "o": "devin"
+  },
+  "the-great-green-domain": {
+   "n": "The Great Green Domain",
+   "o": "devin"
+  },
+  "the-great-wheel": {
+   "n": "The Great Wheel",
+   "o": "devin"
+  },
+  "the-greater-staff-of-healing": {
+   "n": "The Greater Staff of Healing",
+   "o": "devin"
+  },
+  "the-green-brazier": {
+   "n": "The Green Brazier",
+   "o": "devin"
+  },
+  "the-green-road": {
+   "n": "The Green Road",
+   "o": "devin"
+  },
+  "the-guardian-scarab": {
+   "n": "The Guardian Scarab",
+   "o": "devin"
+  },
+  "the-guardian-treant": {
+   "n": "The Guardian Treant",
+   "o": "devin"
+  },
+  "the-guildhall-of-the-scourgeslayers": {
+   "n": "The Guildhall of the Scourgeslayers",
+   "o": "devin"
+  },
+  "the-handmaidens": {
+   "n": "The Handmaidens",
+   "o": "devin"
+  },
+  "the-healer-s-gauntlets": {
+   "n": "The Healer's Gauntlets",
+   "o": "devin"
+  },
+  "the-heart-and-hearth": {
+   "n": "The Heart and Hearth",
+   "o": "devin"
+  },
+  "the-heartroot-sanctuary": {
+   "n": "The Heartroot Sanctuary",
+   "o": "devin"
+  },
+  "the-heskin-tongue": {
+   "n": "The Heskin Tongue",
+   "o": "devin"
+  },
+  "the-house-of-luck": {
+   "n": "The House of Luck",
+   "o": "devin"
+  },
+  "the-hymn-of-remembrance": {
+   "n": "The Hymn of Remembrance",
+   "o": "devin"
+  },
+  "the-ink-of-heartroot": {
+   "n": "The Ink of Heartroot",
+   "o": "devin"
+  },
+  "the-k-bas-forest": {
+   "n": "The K'bas Forest",
+   "a": "/assets/filibeth-in-the-kbas.webp"
+  },
+  "the-kingdom-of-redemption": {
+   "n": "The Kingdom of Redemption",
+   "o": "devin"
+  },
+  "the-knights-of-mano": {
+   "n": "The Knights of Mano",
+   "o": "devin"
+  },
+  "the-last-rites-of-benedine": {
+   "n": "The Last Rites of Benedine",
+   "o": "devin"
+  },
+  "the-laughter-of-olesh": {
+   "n": "The Laughter of Olesh",
+   "o": "devin"
+  },
+  "the-legions-of-shasir": {
+   "n": "The Legions of Shasir",
+   "o": "devin"
+  },
+  "the-librarium": {
+   "n": "The Librarium",
+   "o": "devin"
+  },
+  "the-life-markings": {
+   "n": "The Life Markings",
+   "o": "devin"
+  },
+  "the-lightning-glass": {
+   "n": "The Lightning Glass",
+   "o": "devin"
+  },
+  "the-living-dark": {
+   "n": "The Living Dark",
+   "o": "devin"
+  },
+  "the-living-vines": {
+   "n": "The Living Vines",
+   "o": "devin"
+  },
+  "the-magic-of-the-void": {
+   "n": "The Magic of the Void",
+   "o": "devin"
+  },
+  "the-medallions-of-nathalor": {
+   "n": "The Medallions of Nathalor",
+   "o": "devin"
+  },
+  "the-mendakes": {
+   "n": "The Mendakes",
+   "o": "devin"
+  },
+  "the-mistwood": {
+   "n": "The Mistwood",
+   "o": "devin"
+  },
+  "the-mistwood-spiders": {
+   "n": "The Mistwood Spiders",
+   "o": "devin"
+  },
+  "the-molnaran-inferno": {
+   "n": "The Molnaran Inferno",
+   "o": "devin"
+  },
+  "the-mound": {
+   "n": "The Mound",
+   "o": "devin"
+  },
+  "the-nameless-wizard": {
+   "n": "The Nameless Wizard",
+   "o": "devin"
+  },
+  "the-nameless-wizard-s-staff": {
+   "n": "The Nameless Wizard's Staff",
+   "o": "devin"
+  },
+  "the-night-of-blood": {
+   "n": "The Night of Blood",
+   "o": "devin"
+  },
+  "the-no-travel-zone": {
+   "n": "The No-Travel Zone",
+   "o": "devin"
+  },
+  "the-nomura-beasts": {
+   "n": "The Nomura Beasts",
+   "o": "devin"
+  },
+  "the-northern-dungeon": {
+   "n": "The Northern Dungeon",
+   "o": "devin"
+  },
+  "the-oil-of-potency": {
+   "n": "The Oil of Potency",
+   "o": "devin"
+  },
+  "the-old-mother": {
+   "n": "The Old Mother",
+   "o": "devin"
+  },
+  "the-old-oak-rings": {
+   "n": "The Old Oak Rings",
+   "o": "devin"
+  },
+  "the-oracene": {
+   "n": "The Oracene",
+   "o": "devin"
+  },
+  "the-overseer": {
+   "n": "The Overseer",
+   "o": "devin"
+  },
+  "the-pearl-sheathed-katana": {
+   "n": "The Pearl-Sheathed Katana",
+   "o": "devin"
+  },
+  "the-pendant-of-mintas-fae": {
+   "n": "The Pendant of Mintas Fae",
+   "o": "devin"
+  },
+  "the-phantasmal-servant": {
+   "n": "The Phantasmal Servant",
+   "o": "devin"
+  },
+  "the-phantoms": {
+   "n": "The Phantoms",
+   "o": "devin"
+  },
+  "the-pink-leaf": {
+   "n": "The Pink Leaf",
+   "o": "devin"
+  },
+  "the-pit-of-darkness": {
+   "n": "The Pit of Darkness",
+   "o": "devin"
+  },
+  "the-portal-network": {
+   "n": "The Portal Network",
+   "o": "devin"
+  },
+  "the-porter-s-workshop": {
+   "n": "The Porter's Workshop",
+   "o": "devin"
+  },
+  "the-purifying-icicle": {
+   "n": "The Purifying Icicle",
+   "o": "devin"
+  },
+  "the-quarry": {
+   "n": "The Quarry",
+   "o": "devin"
+  },
+  "the-rainbow-coast": {
+   "n": "The Rainbow Coast",
+   "o": "devin"
+  },
+  "the-ripping-claw-of-the-blood-huntress": {
+   "n": "The Ripping Claw of the Blood Huntress",
+   "o": "devin"
+  },
+  "the-rotting-were-bear": {
+   "n": "The Rotting Were-bear",
+   "o": "devin"
+  },
+  "the-ruins-of-akath": {
+   "n": "The Ruins of Akath",
+   "o": "devin"
+  },
+  "the-salute-of-the-kindred": {
+   "n": "The Salute of the Kindred",
+   "o": "devin"
+  },
+  "the-scarab-swarm": {
+   "n": "The Scarab Swarm",
+   "o": "devin"
+  },
+  "the-scouting-arrows": {
+   "n": "The Scouting Arrows",
+   "o": "devin"
+  },
+  "the-scroll-of-true-speech": {
+   "n": "The Scroll of True Speech",
+   "o": "devin"
+  },
+  "the-seal-of-greymoor": {
+   "n": "The Seal of Greymoor",
+   "o": "devin"
+  },
+  "the-sethians": {
+   "n": "The Sethians",
+   "o": "devin"
+  },
+  "the-shadow-tendrils": {
+   "n": "The Shadow Tendrils",
+   "o": "devin"
+  },
+  "the-shamans-of-gangar": {
+   "n": "The Shamans of Gangar",
+   "o": "devin"
+  },
+  "the-shared-dreams": {
+   "n": "The Shared Dreams",
+   "o": "devin"
+  },
+  "the-shifting-sands": {
+   "n": "The Shifting Sands",
+   "o": "devin"
+  },
+  "the-shiokian-altar": {
+   "n": "The Shiokian Altar",
+   "o": "devin"
+  },
+  "the-shiokian-archdruid-s-sigil": {
+   "n": "The Shiokian Archdruid’s Sigil",
+   "o": "devin"
+  },
+  "the-shiokian-druids": {
+   "n": "The Shiokian Druids",
+   "o": "devin"
+  },
+  "the-shiokian-wolves": {
+   "n": "The Shiokian Wolves",
+   "o": "devin"
+  },
+  "the-shores-of-redemption": {
+   "n": "The Shores of Redemption",
+   "o": "devin"
+  },
+  "the-shrine-guard": {
+   "n": "The Shrine Guard",
+   "o": "devin"
+  },
+  "the-shrine-of-the-stars": {
+   "n": "The Shrine of the Stars",
+   "o": "devin"
+  },
+  "the-silver-reaches": {
+   "n": "The Silver Reaches",
+   "o": "devin"
+  },
+  "the-singing-circle": {
+   "n": "The Singing Circle",
+   "o": "devin"
+  },
+  "the-singing-plains": {
+   "n": "The Singing Plains",
+   "o": "devin"
+  },
+  "the-six-kings": {
+   "n": "The Six Kings",
+   "o": "devin",
+   "a": "/assets/the-six-kings.webp"
+  },
+  "the-spacious-pouch": {
+   "n": "The Spacious Pouch",
+   "o": "devin"
+  },
+  "the-spawn-wars": {
+   "n": "The Spawn Wars",
+   "o": "devin"
+  },
+  "the-spectral-sorcerer": {
+   "n": "The Spectral Sorcerer",
+   "o": "devin"
+  },
+  "the-spectre-king": {
+   "n": "The Spectre King",
+   "o": "devin"
+  },
+  "the-standing-stones": {
+   "n": "The Standing Stones",
+   "o": "devin"
+  },
+  "the-starfolk": {
+   "n": "The Starfolk",
+   "o": "devin"
+  },
+  "the-starry-kingdom": {
+   "n": "The Starry Kingdom",
+   "a": "/assets/the-starry-kingdom-2.webp"
+  },
+  "the-stone-man": {
+   "n": "The Stone Man",
+   "o": "devin"
+  },
+  "the-storms-of-akath": {
+   "n": "The Storms of Akath",
+   "o": "devin"
+  },
+  "the-storms-of-olesh": {
+   "n": "The Storms of Olesh",
+   "o": "devin"
+  },
+  "the-sunken-fields": {
+   "n": "The Sunken Fields",
+   "o": "devin"
+  },
+  "the-swords-of-mano": {
+   "n": "The Swords of Mano",
+   "o": "devin"
+  },
+  "the-telorin-clef": {
+   "n": "The Telorin Clef",
+   "o": "devin"
+  },
+  "the-thinking-pools": {
+   "n": "The Thinking Pools",
+   "o": "devin"
+  },
+  "the-throne-of-stone-and-flame": {
+   "n": "The Throne of Stone and Flame",
+   "o": "devin"
+  },
+  "the-tomb-beneath-nathalor": {
+   "n": "The Tomb Beneath Nathalor",
+   "o": "devin"
+  },
+  "the-tomes-of-sar-sareen": {
+   "n": "The Tomes of Sar Sareen",
+   "o": "devin"
+  },
+  "the-tree-of-sar-sareen": {
+   "n": "The Tree of Sar Sareen",
+   "o": "devin"
+  },
+  "the-tremor-signs": {
+   "n": "The Tremor Signs",
+   "o": "devin"
+  },
+  "the-underground-forest": {
+   "n": "The Underground Forest",
+   "o": "devin"
+  },
+  "the-verdant-shamans": {
+   "n": "The Verdant Shamans",
+   "o": "devin"
+  },
+  "the-vessels": {
+   "n": "The Vessels",
+   "o": "devin"
+  },
+  "the-vestments-of-salhinurash": {
+   "n": "The Vestments of Salhinurash",
+   "o": "devin"
+  },
+  "the-vigors": {
+   "n": "The Vigors",
+   "o": "devin"
+  },
+  "the-voices-of-the-leaf": {
+   "n": "The Voices of the Leaf",
+   "o": "devin"
+  },
+  "the-wand-of-protection": {
+   "n": "The Wand of Protection",
+   "o": "devin"
+  },
+  "the-wand-of-tailwind": {
+   "n": "The Wand of Tailwind",
+   "o": "devin"
+  },
+  "the-wildwood": {
+   "n": "The Wildwood",
+   "o": "devin"
+  },
+  "the-winter-ghosts": {
+   "n": "The Winter Ghosts",
+   "o": "devin"
+  },
+  "the-woodland-path": {
+   "n": "The Woodland Path",
+   "o": "devin"
+  },
+  "the-wreath-brooch-of-arleth": {
+   "n": "The Wreath Brooch of Arleth",
+   "o": "devin"
+  },
+  "the-wreath-token-of-safe-passage": {
+   "n": "The Wreath Token of Safe Passage",
+   "o": "devin"
+  },
+  "the-wreath-wardens": {
+   "n": "The Wreath Wardens",
+   "o": "devin"
+  },
+  "the-zintan": {
+   "n": "The Zintan",
+   "o": "devin"
+  },
+  "the-zintan-coins": {
+   "n": "The Zintan Coins",
+   "o": "devin"
+  },
+  "the-zintan-golems": {
+   "n": "The Zintan Golems",
+   "o": "devin"
+  },
+  "the-zintan-hounds": {
+   "n": "The Zintan Hounds",
+   "o": "devin"
+  },
+  "tumasa": {
+   "n": "Tumasa",
+   "o": "devin"
+  },
+  "tumunz": {
+   "n": "Tumunz",
+   "o": "devin"
+  },
+  "twin-moon": {
+   "n": "Twin Moon",
+   "o": "devin"
+  },
+  "tyne-s-fortress": {
+   "n": "Tyne’s Fortress",
+   "o": "devin"
+  },
+  "ulric": {
+   "n": "Ulric",
+   "o": "devin"
+  },
+  "uma-sura": {
+   "n": "Uma Sura",
+   "o": "devin"
+  },
+  "umi": {
+   "n": "Umi",
+   "o": "devin"
+  },
+  "underrealm": {
+   "n": "Underrealm",
+   "o": "devin"
+  },
+  "uyin": {
+   "n": "Uyin",
+   "o": "devin"
+  },
+  "vabaldinur": {
+   "n": "Vabaldinur",
+   "o": "devin"
+  },
+  "vaerek": {
+   "n": "Vaerek Rathkin",
+   "a": "/assets/Vaerek, At Ease.png"
+  },
+  "vaerek-s-draconic-sight": {
+   "n": "Vaerek’s Draconic Sight",
+   "o": "devin"
+  },
+  "val-norein": {
+   "n": "Val Norein",
+   "o": "devin"
+  },
+  "valeburn": {
+   "n": "Valeburn",
+   "o": "devin"
+  },
+  "vallorca": {
+   "n": "Vallorca",
+   "o": "devin",
+   "a": "/assets/Vallorca.png"
+  },
+  "vallorca-s-keep": {
+   "n": "Vallorca’s Keep",
+   "o": "devin"
+  },
+  "valoris": {
+   "n": "Valoris",
+   "o": "devin"
+  },
+  "vana": {
+   "n": "Vana",
+   "a": "/assets/vana.webp"
+  },
+  "vehem-adahr": {
+   "n": "Vehem Adahr",
+   "a": "/assets/Vehem Adahr.png"
+  },
+  "vendeso": {
+   "n": "Vendeso",
+   "o": "devin"
+  },
+  "vorn": {
+   "n": "Vorn",
+   "a": "/assets/Vorn.png"
+  },
+  "whispering-shadow": {
+   "n": "Whispering Shadow",
+   "o": "devin"
+  },
+  "white-rose": {
+   "n": "White Rose",
+   "o": "devin"
+  },
+  "white-sands-of-norr": {
+   "n": "White Sands of Norr",
+   "o": "devin"
+  },
+  "wildsong": {
+   "n": "Wildsong",
+   "o": "devin"
+  },
+  "winterlands": {
+   "n": "Winterlands",
+   "o": "devin"
+  },
+  "wintermorn": {
+   "n": "Wintermorn",
+   "o": "devin"
+  },
+  "words-of-promise": {
+   "n": "Words of Promise",
+   "o": "devin"
+  },
+  "wraith": {
+   "n": "Wraith",
+   "o": "devin"
+  },
+  "wren": {
+   "n": "Wren",
+   "o": "devin"
+  },
+  "wren-s-farewell-letter": {
+   "n": "Wren’s Farewell Letter",
+   "o": "devin"
+  },
+  "wren-s-lute": {
+   "n": "Wren’s Lute",
+   "o": "devin"
+  },
+  "wretched-king": {
+   "n": "Wretched King",
+   "o": "devin"
+  },
+  "year-of-the-pink-sapling": {
+   "n": "Year of the Pink Sapling",
+   "o": "devin"
+  },
+  "yena": {
+   "n": "Yena",
+   "o": "devin",
+   "a": "/assets/Yena.png"
+  },
+  "yn-rylith": {
+   "n": "Yn’rylith",
+   "o": "devin"
+  },
+  "yollonde": {
+   "n": "Yollonde",
+   "o": "devin"
+  },
+  "yudai-s-flame": {
+   "n": "Yudai's Flame",
+   "a": "/assets/yudais-flame.webp"
+  },
+  "yuo-nanaga": {
+   "n": "Yuo Nanaga",
+   "a": "/assets/Yuo Nanaga.png"
+  },
+  "zalafir": {
+   "n": "Zalafir",
+   "o": "devin"
+  },
+  "zathorai": {
+   "n": "Zathorai",
+   "o": "devin"
+  },
+  "zimn": {
+   "n": "Zimn",
+   "a": "/assets/zimn.webp"
+  }
+ },
+ "terms": {
+  "Abilene": "abilene-castle",
+  "Abilene Castle": "abilene-castle",
+  "Aborog": "aborog",
+  "Abor’rylith": "abor-rylith",
+  "Adahr": "vehem-adahr",
+  "Adelaire": "adelaire",
+  "Adelbern": "adelbern-naba",
+  "Adelbern Naba": "adelbern-naba",
+  "Aelyn": "aelyn",
+  "Aghor": "aghor",
+  "Aghoras": "aghoras",
+  "Ai Ishi": "ai-ishi",
+  "Ajin’tatel": "ajin-tatel",
+  "Akath": "akath",
+  "Ala Nahri": "ala-nahri",
+  "Alabaster Blade": "alabaster-blade",
+  "Alananta": "alananta",
+  "Alaric": "alaric",
+  "Alaric Morn": "alaric",
+  "Alcazar": "alcazar",
+  "Amberhill": "amberhill",
+  "Amora": "amora",
+  "Anahita": "anahita",
+  "Andos": "andos",
+  "Annbokar": "annbokar",
+  "Anoram": "rallice-anoram",
+  "Anoram’s Trust": "anoram-s-trust",
+  "Aoife": "aoife",
+  "Ara Tess": "ara-tess",
+  "Arboretum": "arboretum",
+  "Archwood": "archwood",
+  "Arleth": "arleth",
+  "Arrow True": "arrow-true",
+  "Asenia": "asenia",
+  "Ash-Forge": "ash-forge",
+  "Astar": "astar",
+  "Asva": "elen-asva",
+  "Aszurithice": "aszurithice",
+  "Athag’ir": "athag-ir",
+  "Athenaeum": "athenaeum",
+  "Auralon": "auralon",
+  "Avori": "avori",
+  "Azrat": "azrat",
+  "Baiji": "baiji",
+  "Baiji En": "baiji",
+  "Balam River": "balam-river",
+  "Balamad": "balamad",
+  "Balambrew": "balambrew",
+  "Balamwood": "balamwood",
+  "Balos": "balos",
+  "Banarri": "banarri",
+  "Baram": "baram",
+  "Bastille": "golden-bastille",
+  "Bel Harath": "bel-harath",
+  "Belna": "belna",
+  "Benedine": "benedine",
+  "Blaine": "petra-blaine",
+  "Blessing of Cressana": "blessing-of-cressana",
+  "Bloodlands": "bloodlands",
+  "Blue Vine": "blue-vine",
+  "Boots of Bounding": "boots-of-bounding",
+  "Branach": "branach",
+  "Brigh": "brigh",
+  "Brinholm": "brinholm",
+  "Brogan": "brogan",
+  "Broodmother": "broodmother",
+  "Bubbling": "bubbling-vial",
+  "Bubbling Vial": "bubbling-vial",
+  "Cadarinost": "cadarinost",
+  "Cadarinost Falls": "cadarinost-falls",
+  "Callenrose": "callenrose",
+  "Calor": "calor",
+  "Candlelight": "candlelight-tomes",
+  "Candlelight Tomes": "candlelight-tomes",
+  "Castle": "abilene-castle",
+  "Caurobor": "caurobor",
+  "Celestial Sands": "celestial-sands",
+  "Celurna": "celurna",
+  "Clarisse": "clarisse",
+  "Corvyr": "corvyr-norntide",
+  "Corvyr Norntide": "corvyr-norntide",
+  "Corwin": "corwin-norntide",
+  "Corwin Norntide": "corwin-norntide",
+  "Cressana": "cressana",
+  "Cursebloods": "cursebloods",
+  "Cursed of Olesh": "cursed-of-olesh",
+  "Cyrus": "cyrus",
+  "Daeloth": "daeloth",
+  "Dajin": "dajin",
+  "Dalamand": "dalamand",
+  "Darcdressil": "darcdressil",
+  "Dark Divinities": "dark-divinities",
+  "Darkrise": "darkrise",
+  "Darmstadt": "darmstadt",
+  "Darril": "darril",
+  "Dathenor": "dathenor",
+  "Deinard": "deinard",
+  "Delphine": "delphine",
+  "Depths": "ochre-depths",
+  "Disciples of the Void": "disciples-of-the-void",
+  "Dominion": "eren-dominion",
+  "Dragonguard of Nathalor": "dragonguard-of-nathalor",
+  "Dragonlords": "dragonlords",
+  "Dragonslayers of Raim": "dragonslayers-of-raim",
+  "Druid’s Instruction": "druid-s-instruction",
+  "Dul-Haarnon": "dul-haarnon",
+  "Eig": "eig",
+  "Elemental": "elemental-instruction",
+  "Elemental Instruction": "elemental-instruction",
+  "Elen": "elen-asva",
+  "Elen Asva": "elen-asva",
+  "Elias": "elias",
+  "Elraim": "elraim",
+  "Elrinal": "elrinal",
+  "Entet": "entet-thalane",
+  "Entet Thalane": "entet-thalane",
+  "Enthar": "enthar",
+  "Eremir": "eremir",
+  "Eren": "eren-dominion",
+  "Eren Dominion": "eren-dominion",
+  "Erenar": "erenar",
+  "Eshrag": "eshrag",
+  "Etyana": "etyana",
+  "Evresh": "evresh",
+  "Expanse": "gangaran-expanse",
+  "Fala": "fala",
+  "Falan Empire": "falan-empire",
+  "Falan Sea": "falan-sea",
+  "Fanastan": "fanastan",
+  "Fell": "fell",
+  "Fena": "fena",
+  "Fifth Era": "fifth-era",
+  "Filibeth": "filibeth",
+  "Fire Wine": "fire-wine",
+  "Forsmith": "forsmith",
+  "Fort Red Eve": "fort-red-eve",
+  "Frostfell Reach": "frostfell-reach",
+  "Fyrus": "fyrus",
+  "Gadros": "gadros",
+  "Gaff": "gaff-ban",
+  "Gaff Ban": "gaff-ban",
+  "Gajid": "gajid",
+  "Galand": "galand-helviath",
+  "Galand Helviath": "galand-helviath",
+  "Galand’s Clarity": "galand-s-clarity",
+  "Galand’s Divine Spark": "galand-s-divine-spark",
+  "Galand’s Maul": "galand-s-maul",
+  "Galand’s Red Scarf": "galand-s-red-scarf",
+  "Galand’s Wings of Light": "galand-s-wings-of-light",
+  "Gamorth": "gamorth",
+  "Gangara": "ito-gangara",
+  "Gangaran": "gangaran-expanse",
+  "Gangaran Expanse": "gangaran-expanse",
+  "Gannicus": "gannicus",
+  "Gimithrie": "gimithrie",
+  "Glaidrogh": "glaidrogh",
+  "Godtree": "godtree",
+  "Golden": "golden-bastille",
+  "Golden Bastille": "golden-bastille",
+  "Golos": "kalle-golos",
+  "Grand": "grand-porter",
+  "Grand Porter": "grand-porter",
+  "Greeb": "greeb",
+  "Greenbank": "greenbank",
+  "Gren": "gren",
+  "Greymoor": "greymoor",
+  "Grove of Shiok": "grove-of-shiok",
+  "Haethlin": "haethlin",
+  "Haethlin in the Dream": "haethlin-dream",
+  "Hall of Diplomats": "hall-of-diplomats",
+  "Hanto": "hanto-han",
+  "Hanto Han": "hanto-han",
+  "Harath": "bel-harath",
+  "Harbour": "remsfall-harbour",
+  "Harith": "harith",
+  "Harrison": "harrison",
+  "Haru": "haru",
+  "Heavy": "heavy-helm",
+  "Heavy Helm": "heavy-helm",
+  "Heen": "nil-heen",
+  "Heldranc": "heldranc",
+  "Heldranc’s Fury": "heldranc-s-fury",
+  "Heldranc’s Presence": "heldranc-s-presence",
+  "Helm": "heavy-helm",
+  "Helviath": "galand-helviath",
+  "High Crown": "high-crown",
+  "High Guard": "high-guard",
+  "High Shasir": "high-shasir",
+  "Highborne": "highborne",
+  "Holy Three": "holy-three",
+  "Honormail": "raznas-honormail",
+  "Horlg": "horlg",
+  "Ilium": "ilium-legendarium",
+  "Ilium Legendarium": "ilium-legendarium",
+  "Iliumagor": "iliumagor",
+  "Illuminating": "illuminating-lantern",
+  "Illuminating Lantern": "illuminating-lantern",
+  "Imani": "imani-valash",
+  "Imani Valash": "imani-valash",
+  "Imroten": "imroten",
+  "Ink and Ember": "ink-and-ember",
+  "Instruction": "elemental-instruction",
+  "Interval": "interval",
+  "Ishi": "ai-ishi",
+  "Ito Gangara": "ito-gangara",
+  "Izil": "izil",
+  "Jade": "jade-cat",
+  "Jade Cat": "jade-cat",
+  "Jakor": "jakor",
+  "Jalal": "jalal",
+  "Jiatra": "jiatra",
+  "Kaedmon": "kaedmon",
+  "Kaiden": "kaiden",
+  "Kalle": "kalle-golos",
+  "Kalle Golos": "kalle-golos",
+  "Kanani": "kanani",
+  "Kasim": "kasim",
+  "Kavari": "nilarem-kavari",
+  "Kennis": "kennis",
+  "Khazari": "khazari",
+  "Kiara": "kiara",
+  "Kindred": "kindred",
+  "Kireji": "kireji",
+  "Kojin": "kojin",
+  "Kojin En": "kojin",
+  "Korath": "korath",
+  "Krael": "krael",
+  "Krim": "krim",
+  "Kuranata": "kuranata",
+  "Kuroishi": "kuroishi",
+  "Lana": "lana",
+  "Lantern": "illuminating-lantern",
+  "Larellan": "larellan",
+  "Legacy of Aghoras": "legacy-of-aghoras",
+  "Legendarium": "ilium-legendarium",
+  "Leonis": "leonis",
+  "Light and Shadow": "light-and-shadow",
+  "Lord of the Four": "lord-of-the-four",
+  "Lord’s Wood": "lord-s-wood",
+  "Maegoroth": "maegoroth",
+  "Magara": "magara",
+  "Maius": "maius",
+  "Malicator": "malicator",
+  "Malyr": "malyr",
+  "Mano": "mano",
+  "Marisha": "marisha-norntide",
+  "Marisha Norntide": "marisha-norntide",
+  "Massimo": "massimo",
+  "Megana": "megana",
+  "Ment": "ment",
+  "Merv’s Crossing": "merv-s-crossing",
+  "Milana": "milana",
+  "Minashi": "minashi",
+  "Mintas": "mintas-fae",
+  "Mintas Fae": "mintas-fae",
+  "Montmorian": "montmorian",
+  "Mora": "mora",
+  "Mora Mora": "mora-mora",
+  "Morath": "morath",
+  "Morn": "alaric",
+  "Morrigan": "morrigan",
+  "Morwenna": "morwenna",
+  "Mycona": "mycona",
+  "Myrna": "myrna",
+  "Nachir": "nachir",
+  "Nadra": "nadra",
+  "Nahri": "ala-nahri",
+  "Nanaga": "yuo-nanaga",
+  "Nathalor": "nathalor",
+  "Nelis": "telorin",
+  "Nereb": "nereb",
+  "Nerian": "nerian",
+  "Nil Heen": "nil-heen",
+  "Nilarem": "nilarem-kavari",
+  "Nilarem Kavari": "nilarem-kavari",
+  "Nischatel": "nischatel",
+  "Nobunaga": "nobunaga-yudai",
+  "Nobunaga Yudai": "nobunaga-yudai",
+  "Norein": "val-norein",
+  "Nul": "nul",
+  "Nura": "nura",
+  "Nyralshirad": "nyralshirad",
+  "Ochre": "ochre-depths",
+  "Ochre Depths": "ochre-depths",
+  "Olesh": "olesh",
+  "Olesh in the Basin of Tears": "olesh-in-the-basin-of-tears",
+  "Para": "taer-para",
+  "Paragard": "paragard",
+  "Perstrin": "perstrin-naba",
+  "Perstrin Naba": "perstrin-naba",
+  "Perstrin’s Tattoos": "perstrin-s-tattoos",
+  "Pethengorom": "pethengorom",
+  "Pethengorom’s Protective Prism": "pethengorom-s-protective-prism",
+  "Petra": "petra-blaine",
+  "Petra Blaine": "petra-blaine",
+  "Phantom Cavern": "phantom-cavern",
+  "Pink": "pink-sapling",
+  "Pink Sapling": "pink-sapling",
+  "Port": "port-ungoric",
+  "Port Ungoric": "port-ungoric",
+  "Porter": "grand-porter",
+  "Primwyn": "primwyn",
+  "Primwyn’s Throne Room": "primwyn-s-throne-room",
+  "Quenala": "quenala",
+  "Raith": "raith",
+  "Rallice": "rallice-anoram",
+  "Rallice Anoram": "rallice-anoram",
+  "Rallice’s Cloak": "rallice-s-cloak",
+  "Ramona": "ramona",
+  "Rathalon": "rathalon",
+  "Rathkin": "vaerek",
+  "Raznas": "raznas-honormail",
+  "Raznas Honormail": "raznas-honormail",
+  "Red Army": "red-army",
+  "Red Hill": "red-hill",
+  "Red Scourge": "red-scourge",
+  "Redroot": "redroot",
+  "Reliquary": "reliquary",
+  "Remnants of Thalane": "remnants-of-thalane",
+  "Remsfall": "remsfall-harbour",
+  "Remsfall Harbour": "remsfall-harbour",
+  "Revenant Host": "revenant-host",
+  "Rippling River": "rippling-river",
+  "Road": "saystone-road",
+  "Road of Victory": "road-of-victory",
+  "Rojad": "rojad",
+  "Romels": "romels",
+  "Ronan": "ronan",
+  "Ruins of Dhe Buad": "ruins-of-dhe-buad",
+  "Sable": "syr-sable",
+  "Salaseth": "salaseth",
+  "Salhinurash": "salhinurash",
+  "Salty Sands": "salty-sands",
+  "Salyo": "salyo",
+  "Salyon": "salyon-din",
+  "Salyon Din": "salyon-din",
+  "Samafi": "samafi",
+  "Samara": "samara",
+  "Sanctum": "sanctum-ward",
+  "Sanctum Ward": "sanctum-ward",
+  "Sandstorm": "sandstorm",
+  "Saoirse": "saoirse",
+  "Saoirse's Arlethian Tide": "saoirse-s-arlethian-tide",
+  "Sapling": "pink-sapling",
+  "Sar Sareen": "sar-sareen",
+  "Sareen": "sar-sareen",
+  "Saystone": "saystone-road",
+  "Saystone Road": "saystone-road",
+  "Sceeia": "sceeia",
+  "Scorria": "silar-scorria",
+  "Scourgeslayers": "scourgeslayers",
+  "Second Age": "second-age",
+  "Sen Teloch Ini": "sen-teloch-ini",
+  "Serana": "serana",
+  "Shiok": "shiok",
+  "Shune": "shune",
+  "Shune's Basin": "shune-s-basin",
+  "Shune’s Sap": "shune-s-sap",
+  "Silar": "silar-scorria",
+  "Silar Scorria": "silar-scorria",
+  "Silar’s Spectral Claw": "silar-s-spectral-claw",
+  "Silent City": "silent-city",
+  "Silver Forest": "silver-forest",
+  "Silver Hole": "silver-hole",
+  "Sindelvasymor's Demise": "sindel",
+  "Sorok": "sorok",
+  "Sthistu": "sthistu",
+  "Sura": "uma-sura",
+  "Sura and Sana": "sura-and-sana",
+  "Sword of Torados": "sword-of-torados",
+  "Syr Sable": "syr-sable",
+  "Taer": "taer-para",
+  "Taer Para": "taer-para",
+  "Talar": "talar",
+  "Taleera": "taleera",
+  "Talke": "talke",
+  "Tameth": "tameth",
+  "Tariq": "tariq",
+  "Tarkal": "tarkal",
+  "Tarmelian": "tarmelian",
+  "Tarn": "tarn",
+  "Tasi": "tasi",
+  "Tears of the Rains": "tears-of-the-rains",
+  "Teloch": "sen-teloch-ini",
+  "Telorin": "telorin",
+  "Telorin Nelis": "telorin",
+  "Telorin’s Appraisal Lens": "telorin-s-appraisal-lens",
+  "Telorin’s Rune Catalog": "telorin-s-rune-catalog",
+  "Telorin’s Workshop": "telorin-s-workshop",
+  "Tenn": "tenn",
+  "Tess": "ara-tess",
+  "Thalancord": "thalancord",
+  "Thalancord's Arrival": "thalancord-s-arrival",
+  "Thalane": "entet-thalane",
+  "The Accursed Altar": "the-accursed-altar",
+  "The Adarans": "the-adarans",
+  "The Air Wisps": "the-air-wisps",
+  "The Archive of Pethengorom": "the-archive-of-pethengorom",
+  "The Armor Potency Runes": "the-armor-potency-runes",
+  "The Ashen Houses": "the-ashen-houses",
+  "The Aviary of Nathalor": "the-aviary-of-nathalor",
+  "The Axe of Mano": "the-axe-of-mano",
+  "The Battle Cant": "the-battle-cant",
+  "The Beastmaster": "the-beastmaster",
+  "The Beckoning Bell": "the-beckoning-bell",
+  "The Bewitching Bloom": "the-bewitching-bloom",
+  "The Bloated One": "the-bloated-one",
+  "The Bloom Tenders": "the-bloom-tenders",
+  "The Blooms of the Celestial Sands": "the-blooms-of-the-celestial-sands",
+  "The Boon of the Crimson Moon": "the-boon-of-the-crimson-moon",
+  "The Breach": "the-breach",
+  "The Breath of Aszurithice": "the-breath-of-aszurithice",
+  "The Broken Black Gem": "the-broken-black-gem",
+  "The Cage over the Pit": "the-cage-over-the-pit",
+  "The Chamber of the Fallen": "the-chamber-of-the-fallen",
+  "The Champions of Celurna": "the-champions-of-celurna",
+  "The Chapel of Amora": "the-chapel-of-amora",
+  "The Chapel of Astar": "the-chapel-of-astar",
+  "The City of Pine": "the-city-of-pine",
+  "The Cleansing Scroll": "the-cleansing-scroll",
+  "The Conversion Rite": "the-conversion-rite",
+  "The Curse of the Huntress": "the-curse-of-the-huntress",
+  "The Curseblood Hunters": "the-curseblood-hunters",
+  "The Cursebreakers": "the-cursebreakers",
+  "The Damura": "the-damura",
+  "The Deadstone Cells": "the-deadstone-cells",
+  "The Desecrated Tree": "the-desecrated-tree",
+  "The Dimensional Portals": "the-dimensional-portals",
+  "The Dragonfire of Heldranc": "the-dragonfire-of-heldranc",
+  "The Dragonslayer’s Glaive": "the-dragonslayer-s-glaive",
+  "The Dreamless Elixirs": "the-dreamless-elixirs",
+  "The Druids of Athag’ir": "the-druids-of-athag-ir",
+  "The Ebon Raiment": "the-ebon-raiment",
+  "The Elder Gods": "the-elder-gods",
+  "The Elite": "the-elite",
+  "The Embered Sword": "the-embered-sword",
+  "The Empire of Raim": "the-empire-of-raim",
+  "The Empire of Reim": "the-empire-of-reim",
+  "The Entertainer’s Lute": "the-entertainer-s-lute",
+  "The Everdark": "the-everdark",
+  "The Extending Blade": "the-extending-blade",
+  "The Eyes of the Red Scourge": "the-eyes-of-the-red-scourge",
+  "The Fade Root": "the-fade-root",
+  "The Fading": "the-fading",
+  "The Five Paths": "the-five-paths",
+  "The Forest Folk": "the-forest-folk",
+  "The Fourth Age": "the-fourth-age",
+  "The Fourth-Rank Spell Scrolls": "the-fourth-rank-spell-scrolls",
+  "The Fragments of the God Stone": "the-fragments-of-the-god-stone",
+  "The Game of Gambit": "the-game-of-gambit",
+  "The Giant Scorpions": "the-giant-scorpions",
+  "The Glaurfeldt": "the-glaurfeldt",
+  "The Gnawing Worms": "the-gnawing-worms",
+  "The God Tree Cutting": "the-god-tree-cutting",
+  "The Godfall": "the-godfall",
+  "The Golden Apples": "the-golden-apples",
+  "The Grappling Arrows": "the-grappling-arrows",
+  "The Great Green Domain": "the-great-green-domain",
+  "The Great Wheel": "the-great-wheel",
+  "The Greater Staff of Healing": "the-greater-staff-of-healing",
+  "The Green Brazier": "the-green-brazier",
+  "The Green Road": "the-green-road",
+  "The Guardian Scarab": "the-guardian-scarab",
+  "The Guardian Treant": "the-guardian-treant",
+  "The Guildhall of the Scourgeslayers": "the-guildhall-of-the-scourgeslayers",
+  "The Handmaidens": "the-handmaidens",
+  "The Healer's Gauntlets": "the-healer-s-gauntlets",
+  "The Heart and Hearth": "the-heart-and-hearth",
+  "The Heartroot Sanctuary": "the-heartroot-sanctuary",
+  "The Heskin Tongue": "the-heskin-tongue",
+  "The House of Luck": "the-house-of-luck",
+  "The Hymn of Remembrance": "the-hymn-of-remembrance",
+  "The Ink of Heartroot": "the-ink-of-heartroot",
+  "The K'bas Forest": "the-k-bas-forest",
+  "The Kingdom of Redemption": "the-kingdom-of-redemption",
+  "The Knights of Mano": "the-knights-of-mano",
+  "The Last Rites of Benedine": "the-last-rites-of-benedine",
+  "The Laughter of Olesh": "the-laughter-of-olesh",
+  "The Legions of Shasir": "the-legions-of-shasir",
+  "The Librarium": "the-librarium",
+  "The Life Markings": "the-life-markings",
+  "The Lightning Glass": "the-lightning-glass",
+  "The Living Dark": "the-living-dark",
+  "The Living Vines": "the-living-vines",
+  "The Magic of the Void": "the-magic-of-the-void",
+  "The Medallions of Nathalor": "the-medallions-of-nathalor",
+  "The Mendakes": "the-mendakes",
+  "The Mistwood": "the-mistwood",
+  "The Mistwood Spiders": "the-mistwood-spiders",
+  "The Molnaran Inferno": "the-molnaran-inferno",
+  "The Mound": "the-mound",
+  "The Nameless Wizard": "the-nameless-wizard",
+  "The Nameless Wizard's Staff": "the-nameless-wizard-s-staff",
+  "The Night of Blood": "the-night-of-blood",
+  "The No-Travel Zone": "the-no-travel-zone",
+  "The Nomura Beasts": "the-nomura-beasts",
+  "The Northern Dungeon": "the-northern-dungeon",
+  "The Oil of Potency": "the-oil-of-potency",
+  "The Old Mother": "the-old-mother",
+  "The Old Oak Rings": "the-old-oak-rings",
+  "The Oracene": "the-oracene",
+  "The Overseer": "the-overseer",
+  "The Pearl-Sheathed Katana": "the-pearl-sheathed-katana",
+  "The Pendant of Mintas Fae": "the-pendant-of-mintas-fae",
+  "The Phantasmal Servant": "the-phantasmal-servant",
+  "The Phantoms": "the-phantoms",
+  "The Pink Leaf": "the-pink-leaf",
+  "The Pit of Darkness": "the-pit-of-darkness",
+  "The Portal Network": "the-portal-network",
+  "The Porter's Workshop": "the-porter-s-workshop",
+  "The Purifying Icicle": "the-purifying-icicle",
+  "The Quarry": "the-quarry",
+  "The Rainbow Coast": "the-rainbow-coast",
+  "The Ripping Claw of the Blood Huntress": "the-ripping-claw-of-the-blood-huntress",
+  "The Rotting Were-bear": "the-rotting-were-bear",
+  "The Ruins of Akath": "the-ruins-of-akath",
+  "The Salute of the Kindred": "the-salute-of-the-kindred",
+  "The Scarab Swarm": "the-scarab-swarm",
+  "The Scouting Arrows": "the-scouting-arrows",
+  "The Scroll of True Speech": "the-scroll-of-true-speech",
+  "The Seal of Greymoor": "the-seal-of-greymoor",
+  "The Sethians": "the-sethians",
+  "The Shadow Tendrils": "the-shadow-tendrils",
+  "The Shamans of Gangar": "the-shamans-of-gangar",
+  "The Shared Dreams": "the-shared-dreams",
+  "The Shifting Sands": "the-shifting-sands",
+  "The Shiokian Altar": "the-shiokian-altar",
+  "The Shiokian Archdruid’s Sigil": "the-shiokian-archdruid-s-sigil",
+  "The Shiokian Druids": "the-shiokian-druids",
+  "The Shiokian Wolves": "the-shiokian-wolves",
+  "The Shores of Redemption": "the-shores-of-redemption",
+  "The Shrine Guard": "the-shrine-guard",
+  "The Shrine of the Stars": "the-shrine-of-the-stars",
+  "The Silver Reaches": "the-silver-reaches",
+  "The Singing Circle": "the-singing-circle",
+  "The Singing Plains": "the-singing-plains",
+  "The Six Kings": "the-six-kings",
+  "The Spacious Pouch": "the-spacious-pouch",
+  "The Spawn Wars": "the-spawn-wars",
+  "The Spectral Sorcerer": "the-spectral-sorcerer",
+  "The Spectre King": "the-spectre-king",
+  "The Standing Stones": "the-standing-stones",
+  "The Starfolk": "the-starfolk",
+  "The Starry Kingdom": "the-starry-kingdom",
+  "The Stone Man": "the-stone-man",
+  "The Storms of Akath": "the-storms-of-akath",
+  "The Storms of Olesh": "the-storms-of-olesh",
+  "The Sunken Fields": "the-sunken-fields",
+  "The Swords of Mano": "the-swords-of-mano",
+  "The Telorin Clef": "the-telorin-clef",
+  "The Thinking Pools": "the-thinking-pools",
+  "The Throne of Stone and Flame": "the-throne-of-stone-and-flame",
+  "The Tomb Beneath Nathalor": "the-tomb-beneath-nathalor",
+  "The Tomes of Sar Sareen": "the-tomes-of-sar-sareen",
+  "The Tree of Sar Sareen": "the-tree-of-sar-sareen",
+  "The Tremor Signs": "the-tremor-signs",
+  "The Underground Forest": "the-underground-forest",
+  "The Verdant Shamans": "the-verdant-shamans",
+  "The Vessels": "the-vessels",
+  "The Vestments of Salhinurash": "the-vestments-of-salhinurash",
+  "The Vigors": "the-vigors",
+  "The Voices of the Leaf": "the-voices-of-the-leaf",
+  "The Wand of Protection": "the-wand-of-protection",
+  "The Wand of Tailwind": "the-wand-of-tailwind",
+  "The Wildwood": "the-wildwood",
+  "The Winter Ghosts": "the-winter-ghosts",
+  "The Woodland Path": "the-woodland-path",
+  "The Wreath Brooch of Arleth": "the-wreath-brooch-of-arleth",
+  "The Wreath Token of Safe Passage": "the-wreath-token-of-safe-passage",
+  "The Wreath Wardens": "the-wreath-wardens",
+  "The Zintan": "the-zintan",
+  "The Zintan Coins": "the-zintan-coins",
+  "The Zintan Golems": "the-zintan-golems",
+  "The Zintan Hounds": "the-zintan-hounds",
+  "Tomes": "candlelight-tomes",
+  "Tumasa": "tumasa",
+  "Tumunz": "tumunz",
+  "Twin Moon": "twin-moon",
+  "Tyne’s Fortress": "tyne-s-fortress",
+  "Ulric": "ulric",
+  "Uma Sura": "uma-sura",
+  "Umi": "umi",
+  "Underrealm": "underrealm",
+  "Ungoric": "port-ungoric",
+  "Uyin": "uyin",
+  "Vabaldinur": "vabaldinur",
+  "Vaerek": "vaerek",
+  "Vaerek Rathkin": "vaerek",
+  "Vaerek’s Draconic Sight": "vaerek-s-draconic-sight",
+  "Val Norein": "val-norein",
+  "Valash": "imani-valash",
+  "Valeburn": "valeburn",
+  "Vallorca": "vallorca",
+  "Vallorca’s Keep": "vallorca-s-keep",
+  "Valoris": "valoris",
+  "Vana": "vana",
+  "Vehem": "vehem-adahr",
+  "Vehem Adahr": "vehem-adahr",
+  "Vendeso": "vendeso",
+  "Vial": "bubbling-vial",
+  "Vorn": "vorn",
+  "Ward": "sanctum-ward",
+  "Whispering Shadow": "whispering-shadow",
+  "White Rose": "white-rose",
+  "White Sands of Norr": "white-sands-of-norr",
+  "Wildsong": "wildsong",
+  "Winterlands": "winterlands",
+  "Wintermorn": "wintermorn",
+  "Words of Promise": "words-of-promise",
+  "Wraith": "wraith",
+  "Wren": "wren",
+  "Wren’s Farewell Letter": "wren-s-farewell-letter",
+  "Wren’s Lute": "wren-s-lute",
+  "Wretched King": "wretched-king",
+  "Year of the Pink Sapling": "year-of-the-pink-sapling",
+  "Yena": "yena",
+  "Yn’rylith": "yn-rylith",
+  "Yollonde": "yollonde",
+  "Yudai": "nobunaga-yudai",
+  "Yudai's Flame": "yudai-s-flame",
+  "Yuo Nanaga": "yuo-nanaga",
+  "Zalafir": "zalafir",
+  "Zathorai": "zathorai",
+  "Zimn": "zimn"
+ },
+ "skipped": {
+  "Hesk": [
+   "hesk",
+   "(atlas place)"
+  ],
+  "Mora": [
+   "mora",
+   "mora-mora"
+  ],
+  "Naba": [
+   "adelbern-naba",
+   "perstrin-naba"
+  ],
+  "Norntide": [
+   "corvyr-norntide",
+   "corwin-norntide",
+   "marisha-norntide"
+  ],
+  "Sindelvasymor": [
+   "sindel",
+   "sindelvasymor"
+  ]
+ },
+ "reserved": [
+  "Atlas",
+  "Cosm",
+  "Essen Revir",
+  "Far Nybei",
+  "Hesk",
+  "The Nexus"
+ ]
+}
