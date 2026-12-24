@@ -58,7 +58,7 @@
    "n": "Alananta",
    "o": "devin"
   },
-  "alaric": {
+  "alaric-morn": {
    "n": "Alaric Morn",
    "a": "/assets/alaric-morn-2.webp"
   },
@@ -150,7 +150,7 @@
    "n": "Azrat",
    "o": "devin"
   },
-  "baiji": {
+  "baiji-en": {
    "n": "Baiji En",
    "a": "/assets/Baiji.png"
   },
@@ -570,7 +570,7 @@
    "n": "Haethlin",
    "a": "/assets/Haethlin.png"
   },
-  "haethlin-dream": {
+  "haethlin-in-the-dream": {
    "n": "Haethlin in the Dream",
    "o": "devin",
    "a": "/assets/Haethlin in the Dream .png"
@@ -639,12 +639,12 @@
    "n": "Horlg",
    "a": "/assets/horlg.webp"
   },
-  "ilium-legendarium": {
-   "n": "Ilium Legendarium",
+  "ilium-aghor": {
+   "n": "Ilium Aghor",
    "o": "devin"
   },
-  "iliumagor": {
-   "n": "Iliumagor",
+  "ilium-legendarium": {
+   "n": "Ilium Legendarium",
    "o": "devin"
   },
   "illuminating-lantern": {
@@ -733,7 +733,7 @@
    "n": "Kireji",
    "o": "devin"
   },
-  "kojin": {
+  "kojin-en": {
    "n": "Kojin En",
    "a": "/assets/Kojin.png"
   },
@@ -893,14 +893,14 @@
    "n": "Nerian",
    "o": "devin"
   },
-  "nil-heen": {
-   "n": "Nil Heen",
-   "o": "devin"
-  },
   "nilarem-kavari": {
    "n": "Nilarem Kavari",
    "o": "devin",
    "a": "/assets/nilarem-kavari.webp"
+  },
+  "nilheen": {
+   "n": "Nilheen",
+   "o": "devin"
   },
   "nischatel": {
    "n": "Nischatel",
@@ -1171,11 +1171,6 @@
    "n": "Silver Hole",
    "o": "devin"
   },
-  "sindel": {
-   "n": "Sindelvasymor",
-   "o": "devin",
-   "a": "/assets/sindelvasymors-demise.webp"
-  },
   "sindelvasymor": {
    "n": "Sindelvasymor"
   },
@@ -1243,7 +1238,7 @@
    "n": "Tears of the Rains",
    "o": "devin"
   },
-  "telorin": {
+  "telorin-nelis": {
    "n": "Telorin Nelis",
    "a": "/assets/telorin-nelis-2.webp"
   },
@@ -2033,7 +2028,7 @@
    "n": "Vabaldinur",
    "o": "devin"
   },
-  "vaerek": {
+  "vaerek-rathkin": {
    "n": "Vaerek Rathkin",
    "a": "/assets/Vaerek, At Ease.png"
   },
@@ -2182,8 +2177,8 @@
   "Ala Nahri": "ala-nahri",
   "Alabaster Blade": "alabaster-blade",
   "Alananta": "alananta",
-  "Alaric": "alaric",
-  "Alaric Morn": "alaric",
+  "Alaric": "alaric-morn",
+  "Alaric Morn": "alaric-morn",
   "Alcazar": "alcazar",
   "Amberhill": "amberhill",
   "Amora": "amora",
@@ -2208,8 +2203,8 @@
   "Auralon": "auralon",
   "Avori": "avori",
   "Azrat": "azrat",
-  "Baiji": "baiji",
-  "Baiji En": "baiji",
+  "Baiji": "baiji-en",
+  "Baiji En": "baiji-en",
   "Balam River": "balam-river",
   "Balamad": "balamad",
   "Balambrew": "balambrew",
@@ -2333,7 +2328,7 @@
   "Greymoor": "greymoor",
   "Grove of Shiok": "grove-of-shiok",
   "Haethlin": "haethlin",
-  "Haethlin in the Dream": "haethlin-dream",
+  "Haethlin in the Dream": "haethlin-in-the-dream",
   "Hall of Diplomats": "hall-of-diplomats",
   "Hanto": "hanto-han",
   "Hanto Han": "hanto-han",
@@ -2344,7 +2339,7 @@
   "Haru": "haru",
   "Heavy": "heavy-helm",
   "Heavy Helm": "heavy-helm",
-  "Heen": "nil-heen",
+  "Heen": "nilheen",
   "Heldranc": "heldranc",
   "Heldranc’s Fury": "heldranc-s-fury",
   "Heldranc’s Presence": "heldranc-s-presence",
@@ -2358,8 +2353,8 @@
   "Honormail": "raznas-honormail",
   "Horlg": "horlg",
   "Ilium": "ilium-legendarium",
+  "Ilium Aghor": "ilium-aghor",
   "Ilium Legendarium": "ilium-legendarium",
-  "Iliumagor": "iliumagor",
   "Illuminating": "illuminating-lantern",
   "Illuminating Lantern": "illuminating-lantern",
   "Imani": "imani-valash",
@@ -2388,8 +2383,8 @@
   "Kiara": "kiara",
   "Kindred": "kindred",
   "Kireji": "kireji",
-  "Kojin": "kojin",
-  "Kojin En": "kojin",
+  "Kojin": "kojin-en",
+  "Kojin En": "kojin-en",
   "Korath": "korath",
   "Krael": "krael",
   "Krim": "krim",
@@ -2424,7 +2419,7 @@
   "Mora": "mora",
   "Mora Mora": "mora-mora",
   "Morath": "morath",
-  "Morn": "alaric",
+  "Morn": "alaric-morn",
   "Morrigan": "morrigan",
   "Morwenna": "morwenna",
   "Mycona": "mycona",
@@ -2434,12 +2429,12 @@
   "Nahri": "ala-nahri",
   "Nanaga": "yuo-nanaga",
   "Nathalor": "nathalor",
-  "Nelis": "telorin",
+  "Nelis": "telorin-nelis",
   "Nereb": "nereb",
   "Nerian": "nerian",
-  "Nil Heen": "nil-heen",
   "Nilarem": "nilarem-kavari",
   "Nilarem Kavari": "nilarem-kavari",
+  "Nilheen": "nilheen",
   "Nischatel": "nischatel",
   "Nobunaga": "nobunaga-yudai",
   "Nobunaga Yudai": "nobunaga-yudai",
@@ -2475,7 +2470,7 @@
   "Rallice’s Cloak": "rallice-s-cloak",
   "Ramona": "ramona",
   "Rathalon": "rathalon",
-  "Rathkin": "vaerek",
+  "Rathkin": "vaerek-rathkin",
   "Raznas": "raznas-honormail",
   "Raznas Honormail": "raznas-honormail",
   "Red Army": "red-army",
@@ -2529,7 +2524,7 @@
   "Silent City": "silent-city",
   "Silver Forest": "silver-forest",
   "Silver Hole": "silver-hole",
-  "Sindelvasymor's Demise": "sindel",
+  "Sindelvasymor's Demise": "sindelvasymor",
   "Sorok": "sorok",
   "Sthistu": "sthistu",
   "Sura": "uma-sura",
@@ -2549,8 +2544,8 @@
   "Tasi": "tasi",
   "Tears of the Rains": "tears-of-the-rains",
   "Teloch": "sen-teloch-ini",
-  "Telorin": "telorin",
-  "Telorin Nelis": "telorin",
+  "Telorin": "telorin-nelis",
+  "Telorin Nelis": "telorin-nelis",
   "Telorin’s Appraisal Lens": "telorin-s-appraisal-lens",
   "Telorin’s Rune Catalog": "telorin-s-rune-catalog",
   "Telorin’s Workshop": "telorin-s-workshop",
@@ -2751,8 +2746,8 @@
   "Ungoric": "port-ungoric",
   "Uyin": "uyin",
   "Vabaldinur": "vabaldinur",
-  "Vaerek": "vaerek",
-  "Vaerek Rathkin": "vaerek",
+  "Vaerek": "vaerek-rathkin",
+  "Vaerek Rathkin": "vaerek-rathkin",
   "Vaerek’s Draconic Sight": "vaerek-s-draconic-sight",
   "Val Norein": "val-norein",
   "Valash": "imani-valash",

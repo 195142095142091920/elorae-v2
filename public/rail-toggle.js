@@ -57,7 +57,13 @@
       e.preventDefault();
       e.stopPropagation();
       if (cats) {
-        if (typeof window.__railToggle === "function") window.__railToggle();
+        if (typeof window.__railToggle === "function") {
+          window.__railToggle();
+        } else {
+          var next = !h.classList.contains("cats-rail-pinned");
+          h.classList.toggle("cats-rail-pinned", next);
+          try { localStorage.setItem("elorae-cats-rail", next ? "pinned" : "collapsed"); } catch (err) {}
+        }
       } else {
         var collapse = !h.classList.contains("toc-rail-collapsed");
         h.classList.toggle("toc-rail-collapsed", collapse);

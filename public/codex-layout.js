@@ -120,8 +120,6 @@
       Array.prototype.forEach.call(facts.children, function (li) { var n = el("li"); n.innerHTML = li.innerHTML; ul.appendChild(n); });
       side.appendChild(ul);
     }
-    var q = lore.querySelector(":scope > blockquote.art-quote");
-    if (q) { var c = q.cloneNode(true); c.className = "cx-quote"; c.removeAttribute("id"); side.appendChild(c); }
     var rel = document.getElementById("related");
     if (rel) {
       var group = null;
@@ -140,7 +138,30 @@
     lore.insertBefore(side, h2 ? h2.nextSibling : lore.firstChild);
   }
 
+  function wireQuoteLinks(lore) {
+    var qs = lore.querySelectorAll(':scope > blockquote.art-quote');
+    Array.prototype.forEach.call(qs, function (bq) {
+      var a = bq.querySelector('cite a[href^="/journal/"]');
+      var p = bq.querySelector('p');
+      if (!a || !p) return;
+      var orig = a.getAttribute('data-orig-href') || a.getAttribute('href');
+      if (!a.getAttribute('data-orig-href')) a.setAttribute('data-orig-href', orig);
+      if (orig.indexOf('?q=') !== -1) return;
+      var txt = (p.textContent || '').replace(/^[\s\u201C\u201D"'\u2018\u2019]+|[\s\u201C\u201D"'\u2018\u2019]+$/g, '').replace(/\s+/g, ' ').trim();
+      if (txt.length < 10) return;
+      var snippet = txt.slice(0, 140).trim();
+      var sep = orig.indexOf('?') === -1 ? '?' : '&';
+      a.setAttribute('href', orig + sep + 'q=' + encodeURIComponent(snippet));
+    });
+  }
+  function unwireQuoteLinks() {
+    Array.prototype.forEach.call(document.querySelectorAll('blockquote.art-quote cite a[data-orig-href]'), function (a) {
+      a.setAttribute('href', a.getAttribute('data-orig-href'));
+    });
+  }
+
   function teardown() {
+    unwireQuoteLinks();
     Array.prototype.forEach.call(document.querySelectorAll(".cx-gen"), function (n) { n.remove(); });
     row = null; root.classList.remove("cx-on", "cx-edit", "cx-dos", "cx-desc");
   }
@@ -160,6 +181,7 @@
     var lore = hostSec();
     if (!lore || !document.querySelector("main.art-body")) return;
     descCheck();
+    wireQuoteLinks(lore);
     buildSide(lore); buildPlates(lore);
     root.classList.add("cx-on");
   }

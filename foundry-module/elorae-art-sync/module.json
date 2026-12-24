@@ -1,0 +1,18 @@
+{
+  "id": "elorae-art-sync",
+  "title": "Elorae Art Rename Sync",
+  "description": "Automatically updates Actor, Token, Scene, Tile, Journal, Item, Macro, and Table image paths via Foundry's native Document.update() API when artworks are renamed in elorae.world.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Elorae"
+    }
+  ],
+  "esmodules": [
+    "scripts/art-sync.mjs"
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14"
+  }
+}

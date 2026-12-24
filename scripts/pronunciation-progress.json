@@ -1,0 +1,5363 @@
+{
+  "cursor": 535,
+  "total": 535,
+  "entries": [
+    {
+      "idx": 1,
+      "slug": "abilene-castle",
+      "title": "Abilene Castle",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AB-uh-leen KAS-ul",
+      "ipa": "/ˈæb.ə.liːn ˈkæs.əl/"
+    },
+    {
+      "idx": 2,
+      "slug": "aborog",
+      "title": "Aborog",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-BOR-og",
+      "ipa": "/əˈbɔːr.ɒɡ/"
+    },
+    {
+      "idx": 3,
+      "slug": "abor-rylith",
+      "title": "Abor’rylith",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-BOR-ih-lith",
+      "ipa": "/əˈbɔːr.ɪ.lɪθ/"
+    },
+    {
+      "idx": 4,
+      "slug": "adelaire",
+      "title": "Adelaire",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AD-uh-lair",
+      "ipa": "/ˈæd.ə.lɛər/"
+    },
+    {
+      "idx": 5,
+      "slug": "adelbern-naba",
+      "title": "Adelbern Naba",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AD-ul-burn NAH-buh",
+      "ipa": "/ˈæd.əl.bɜːrn ˈnɑː.bə/"
+    },
+    {
+      "idx": 6,
+      "slug": "aelyn",
+      "title": "Aelyn",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AY-lin",
+      "ipa": "/ˈeɪ.lɪn/"
+    },
+    {
+      "idx": 7,
+      "slug": "aghor",
+      "title": "Aghor",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-GOR",
+      "ipa": "/əˈɡɔːr/"
+    },
+    {
+      "idx": 8,
+      "slug": "aghoras",
+      "title": "Aghoras",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-GOR-us",
+      "ipa": "/əˈɡɔːr.əs/"
+    },
+    {
+      "idx": 9,
+      "slug": "ai-ishi",
+      "title": "Ai Ishi",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "EYE EE-shee",
+      "ipa": "/aɪ ˈiː.ʃi/"
+    },
+    {
+      "idx": 10,
+      "slug": "ajin-tatel",
+      "title": "Ajin’tatel",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-JIN-tuh-tel",
+      "ipa": "/əˈdʒɪn.tə.tɛl/"
+    },
+    {
+      "idx": 11,
+      "slug": "akath",
+      "title": "Akath",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-KOTH",
+      "ipa": "/əˈkɒθ/"
+    },
+    {
+      "idx": 12,
+      "slug": "ala-nahri",
+      "title": "Ala Nahri",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AH-luh NAH-ree",
+      "ipa": "/ˈɑː.lə ˈnɑː.ri/"
+    },
+    {
+      "idx": 13,
+      "slug": "alabaster-blade",
+      "title": "Alabaster Blade",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AL-uh-bas-ter BLAYD",
+      "ipa": "/ˈæl.ə.bæs.tər bleɪd/"
+    },
+    {
+      "idx": 14,
+      "slug": "alananta",
+      "title": "Alananta",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "al-NAHN-tuh",
+      "ipa": "/ælˈnɑːn.tə/"
+    },
+    {
+      "idx": 15,
+      "slug": "alaric-morn",
+      "title": "Alaric Morn",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-LAHR-ik MORN",
+      "ipa": "/əˈlɑːr.ɪk mɔːrn/"
+    },
+    {
+      "idx": 16,
+      "slug": "alcazar",
+      "title": "Alcazar",
+      "category": "locations",
+      "existing": null,
+      "status": "review",
+      "note": "Possible canon misspelling — revisit with D"
+    },
+    {
+      "idx": 17,
+      "slug": "amberhill",
+      "title": "Amberhill",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AM-ber-hil",
+      "ipa": "/ˈæm.bər.hɪl/"
+    },
+    {
+      "idx": 18,
+      "slug": "amora",
+      "title": "Amora",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-MOR-uh",
+      "ipa": "/əˈmɔːr.ə/"
+    },
+    {
+      "idx": 19,
+      "slug": "anahita",
+      "title": "Anahita",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AH-nuh-HEE-tuh",
+      "ipa": "/ˌɑː.nəˈhiː.tə/"
+    },
+    {
+      "idx": 20,
+      "slug": "andos",
+      "title": "Andos",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AN-dohs",
+      "ipa": "/ˈæn.doʊs/"
+    },
+    {
+      "idx": 21,
+      "slug": "annbokar",
+      "title": "Annbokar",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AN boh-KAR",
+      "ipa": "/ˈæn boʊˈkɑːr/",
+      "note": "Canon spelling: An Bokar"
+    },
+    {
+      "idx": 22,
+      "slug": "anoram-s-trust",
+      "title": "Anoram’s Trust",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-NOR-umz TRUST",
+      "ipa": "/əˈnɔːr.əmz trʌst/"
+    },
+    {
+      "idx": 23,
+      "slug": "aoife",
+      "title": "Aoife",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "EE-fuh",
+      "ipa": "/ˈiː.fə/"
+    },
+    {
+      "idx": 24,
+      "slug": "ara-tess",
+      "title": "Ara Tess",
+      "category": "divines",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AH-ruh TES",
+      "ipa": "/ˈɑː.rə tɛs/"
+    },
+    {
+      "idx": 25,
+      "slug": "arboretum",
+      "title": "Arboretum",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ar-buh-REE-tum",
+      "ipa": "/ˌɑːr.bəˈriː.təm/"
+    },
+    {
+      "idx": 26,
+      "slug": "archwood",
+      "title": "Archwood",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ARCH-wood",
+      "ipa": "/ˈɑːrtʃ.wʊd/"
+    },
+    {
+      "idx": 27,
+      "slug": "arleth",
+      "title": "Arleth",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AR-leth",
+      "ipa": "/ˈɑːr.lɛθ/"
+    },
+    {
+      "idx": 28,
+      "slug": "arrow-true",
+      "title": "Arrow True",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AIR-oh TROO",
+      "ipa": "/ˈɛər.oʊ truː/"
+    },
+    {
+      "idx": 29,
+      "slug": "asenia",
+      "title": "Asenia",
+      "category": "divines",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-SEN-yuh",
+      "ipa": "/əˈsɛn.jə/"
+    },
+    {
+      "idx": 30,
+      "slug": "ash-forge",
+      "title": "Ash-Forge",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ASH-forj",
+      "ipa": "/ˈæʃ.fɔːrdʒ/"
+    },
+    {
+      "idx": 31,
+      "slug": "astar",
+      "title": "Astar",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AS-tar",
+      "ipa": "/ˈæs.tɑːr/"
+    },
+    {
+      "idx": 32,
+      "slug": "aszurithice",
+      "title": "Aszurithice",
+      "category": "power",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-ZOOR-ih-thiss",
+      "ipa": "/əˈzʊər.ɪ.θɪs/"
+    },
+    {
+      "idx": 33,
+      "slug": "athag-ir",
+      "title": "Athag’ir",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-THAG-eer",
+      "ipa": "/əˈθæɡ.ɪər/"
+    },
+    {
+      "idx": 34,
+      "slug": "athenaeum",
+      "title": "Athenaeum",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-THEE-nee-um",
+      "ipa": "/əˈθiː.ni.əm/"
+    },
+    {
+      "idx": 35,
+      "slug": "auralon",
+      "title": "Auralon",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "OR-uh-lon",
+      "ipa": "/ˈɔːr.ə.lɒn/"
+    },
+    {
+      "idx": 36,
+      "slug": "avori",
+      "title": "Avori",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "uh-VOR-ee",
+      "ipa": "/əˈvɔːr.i/"
+    },
+    {
+      "idx": 37,
+      "slug": "azrat",
+      "title": "Azrat",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AZ-rat",
+      "ipa": "/ˈæz.ræt/"
+    },
+    {
+      "idx": 38,
+      "slug": "baiji-en",
+      "title": "Baiji En",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BYE-jee EN",
+      "ipa": "/ˈbaɪ.dʒi ɛn/"
+    },
+    {
+      "idx": 39,
+      "slug": "balam-river",
+      "title": "Balam River",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BAL-um RIV-er",
+      "ipa": "/ˈbæl.əm ˈrɪv.ər/"
+    },
+    {
+      "idx": 40,
+      "slug": "balamad",
+      "title": "Balamad",
+      "category": "divines",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BAL-uh-mad",
+      "ipa": "/ˈbæl.ə.mæd/"
+    },
+    {
+      "idx": 41,
+      "slug": "balambrew",
+      "title": "Balambrew",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BAL-um-broo",
+      "ipa": "/ˈbæl.əm.bruː/"
+    },
+    {
+      "idx": 42,
+      "slug": "balamwood",
+      "title": "Balamwood",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BAL-um-wood",
+      "ipa": "/ˈbæl.əm.wʊd/"
+    },
+    {
+      "idx": 43,
+      "slug": "balos",
+      "title": "Balos",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BAL-oss",
+      "ipa": "/ˈbæl.ɒs/"
+    },
+    {
+      "idx": 44,
+      "slug": "banarri",
+      "title": "Banarri",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "buh-NAH-ree",
+      "ipa": "/bəˈnɑːr.i/"
+    },
+    {
+      "idx": 45,
+      "slug": "baram",
+      "title": "Baram",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Check canon identity/context with D"
+    },
+    {
+      "idx": 46,
+      "slug": "bel-harath",
+      "title": "Bel Harath",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BEL huh-RATH",
+      "ipa": "/bɛl həˈræθ/"
+    },
+    {
+      "idx": 47,
+      "slug": "belna",
+      "title": "Belna",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BEL-nuh",
+      "ipa": "/ˈbɛl.nə/"
+    },
+    {
+      "idx": 48,
+      "slug": "benedine",
+      "title": "Benedine",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BEN-uh-dyne",
+      "ipa": "/ˈbɛn.ə.daɪn/",
+      "note": "Alt: BEN-uh-deen (/ˈbɛn.ə.diːn/) also works"
+    },
+    {
+      "idx": 49,
+      "slug": "blessing-of-cressana",
+      "title": "Blessing of Cressana",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BLES-ing uv kruh-SAH-nuh",
+      "ipa": "/ˈblɛs.ɪŋ əv krəˈsɑː.nə/"
+    },
+    {
+      "idx": 50,
+      "slug": "bloodlands",
+      "title": "Bloodlands",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BLUD-landz",
+      "ipa": "/ˈblʌd.lændz/"
+    },
+    {
+      "idx": 51,
+      "slug": "blue-vine",
+      "title": "Blue Vine",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BLOO VYN",
+      "ipa": "/bluː vaɪn/"
+    },
+    {
+      "idx": 52,
+      "slug": "boots-of-bounding",
+      "title": "Boots of Bounding",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BOOTS uv BOWN-ding",
+      "ipa": "/buːts əv ˈbaʊn.dɪŋ/"
+    },
+    {
+      "idx": 53,
+      "slug": "branach",
+      "title": "Branach",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Check canon identity/context with D"
+    },
+    {
+      "idx": 54,
+      "slug": "brigh",
+      "title": "Brigh",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BRIG",
+      "ipa": "/brɪɡ/"
+    },
+    {
+      "idx": 55,
+      "slug": "brinholm",
+      "title": "Brinholm",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BRIN-hohm",
+      "ipa": "/ˈbrɪn.hoʊm/"
+    },
+    {
+      "idx": 56,
+      "slug": "brogan",
+      "title": "Brogan",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BROH-gun",
+      "ipa": "/ˈbroʊ.ɡən/"
+    },
+    {
+      "idx": 57,
+      "slug": "broodmother",
+      "title": "Broodmother",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BROOD-muth-er",
+      "ipa": "/ˈbruːdˌmʌð.ər/"
+    },
+    {
+      "idx": 58,
+      "slug": "bubbling-vial",
+      "title": "Bubbling Vial",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "BUB-ling VYE-ul",
+      "ipa": "/ˈbʌb.lɪŋ ˈvaɪ.əl/"
+    },
+    {
+      "idx": 59,
+      "slug": "cadarinost",
+      "title": "Cadarinost",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "kuh-DAR-ih-nost",
+      "ipa": "/kəˈdɑːr.ɪ.nɒst/"
+    },
+    {
+      "idx": 60,
+      "slug": "cadarinost-falls",
+      "title": "Cadarinost Falls",
+      "category": "vignettes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "kuh-DAR-ih-nost FAWLZ",
+      "ipa": "/kəˈdɑːr.ɪ.nɒst fɔːlz/"
+    },
+    {
+      "idx": 61,
+      "slug": "callenrose",
+      "title": "Callenrose",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KAL-in-rohz",
+      "ipa": "/ˈkæl.ɪn.roʊz/"
+    },
+    {
+      "idx": 62,
+      "slug": "calor",
+      "title": "Calor",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KAL-or",
+      "ipa": "/ˈkæl.ɔːr/"
+    },
+    {
+      "idx": 63,
+      "slug": "candlelight-tomes",
+      "title": "Candlelight Tomes",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KAN-dul-lyt TOHMZ",
+      "ipa": "/ˈkæn.dəl.laɪt toʊmz/"
+    },
+    {
+      "idx": 64,
+      "slug": "caurobor",
+      "title": "Caurobor",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KOW-ruh-bor",
+      "ipa": "/ˈkaʊ.rə.bɔːr/"
+    },
+    {
+      "idx": 65,
+      "slug": "celestial-sands",
+      "title": "Celestial Sands",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "suh-LES-chul SANDZ",
+      "ipa": "/səˈlɛs.tʃəl sændz/"
+    },
+    {
+      "idx": 66,
+      "slug": "celurna",
+      "title": "Celurna",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "suh-LUR-nuh",
+      "ipa": "/səˈlɜːr.nə/"
+    },
+    {
+      "idx": 67,
+      "slug": "clarisse",
+      "title": "Clarisse",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "kluh-REES",
+      "ipa": "/kləˈriːs/"
+    },
+    {
+      "idx": 68,
+      "slug": "corvyr-norntide",
+      "title": "Corvyr Norntide",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KOR-veer NORN-tyd",
+      "ipa": "/ˈkɔːr.vɪər ˈnɔːrn.taɪd/"
+    },
+    {
+      "idx": 69,
+      "slug": "corwin-norntide",
+      "title": "Corwin Norntide",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KOR-win NORN-tyd",
+      "ipa": "/ˈkɔːr.wɪn ˈnɔːrn.taɪd/"
+    },
+    {
+      "idx": 70,
+      "slug": "cressana",
+      "title": "Cressana",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "kruh-SAH-nuh",
+      "ipa": "/krəˈsɑː.nə/"
+    },
+    {
+      "idx": 71,
+      "slug": "cursebloods",
+      "title": "Cursebloods",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KURS-bludz",
+      "ipa": "/ˈkɜːrs.blʌdz/"
+    },
+    {
+      "idx": 72,
+      "slug": "cursed-of-olesh",
+      "title": "Cursed of Olesh",
+      "category": "armies",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KURST uv oh-LESH",
+      "ipa": "/kɜːrst əv oʊˈlɛʃ/"
+    },
+    {
+      "idx": 73,
+      "slug": "cyrus",
+      "title": "Cyrus",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SYE-rus",
+      "ipa": "/ˈsaɪ.rəs/"
+    },
+    {
+      "idx": 74,
+      "slug": "daeloth",
+      "title": "Daeloth",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DAY-loth",
+      "ipa": "/ˈdeɪ.lɒθ/"
+    },
+    {
+      "idx": 75,
+      "slug": "dajin",
+      "title": "Dajin",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 76,
+      "slug": "dalamand",
+      "title": "Dalamand",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DAL-uh-mand",
+      "ipa": "/ˈdæl.ə.mænd/"
+    },
+    {
+      "idx": 77,
+      "slug": "darcdressil",
+      "title": "Darcdressil",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DARK-dres-ul",
+      "ipa": "/ˈdɑːrkˌdrɛs.əl/"
+    },
+    {
+      "idx": 78,
+      "slug": "dark-divinities",
+      "title": "Dark Divinities",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DARK dih-VIN-ih-teez",
+      "ipa": "/dɑːrk dɪˈvɪn.ɪ.tiz/"
+    },
+    {
+      "idx": 79,
+      "slug": "darkrise",
+      "title": "Darkrise",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DARK-ryz",
+      "ipa": "/ˈdɑːrk.raɪz/"
+    },
+    {
+      "idx": 80,
+      "slug": "darmstadt",
+      "title": "Darmstadt",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DARM-stat",
+      "ipa": "/ˈdɑːrm.stæt/"
+    },
+    {
+      "idx": 81,
+      "slug": "darril",
+      "title": "Darril",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DAIR-ul",
+      "ipa": "/ˈdær.əl/"
+    },
+    {
+      "idx": 82,
+      "slug": "dathenor",
+      "title": "Dathenor",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DATH-uh-nor",
+      "ipa": "/ˈdæθ.ə.nɔːr/"
+    },
+    {
+      "idx": 83,
+      "slug": "deinard",
+      "title": "Deinard",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 84,
+      "slug": "delphine",
+      "title": "Delphine",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "del-FEEN",
+      "ipa": "/dɛlˈfiːn/"
+    },
+    {
+      "idx": 85,
+      "slug": "disciples-of-the-void",
+      "title": "Disciples of the Void",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "dih-SYE-pulz uv thuh VOYD",
+      "ipa": "/dɪˈsaɪ.pəlz əv ðə vɔɪd/"
+    },
+    {
+      "idx": 86,
+      "slug": "dragonguard-of-nathalor",
+      "title": "Dragonguard of Nathalor",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DRAG-un-gard uv NATH-uh-lor",
+      "ipa": "/ˈdræɡ.ən.ɡɑːrd əv ˈnæθ.ə.lɔːr/"
+    },
+    {
+      "idx": 87,
+      "slug": "dragonlords",
+      "title": "Dragonlords",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DRAG-un-lordz",
+      "ipa": "/ˈdræɡ.ən.lɔːrdz/"
+    },
+    {
+      "idx": 88,
+      "slug": "dragonslayers-of-raim",
+      "title": "Dragonslayers of Raim",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DRAG-un-slay-erz uv RAYM",
+      "ipa": "/ˈdræɡ.ənˌsleɪ.ərz əv reɪm/"
+    },
+    {
+      "idx": 89,
+      "slug": "druid-s-instruction",
+      "title": "Druid’s Instruction",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DROO-idz in-STRUK-shun",
+      "ipa": "/ˈdruː.ɪdz ɪnˈstrʌk.ʃən/"
+    },
+    {
+      "idx": 90,
+      "slug": "dul-haarnon",
+      "title": "Dul-Haarnon",
+      "category": "the-faithful",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "DOOL-HAR-non",
+      "ipa": "/ˈduːlˌhɑːr.nɒn/"
+    },
+    {
+      "idx": 91,
+      "slug": "eig",
+      "title": "Eig",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "EEG",
+      "ipa": "/iːɡ/"
+    },
+    {
+      "idx": 92,
+      "slug": "elemental-instruction",
+      "title": "Elemental Instruction",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "el-uh-MEN-tul in-STRUK-shun",
+      "ipa": "/ˌɛl.əˈmɛn.təl ɪnˈstrʌk.ʃən/"
+    },
+    {
+      "idx": 93,
+      "slug": "elen-asva",
+      "title": "Elen Asva",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "EL-en AHS-vuh",
+      "ipa": "/ˈɛl.ɛn ˈɑːs.və/"
+    },
+    {
+      "idx": 94,
+      "slug": "elias",
+      "title": "Elias",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 95,
+      "slug": "elraim",
+      "title": "Elraim",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "el-RAYM",
+      "ipa": "/ɛlˈreɪm/"
+    },
+    {
+      "idx": 96,
+      "slug": "elrinal",
+      "title": "Elrinal",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "EL-roo-nawl",
+      "ipa": "/ˈɛl.ruː.nɔːl/",
+      "note": "Canon spelling: Elrunal"
+    },
+    {
+      "idx": 97,
+      "slug": "entet-thalane",
+      "title": "Entet Thalane",
+      "category": "the-elite",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "EN-tet thuh-LAYN",
+      "ipa": "/ˈɛn.tɛt θəˈleɪn/"
+    },
+    {
+      "idx": 98,
+      "slug": "enthar",
+      "title": "Enthar",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "EN-thar",
+      "ipa": "/ˈɛn.θɑːr/"
+    },
+    {
+      "idx": 99,
+      "slug": "eremir",
+      "title": "Eremir",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AIR eh-MEER",
+      "ipa": "/ɛər ɛˈmɪər/",
+      "note": "Canon spelling: Aer Emir"
+    },
+    {
+      "idx": 100,
+      "slug": "eren-dominion",
+      "title": "Eren Dominion",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AIR-in duh-MIN-yun",
+      "ipa": "/ˈɛər.ɪn dəˈmɪn.jən/"
+    },
+    {
+      "idx": 101,
+      "slug": "erenar",
+      "title": "Erenar",
+      "category": "divines",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "AIR-uh-nar",
+      "ipa": "/ˈɛər.ə.nɑːr/"
+    },
+    {
+      "idx": 102,
+      "slug": "eshrag",
+      "title": "Eshrag",
+      "category": "divines",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ESH-rag",
+      "ipa": "/ˈɛʃ.ræɡ/"
+    },
+    {
+      "idx": 103,
+      "slug": "etyana",
+      "title": "Etyana",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "et-YAH-nuh",
+      "ipa": "/ɛtˈjɑː.nə/"
+    },
+    {
+      "idx": 104,
+      "slug": "evresh",
+      "title": "Evresh",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ev-RESH",
+      "ipa": "/ɛvˈrɛʃ/"
+    },
+    {
+      "idx": 105,
+      "slug": "fala",
+      "title": "Fala",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FAH-luh",
+      "ipa": "/ˈfɑː.lə/"
+    },
+    {
+      "idx": 106,
+      "slug": "falan-empire",
+      "title": "Falan Empire",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FAW-lin EM-pyer",
+      "ipa": "/ˈfɔː.lɪn ˈɛm.paɪər/"
+    },
+    {
+      "idx": 107,
+      "slug": "falan-sea",
+      "title": "Falan Sea",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FAW-lin SEE",
+      "ipa": "/ˈfɔː.lɪn siː/"
+    },
+    {
+      "idx": 108,
+      "slug": "fanastan",
+      "title": "Fanastan",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FAN-uh-stan",
+      "ipa": "/ˈfæn.ə.stæn/"
+    },
+    {
+      "idx": 109,
+      "slug": "fell",
+      "title": "Fell",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FEL",
+      "ipa": "/fɛl/"
+    },
+    {
+      "idx": 110,
+      "slug": "fena",
+      "title": "Fena",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FAY-nuh",
+      "ipa": "/ˈfeɪ.nə/"
+    },
+    {
+      "idx": 111,
+      "slug": "fifth-era",
+      "title": "Fifth Era",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FIFTH EER-uh",
+      "ipa": "/fɪfθ ˈɪər.ə/"
+    },
+    {
+      "idx": 112,
+      "slug": "filibeth",
+      "title": "Filibeth",
+      "category": "kindred",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FIL-ih-beth",
+      "ipa": "/ˈfɪl.ɪ.bɛθ/"
+    },
+    {
+      "idx": 113,
+      "slug": "fire-wine",
+      "title": "Fire Wine",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FYER WYN",
+      "ipa": "/ˈfaɪər waɪn/"
+    },
+    {
+      "idx": 114,
+      "slug": "forsmith",
+      "title": "Forsmith",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FOR-smith",
+      "ipa": "/ˈfɔːr.smɪθ/"
+    },
+    {
+      "idx": 115,
+      "slug": "fort-red-eve",
+      "title": "Fort Red Eve",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FORT RED EEV",
+      "ipa": "/fɔːrt rɛd iːv/"
+    },
+    {
+      "idx": 116,
+      "slug": "frostfell-reach",
+      "title": "Frostfell Reach",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FRAWST-fel REECH",
+      "ipa": "/ˈfrɔːst.fɛl riːtʃ/"
+    },
+    {
+      "idx": 117,
+      "slug": "fyrus",
+      "title": "Fyrus",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FYE-rus",
+      "ipa": "/ˈfaɪ.rəs/"
+    },
+    {
+      "idx": 118,
+      "slug": "gadros",
+      "title": "Gadros",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GAH-drohs",
+      "ipa": "/ˈɡɑː.droʊs/"
+    },
+    {
+      "idx": 119,
+      "slug": "gaff-ban",
+      "title": "Gaff Ban",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GAF BAN",
+      "ipa": "/ɡæf bæn/"
+    },
+    {
+      "idx": 120,
+      "slug": "gajid",
+      "title": "Gajid",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GAJ EED",
+      "ipa": "/ɡædʒ iːd/",
+      "note": "Canon spelling: Gajh Ede"
+    },
+    {
+      "idx": 121,
+      "slug": "galand-helviath",
+      "title": "Galand Helviath",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GAL-ind HEL-vee-ath",
+      "ipa": "/ˈɡæl.ɪnd ˈhɛl.vi.æθ/"
+    },
+    {
+      "idx": 122,
+      "slug": "galand-s-clarity",
+      "title": "Galand’s Clarity",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GAL-indz KLAIR-ih-tee",
+      "ipa": "/ˈɡæl.ɪndz ˈklær.ɪ.ti/"
+    },
+    {
+      "idx": 123,
+      "slug": "galand-s-divine-spark",
+      "title": "Galand’s Divine Spark",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GAL-indz dih-VYN SPARK",
+      "ipa": "/ˈɡæl.ɪndz dɪˈvaɪn spɑːrk/"
+    },
+    {
+      "idx": 124,
+      "slug": "galand-s-maul",
+      "title": "Galand’s Maul",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GAL-indz MAWL",
+      "ipa": "/ˈɡæl.ɪndz mɔːl/"
+    },
+    {
+      "idx": 125,
+      "slug": "galand-s-red-scarf",
+      "title": "Galand’s Red Scarf",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GAL-indz RED SKARF",
+      "ipa": "/ˈɡæl.ɪndz rɛd skɑːrf/"
+    },
+    {
+      "idx": 126,
+      "slug": "galand-s-wings-of-light",
+      "title": "Galand’s Wings of Light",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GAL-indz WINGZ uv LYT",
+      "ipa": "/ˈɡæl.ɪndz wɪŋz əv laɪt/"
+    },
+    {
+      "idx": 127,
+      "slug": "gamorth",
+      "title": "Gamorth",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "guh-MORTH",
+      "ipa": "/ɡəˈmɔːrθ/"
+    },
+    {
+      "idx": 128,
+      "slug": "gangaran-expanse",
+      "title": "Gangaran Expanse",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "gan-GAHR-un ek-SPANS",
+      "ipa": "/ɡænˈɡɑːr.ən ɪkˈspæns/"
+    },
+    {
+      "idx": 129,
+      "slug": "gannicus",
+      "title": "Gannicus",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GAN-ih-kus",
+      "ipa": "/ˈɡæn.ɪ.kəs/"
+    },
+    {
+      "idx": 130,
+      "slug": "gimithrie",
+      "title": "Gimithrie",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "gih-MITH-ree",
+      "ipa": "/ɡɪˈmɪθ.ri/"
+    },
+    {
+      "idx": 131,
+      "slug": "glaidrogh",
+      "title": "Glaidrogh",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GLAY-droh",
+      "ipa": "/ˈɡleɪ.droʊ/"
+    },
+    {
+      "idx": 132,
+      "slug": "godtree",
+      "title": "Godtree",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GOD-tree",
+      "ipa": "/ˈɡɒd.triː/"
+    },
+    {
+      "idx": 133,
+      "slug": "golden-bastille",
+      "title": "Golden Bastille",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GOHL-din ba-STEEL",
+      "ipa": "/ˈɡoʊl.dɪn bæˈstiːl/"
+    },
+    {
+      "idx": 134,
+      "slug": "grand-porter",
+      "title": "Grand Porter",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GRAND POR-ter",
+      "ipa": "/ɡrænd ˈpɔːr.tər/"
+    },
+    {
+      "idx": 135,
+      "slug": "greeb",
+      "title": "Greeb",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 136,
+      "slug": "greenbank",
+      "title": "Greenbank",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GREEN-bank",
+      "ipa": "/ˈɡriːn.bæŋk/"
+    },
+    {
+      "idx": 137,
+      "slug": "gren",
+      "title": "Gren",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GREN",
+      "ipa": "/ɡrɛn/"
+    },
+    {
+      "idx": 138,
+      "slug": "greymoor",
+      "title": "Greymoor",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GRAY-mor",
+      "ipa": "/ˈɡreɪ.mɔːr/"
+    },
+    {
+      "idx": 139,
+      "slug": "grove-of-shiok",
+      "title": "Grove of Shiok",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "GROHV uv SHEE-ok",
+      "ipa": "/ɡroʊv əv ˈʃiː.ɒk/"
+    },
+    {
+      "idx": 140,
+      "slug": "haethlin",
+      "title": "Haethlin",
+      "category": "demonic",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HAYTH-lin",
+      "ipa": "/ˈheɪθ.lɪn/"
+    },
+    {
+      "idx": 141,
+      "slug": "haethlin-in-the-dream",
+      "title": "Haethlin in the Dream",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HAYTH-lin in thuh DREEM",
+      "ipa": "/ˈheɪθ.lɪn ɪn ðə driːm/"
+    },
+    {
+      "idx": 142,
+      "slug": "hall-of-diplomats",
+      "title": "Hall of Diplomats",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HAWL uv DIP-luh-mats",
+      "ipa": "/hɔːl əv ˈdɪp.lə.mæts/"
+    },
+    {
+      "idx": 143,
+      "slug": "hanto-han",
+      "title": "Hanto Han",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HAHN-toh HAHN",
+      "ipa": "/ˈhɑːn.toʊ hɑːn/"
+    },
+    {
+      "idx": 144,
+      "slug": "harith",
+      "title": "Harith",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 145,
+      "slug": "harrison",
+      "title": "Harrison",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HAIR-ih-sin",
+      "ipa": "/ˈhær.ɪ.sɪn/",
+      "note": "Canon spelling: Harrisen"
+    },
+    {
+      "idx": 146,
+      "slug": "haru",
+      "title": "Haru",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 147,
+      "slug": "heavy-helm",
+      "title": "Heavy Helm",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HEV-ee HELM",
+      "ipa": "/ˈhɛv.i hɛlm/"
+    },
+    {
+      "idx": 148,
+      "slug": "heldranc",
+      "title": "Heldranc",
+      "category": "power",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HEL-drahnk",
+      "ipa": "/ˈhɛl.drɑːŋk/"
+    },
+    {
+      "idx": 149,
+      "slug": "heldranc-s-fury",
+      "title": "Heldranc’s Fury",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HEL-drahnks FYOOR-ee",
+      "ipa": "/ˈhɛl.drɑːŋks ˈfjʊər.i/"
+    },
+    {
+      "idx": 150,
+      "slug": "heldranc-s-presence",
+      "title": "Heldranc’s Presence",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HEL-drahnks PREZ-ins",
+      "ipa": "/ˈhɛl.drɑːŋks ˈprɛz.ɪns/"
+    },
+    {
+      "idx": 151,
+      "slug": "hesk",
+      "title": "Hesk",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HESK",
+      "ipa": "/hɛsk/"
+    },
+    {
+      "idx": 152,
+      "slug": "high-crown",
+      "title": "High Crown",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HYE-krown",
+      "ipa": "/ˈhaɪ.kraʊn/",
+      "note": "Canon spelling: Highcrown"
+    },
+    {
+      "idx": 153,
+      "slug": "high-guard",
+      "title": "High Guard",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HYE-gard",
+      "ipa": "/ˈhaɪ.ɡɑːrd/",
+      "note": "Canon spelling: Highguard"
+    },
+    {
+      "idx": 154,
+      "slug": "high-shasir",
+      "title": "High Shasir",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HYE shah-SEER",
+      "ipa": "/haɪ ʃɑːˈsɪər/"
+    },
+    {
+      "idx": 155,
+      "slug": "highborne",
+      "title": "Highborne",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HYE-born",
+      "ipa": "/ˈhaɪ.bɔːrn/"
+    },
+    {
+      "idx": 156,
+      "slug": "holy-three",
+      "title": "Holy Three",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HOH-lee THREE",
+      "ipa": "/ˈhoʊ.li θriː/"
+    },
+    {
+      "idx": 157,
+      "slug": "horlg",
+      "title": "Horlg",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "HOR-ulg",
+      "ipa": "/ˈhɔːr.əlɡ/"
+    },
+    {
+      "idx": 158,
+      "slug": "ilium-aghor",
+      "title": "Ilium Aghor",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "IL-ee-um uh-GOR",
+      "ipa": "/ˈɪl.i.əm əˈɡɔːr/"
+    },
+    {
+      "idx": 159,
+      "slug": "ilium-legendarium",
+      "title": "Ilium Legendarium",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "IL-ee-um lej-in-DAIR-ee-um",
+      "ipa": "/ˈɪl.i.əm ˌlɛdʒ.ɪnˈdɛər.i.əm/"
+    },
+    {
+      "idx": 160,
+      "slug": "illuminating-lantern",
+      "title": "Illuminating Lantern",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ih-LOO-mih-nay-ting LAN-tern",
+      "ipa": "/ɪˈluː.mɪ.neɪ.tɪŋ ˈlæn.tərn/"
+    },
+    {
+      "idx": 161,
+      "slug": "imani-valash",
+      "title": "Imani Valash",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ih-MAH-nee vuh-LASH",
+      "ipa": "/ɪˈmɑː.ni vəˈlæʃ/"
+    },
+    {
+      "idx": 162,
+      "slug": "imroten",
+      "title": "Imroten",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "IM-roh-ten",
+      "ipa": "/ˈɪm.roʊ.tɛn/"
+    },
+    {
+      "idx": 163,
+      "slug": "ink-and-ember",
+      "title": "Ink and Ember",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "INK and EM-ber",
+      "ipa": "/ɪŋk ænd ˈɛm.bər/"
+    },
+    {
+      "idx": 164,
+      "slug": "interval",
+      "title": "Interval",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "IN-ter-vul",
+      "ipa": "/ˈɪn.tər.vəl/"
+    },
+    {
+      "idx": 165,
+      "slug": "ito-gangara",
+      "title": "Ito Gangara",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "EE-toh gan-GAHR-uh",
+      "ipa": "/ˈiː.toʊ ɡænˈɡɑːr.ə/"
+    },
+    {
+      "idx": 166,
+      "slug": "izil",
+      "title": "Izil",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "EYE-zul",
+      "ipa": "/ˈaɪ.zəl/"
+    },
+    {
+      "idx": 167,
+      "slug": "jade-cat",
+      "title": "Jade Cat",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "JAYD KAT",
+      "ipa": "/dʒeɪd kæt/"
+    },
+    {
+      "idx": 168,
+      "slug": "jakor",
+      "title": "Jakor",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "juh-KOR",
+      "ipa": "/dʒəˈkɔːr/"
+    },
+    {
+      "idx": 169,
+      "slug": "jalal",
+      "title": "Jalal",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 170,
+      "slug": "jiatra",
+      "title": "Jiatra",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "jee-AH-truh",
+      "ipa": "/dʒiˈɑː.trə/"
+    },
+    {
+      "idx": 171,
+      "slug": "kaedmon",
+      "title": "Kaedmon",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 172,
+      "slug": "kaiden",
+      "title": "Kaiden",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KYE-din",
+      "ipa": "/ˈkaɪ.dɪn/"
+    },
+    {
+      "idx": 173,
+      "slug": "kalle-golos",
+      "title": "Kalle Golos",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KAL GOH-lohs",
+      "ipa": "/kæl ˈɡoʊ.loʊs/"
+    },
+    {
+      "idx": 174,
+      "slug": "kanani",
+      "title": "Kanani",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 175,
+      "slug": "kasim",
+      "title": "Kasim",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 176,
+      "slug": "kennis",
+      "title": "Kennis",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KEN-iss",
+      "ipa": "/ˈkɛn.ɪs/",
+      "note": "Canon spelling: Kennes"
+    },
+    {
+      "idx": 177,
+      "slug": "khazari",
+      "title": "Khazari",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 178,
+      "slug": "kiara",
+      "title": "Kiara",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 179,
+      "slug": "kindred",
+      "title": "Kindred",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KIN-drid",
+      "ipa": "/ˈkɪn.drɪd/"
+    },
+    {
+      "idx": 180,
+      "slug": "kireji",
+      "title": "Kireji",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "kih-REJ-ee",
+      "ipa": "/kɪˈrɛdʒ.i/"
+    },
+    {
+      "idx": 181,
+      "slug": "kojin-en",
+      "title": "Kojin En",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KOH-jin EN",
+      "ipa": "/ˈkoʊ.dʒɪn ɛn/"
+    },
+    {
+      "idx": 182,
+      "slug": "korath",
+      "title": "Korath",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "kor-ANTH",
+      "ipa": "/kɔːrˈænθ/",
+      "note": "Canon spelling: Corranth"
+    },
+    {
+      "idx": 183,
+      "slug": "krael",
+      "title": "Krael",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KRAYL",
+      "ipa": "/kreɪl/"
+    },
+    {
+      "idx": 184,
+      "slug": "krim",
+      "title": "Krim",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "KRIM",
+      "ipa": "/krɪm/"
+    },
+    {
+      "idx": 185,
+      "slug": "kuranata",
+      "title": "Kuranata",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "koor-uh-NAH-tuh",
+      "ipa": "/ˌkʊər.əˈnɑː.tə/"
+    },
+    {
+      "idx": 186,
+      "slug": "kuroishi",
+      "title": "Kuroishi",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "koor-oh-EE-shee",
+      "ipa": "/ˌkʊər.oʊˈiː.ʃi/"
+    },
+    {
+      "idx": 187,
+      "slug": "lana",
+      "title": "Lana",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "LAH-nuh",
+      "ipa": "/ˈlɑː.nə/"
+    },
+    {
+      "idx": 188,
+      "slug": "larellan",
+      "title": "Larellan",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "luh-REL-in",
+      "ipa": "/ləˈrɛl.ɪn/"
+    },
+    {
+      "idx": 189,
+      "slug": "legacy-of-aghoras",
+      "title": "Legacy of Aghoras",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "LEG-uh-see uv uh-GOR-us",
+      "ipa": "/ˈlɛɡ.ə.si əv əˈɡɔːr.əs/"
+    },
+    {
+      "idx": 190,
+      "slug": "leonis",
+      "title": "Leonis",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "lee-OH-nis",
+      "ipa": "/liˈoʊ.nɪs/"
+    },
+    {
+      "idx": 191,
+      "slug": "light-and-shadow",
+      "title": "Light and Shadow",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "LYT and SHAD-oh",
+      "ipa": "/laɪt ænd ˈʃæd.oʊ/"
+    },
+    {
+      "idx": 192,
+      "slug": "lord-of-the-four",
+      "title": "Lord of the Four",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "LORD uv thuh FOR PIL-erz",
+      "ipa": "/lɔːrd əv ðə fɔːr ˈpɪl.ərz/",
+      "note": "Canon spelling: Lord of the Four Pillars"
+    },
+    {
+      "idx": 193,
+      "slug": "lord-s-wood",
+      "title": "Lord’s Wood",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "LORDZ WOOD",
+      "ipa": "/lɔːrdz wʊd/"
+    },
+    {
+      "idx": 194,
+      "slug": "maegoroth",
+      "title": "Maegoroth",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MAY-guh-roth",
+      "ipa": "/ˈmeɪ.ɡə.rɒθ/"
+    },
+    {
+      "idx": 195,
+      "slug": "magara",
+      "title": "Magara",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "muh-GAHR-uh",
+      "ipa": "/məˈɡɑːr.ə/"
+    },
+    {
+      "idx": 196,
+      "slug": "maius",
+      "title": "Maius",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MYE-us",
+      "ipa": "/ˈmaɪ.əs/"
+    },
+    {
+      "idx": 197,
+      "slug": "malicator",
+      "title": "Malicator",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MAL-ih-kay-ter",
+      "ipa": "/ˈmæl.ɪ.keɪ.tər/"
+    },
+    {
+      "idx": 198,
+      "slug": "malyr",
+      "title": "Malyr",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "muh-LEER",
+      "ipa": "/məˈlɪər/",
+      "note": "Alt: MAL-eer (/ˈmæl.ɪər/) also works"
+    },
+    {
+      "idx": 199,
+      "slug": "mano",
+      "title": "Mano",
+      "category": "demonic",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MAN-oh",
+      "ipa": "/ˈmæn.oʊ/"
+    },
+    {
+      "idx": 200,
+      "slug": "marisha-norntide",
+      "title": "Marisha Norntide",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "muh-RISH-uh NORN-tyd",
+      "ipa": "/məˈrɪʃ.ə ˈnɔːrn.taɪd/",
+      "note": "Alt: muh-REE-shuh NORN-tyd"
+    },
+    {
+      "idx": 201,
+      "slug": "massimo",
+      "title": "Massimo",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MAS-ih-mor",
+      "ipa": "/ˈmæs.ɪ.mɔːr/",
+      "note": "Canon spelling: Massimor"
+    },
+    {
+      "idx": 202,
+      "slug": "megana",
+      "title": "Megana",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "muh-GAH-nuh",
+      "ipa": "/məˈɡɑː.nə/",
+      "note": "Canon spelling: Magana"
+    },
+    {
+      "idx": 203,
+      "slug": "ment",
+      "title": "Ment",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MENT",
+      "ipa": "/mɛnt/"
+    },
+    {
+      "idx": 204,
+      "slug": "merv-s-crossing",
+      "title": "Merv’s Crossing",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MURVZ KRAW-sing",
+      "ipa": "/mɜːrvz ˈkrɔː.sɪŋ/"
+    },
+    {
+      "idx": 205,
+      "slug": "milana",
+      "title": "Milana",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "mih-LAH-nuh",
+      "ipa": "/mɪˈlɑː.nə/"
+    },
+    {
+      "idx": 206,
+      "slug": "minashi",
+      "title": "Minashi",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "mih-NAH-shee",
+      "ipa": "/mɪˈnɑː.ʃi/"
+    },
+    {
+      "idx": 207,
+      "slug": "mintas-fae",
+      "title": "Mintas Fae",
+      "category": "demonic",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MIN-tas FAY",
+      "ipa": "/ˈmɪn.tæs feɪ/"
+    },
+    {
+      "idx": 208,
+      "slug": "montmorian",
+      "title": "Montmorian",
+      "category": "power",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "mont-MOR-ee-in",
+      "ipa": "/mɒntˈmɔːr.i.ɪn/"
+    },
+    {
+      "idx": 209,
+      "slug": "mora",
+      "title": "Mora",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MOR-uh",
+      "ipa": "/ˈmɔːr.ə/"
+    },
+    {
+      "idx": 210,
+      "slug": "mora-mora",
+      "title": "Mora Mora",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MOR-uh MOR-uh",
+      "ipa": "/ˈmɔːr.ə ˈmɔːr.ə/"
+    },
+    {
+      "idx": 211,
+      "slug": "morath",
+      "title": "Morath",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MOR-ath",
+      "ipa": "/ˈmɔːr.æθ/"
+    },
+    {
+      "idx": 212,
+      "slug": "morrigan",
+      "title": "Morrigan",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 213,
+      "slug": "morwenna",
+      "title": "Morwenna",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 214,
+      "slug": "mycona",
+      "title": "Mycona",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "my-KOH-nuh",
+      "ipa": "/maɪˈkoʊ.nə/"
+    },
+    {
+      "idx": 215,
+      "slug": "myrna",
+      "title": "Myrna",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "MEER-nuh",
+      "ipa": "/ˈmɪər.nə/"
+    },
+    {
+      "idx": 216,
+      "slug": "nachir",
+      "title": "Nachir",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 217,
+      "slug": "nadra",
+      "title": "Nadra",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "NAH-druh",
+      "ipa": "/ˈnɑː.drə/"
+    },
+    {
+      "idx": 218,
+      "slug": "nathalor",
+      "title": "Nathalor",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "NATH-uh-lor",
+      "ipa": "/ˈnæθ.ə.lɔːr/"
+    },
+    {
+      "idx": 219,
+      "slug": "nereb",
+      "title": "Nereb",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "nuh-REB",
+      "ipa": "/nəˈrɛb/"
+    },
+    {
+      "idx": 220,
+      "slug": "nerian",
+      "title": "Nerian",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 221,
+      "slug": "nilarem-kavari",
+      "title": "Nilarem Kavari",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "nih-LAHR-im kuh-VAHR-ee",
+      "ipa": "/nɪˈlɑːr.ɪm kəˈvɑːr.i/"
+    },
+    {
+      "idx": 222,
+      "slug": "nilheen",
+      "title": "Nilheen",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "nil-HEEN",
+      "ipa": "/nɪlˈhiːn/"
+    },
+    {
+      "idx": 223,
+      "slug": "nischatel",
+      "title": "Nischatel",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "nee-shuh-TEL",
+      "ipa": "/ˌniː.ʃəˈtɛl/"
+    },
+    {
+      "idx": 224,
+      "slug": "nobunaga-yudai",
+      "title": "Nobunaga Yudai",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "noh-boo-NAH-guh YOO-dye",
+      "ipa": "/ˌnoʊ.buːˈnɑː.ɡə ˈjuː.daɪ/"
+    },
+    {
+      "idx": 225,
+      "slug": "nul",
+      "title": "Nul",
+      "category": "divines",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "NOOL",
+      "ipa": "/nuːl/"
+    },
+    {
+      "idx": 226,
+      "slug": "nura",
+      "title": "Nura",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 227,
+      "slug": "nyralshirad",
+      "title": "Nyralshirad",
+      "category": "power",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "nih-RAWL shih-RAHD",
+      "ipa": "/nɪˈrɔːl ʃɪˈrɑːd/"
+    },
+    {
+      "idx": 228,
+      "slug": "ochre-depths",
+      "title": "Ochre Depths",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "OH-ker DEPTHS",
+      "ipa": "/ˈoʊ.kər dɛpθs/"
+    },
+    {
+      "idx": 229,
+      "slug": "olesh",
+      "title": "Olesh",
+      "category": "remnants-of-thalane",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "oh-LESH",
+      "ipa": "/oʊˈlɛʃ/"
+    },
+    {
+      "idx": 230,
+      "slug": "olesh-in-the-basin-of-tears",
+      "title": "Olesh in the Basin of Tears",
+      "category": "vignettes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "oh-LESH in thuh BAY-sin uv TEERZ",
+      "ipa": "/oʊˈlɛʃ ɪn ðə ˈbeɪ.sɪn əv tɪərz/"
+    },
+    {
+      "idx": 231,
+      "slug": "paragard",
+      "title": "Paragard",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "PAIR-uh-gard",
+      "ipa": "/ˈpɛər.ə.ɡɑːrd/"
+    },
+    {
+      "idx": 232,
+      "slug": "perstrin-naba",
+      "title": "Perstrin Naba",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "PER-strin NAH-buh",
+      "ipa": "/ˈpɜːr.strɪn ˈnɑː.bə/"
+    },
+    {
+      "idx": 233,
+      "slug": "perstrin-s-tattoos",
+      "title": "Perstrin’s Tattoos",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "PER-strinz ta-TOOZ",
+      "ipa": "/ˈpɜːr.strɪnz tæˈtuːz/"
+    },
+    {
+      "idx": 234,
+      "slug": "pethengorom",
+      "title": "Pethengorom",
+      "category": "power",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "peth-EN-guh-rom",
+      "ipa": "/pɛθˈɛn.ɡə.rɒm/",
+      "note": "Audio dropped—confirm pronunciation"
+    },
+    {
+      "idx": 235,
+      "slug": "pethengorom-s-protective-prism",
+      "title": "Pethengorom’s Protective Prism",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "peth-EN-guh-romz pruh-TEK-tiv PRIZ-um",
+      "ipa": "/pɛθˈɛn.ɡə.rɒmz prəˈtɛk.tɪv ˈprɪz.əm/",
+      "note": "Audio dropped—confirm pronunciation"
+    },
+    {
+      "idx": 236,
+      "slug": "petra-blaine",
+      "title": "Petra Blaine",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "PEH-truh BLAYN",
+      "ipa": "/ˈpɛt.rə bleɪn/"
+    },
+    {
+      "idx": 237,
+      "slug": "phantom-cavern",
+      "title": "Phantom Cavern",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "FAN-tum KAV-ern",
+      "ipa": "/ˈfæn.təm ˈkæv.ərn/"
+    },
+    {
+      "idx": 238,
+      "slug": "pink-sapling",
+      "title": "Pink Sapling",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "PINK SAP-ling",
+      "ipa": "/pɪŋk ˈsæp.lɪŋ/"
+    },
+    {
+      "idx": 239,
+      "slug": "port-ungoric",
+      "title": "Port Ungoric",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "PORT un-GOR-ik",
+      "ipa": "/pɔːrt ʌnˈɡɔːr.ɪk/",
+      "note": "Audio dropped—confirm pronunciation"
+    },
+    {
+      "idx": 240,
+      "slug": "primwyn",
+      "title": "Primwyn",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "PRIM-win",
+      "ipa": "/ˈprɪm.wɪn/"
+    },
+    {
+      "idx": 241,
+      "slug": "primwyn-s-throne-room",
+      "title": "Primwyn’s Throne Room",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "PRIM-winz THROHN ROOM",
+      "ipa": "/ˈprɪm.wɪnz θroʊn ruːm/"
+    },
+    {
+      "idx": 242,
+      "slug": "quenala",
+      "title": "Quenala",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "kweh-NAH-luh",
+      "ipa": "/kwɛˈnɑː.lə/",
+      "note": "Audio dropped—confirm if needed"
+    },
+    {
+      "idx": 243,
+      "slug": "raith",
+      "title": "Raith",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RAYTH",
+      "ipa": "/reɪθ/"
+    },
+    {
+      "idx": 244,
+      "slug": "rallice-anoram",
+      "title": "Rallice Anoram",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RAL-iss uh-NOR-um",
+      "ipa": "/ˈræl.ɪs əˈnɔːr.əm/",
+      "note": "Audio dropped—confirm if needed"
+    },
+    {
+      "idx": 245,
+      "slug": "rallice-s-cloak",
+      "title": "Rallice’s Cloak",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RAL-iss-iz KLOHK",
+      "ipa": "/ˈræl.ɪs.ɪz kloʊk/"
+    },
+    {
+      "idx": 246,
+      "slug": "ramona",
+      "title": "Ramona",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 247,
+      "slug": "rathalon",
+      "title": "Rathalon",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RATH-uh-lon",
+      "ipa": "/ˈræθ.ə.lɒn/",
+      "note": "Audio dropped—confirm if needed"
+    },
+    {
+      "idx": 248,
+      "slug": "raznas-honormail",
+      "title": "Raznas Honormail",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RAZ-nas ON-er-mayl",
+      "ipa": "/ˈræz.næs ˈɒn.ər.meɪl/",
+      "note": "Audio dropped—confirm if needed"
+    },
+    {
+      "idx": 249,
+      "slug": "red-army",
+      "title": "Red Army",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RED AR-mee",
+      "ipa": "/rɛd ˈɑːr.mi/"
+    },
+    {
+      "idx": 250,
+      "slug": "red-hill",
+      "title": "Red Hill",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RED HIL",
+      "ipa": "/rɛd hɪl/"
+    },
+    {
+      "idx": 251,
+      "slug": "red-scourge",
+      "title": "Red Scourge",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RED SKURJ",
+      "ipa": "/rɛd skɜːrdʒ/"
+    },
+    {
+      "idx": 252,
+      "slug": "redroot",
+      "title": "Redroot",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RED-root",
+      "ipa": "/ˈrɛd.ruːt/"
+    },
+    {
+      "idx": 253,
+      "slug": "reliquary",
+      "title": "Reliquary",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "REL-ih-kwair-ee",
+      "ipa": "/ˈrɛl.ɪ.kwɛər.i/"
+    },
+    {
+      "idx": 254,
+      "slug": "remnants-of-thalane",
+      "title": "Remnants of Thalane",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "REM-nunts uv thuh-LAYN",
+      "ipa": "/ˈrɛm.nənts əv θəˈleɪn/"
+    },
+    {
+      "idx": 255,
+      "slug": "remsfall-harbour",
+      "title": "Remsfall Harbour",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "REMZ-fawl HAR-ber",
+      "ipa": "/ˈrɛmz.fɔːl ˈhɑːr.bər/"
+    },
+    {
+      "idx": 256,
+      "slug": "revenant-host",
+      "title": "Revenant Host",
+      "category": "armies",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "REV-uh-nunt HOHST",
+      "ipa": "/ˈrɛv.ə.nənt hoʊst/"
+    },
+    {
+      "idx": 257,
+      "slug": "rippling-river",
+      "title": "Rippling River",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RIP-ling RIV-er",
+      "ipa": "/ˈrɪp.lɪŋ ˈrɪv.ər/"
+    },
+    {
+      "idx": 258,
+      "slug": "road-of-victory",
+      "title": "Road of Victory",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ROHD uv VIK-ter-ee",
+      "ipa": "/roʊd əv ˈvɪk.tər.i/"
+    },
+    {
+      "idx": 259,
+      "slug": "rojad",
+      "title": "Rojad",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 260,
+      "slug": "romels",
+      "title": "Romels",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 261,
+      "slug": "ronan",
+      "title": "Ronan",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ROH-nun",
+      "ipa": "/ˈroʊ.nən/"
+    },
+    {
+      "idx": 262,
+      "slug": "ruins-of-dhe-buad",
+      "title": "Ruins of Dhe Buad",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ROO-inz uv deh-BWAHD",
+      "ipa": "/ˈruː.ɪnz əv dɛˈbwɑːd/"
+    },
+    {
+      "idx": 263,
+      "slug": "salaseth",
+      "title": "Salaseth",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SAL-uh-seth",
+      "ipa": "/ˈsæl.ə.sɛθ/"
+    },
+    {
+      "idx": 264,
+      "slug": "salhinurash",
+      "title": "Salhinurash",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "sal-hin-OOR-ash",
+      "ipa": "/ˌsæl.hɪnˈʊər.æʃ/"
+    },
+    {
+      "idx": 265,
+      "slug": "salty-sands",
+      "title": "Salty Sands",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SAWL-tee SANDZ",
+      "ipa": "/ˈsɔːl.ti sændz/"
+    },
+    {
+      "idx": 266,
+      "slug": "salyo",
+      "title": "Salyo",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SOW-lee-oh VEF-uh",
+      "ipa": "/ˈsaʊ.li.oʊ ˈvɛf.ə/",
+      "note": "Canon spelling: Sowlio Veffe"
+    },
+    {
+      "idx": 267,
+      "slug": "salyon-din",
+      "title": "Salyon Din",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 268,
+      "slug": "samafi",
+      "title": "Samafi",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "suh-MAH-fee",
+      "ipa": "/səˈmɑː.fi/"
+    },
+    {
+      "idx": 269,
+      "slug": "samara",
+      "title": "Samara",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 270,
+      "slug": "sanctum-ward",
+      "title": "Sanctum Ward",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SANK-tum WARD",
+      "ipa": "/ˈsæŋk.təm wɔːrd/"
+    },
+    {
+      "idx": 271,
+      "slug": "sandstorm",
+      "title": "Sandstorm",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SAND-storm",
+      "ipa": "/ˈsænd.stɔːrm/"
+    },
+    {
+      "idx": 272,
+      "slug": "saoirse",
+      "title": "Saoirse",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SUR-shuh",
+      "ipa": "/ˈsɜːr.ʃə/"
+    },
+    {
+      "idx": 273,
+      "slug": "saoirse-s-arlethian-tide",
+      "title": "Saoirse's Arlethian Tide",
+      "category": "vignettes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SUR-shuz ar-LETH-ee-in TYD",
+      "ipa": "/ˈsɜːr.ʃəz ɑːrˈlɛθ.i.ɪn taɪd/"
+    },
+    {
+      "idx": 274,
+      "slug": "sar-sareen",
+      "title": "Sar Sareen",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SAR suh-REEN",
+      "ipa": "/sɑːr səˈriːn/"
+    },
+    {
+      "idx": 275,
+      "slug": "saystone-road",
+      "title": "Saystone Road",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SAY-stohn ROHD",
+      "ipa": "/ˈseɪ.stoʊn roʊd/"
+    },
+    {
+      "idx": 276,
+      "slug": "sceeia",
+      "title": "Sceeia",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SEE-uh",
+      "ipa": "/ˈsiː.ə/"
+    },
+    {
+      "idx": 277,
+      "slug": "scourgeslayers",
+      "title": "Scourgeslayers",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SKURJ-slay-erz",
+      "ipa": "/ˈskɜːrdʒˌsleɪ.ərz/"
+    },
+    {
+      "idx": 278,
+      "slug": "second-age",
+      "title": "Second Age",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SEK-und AYJ",
+      "ipa": "/ˈsɛk.ənd eɪdʒ/"
+    },
+    {
+      "idx": 279,
+      "slug": "sen-teloch-ini",
+      "title": "Sen Teloch Ini",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SEN tuh-LOK EE-nee",
+      "ipa": "/sɛn təˈlɒk ˈiː.ni/"
+    },
+    {
+      "idx": 280,
+      "slug": "serana",
+      "title": "Serana",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "suh-RAH-nuh",
+      "ipa": "/səˈrɑː.nə/"
+    },
+    {
+      "idx": 281,
+      "slug": "shiok",
+      "title": "Shiok",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SHEE-ok",
+      "ipa": "/ˈʃiː.ɒk/"
+    },
+    {
+      "idx": 282,
+      "slug": "shune",
+      "title": "Shune",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SHOON",
+      "ipa": "/ʃuːn/"
+    },
+    {
+      "idx": 283,
+      "slug": "shune-s-basin",
+      "title": "Shune's Basin",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SHOONZ BAY-sin",
+      "ipa": "/ʃuːnz ˈbeɪ.sɪn/"
+    },
+    {
+      "idx": 284,
+      "slug": "shune-s-sap",
+      "title": "Shune’s Sap",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SHOONZ SAP",
+      "ipa": "/ʃuːnz sæp/"
+    },
+    {
+      "idx": 285,
+      "slug": "silar-scorria",
+      "title": "Silar Scorria",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "sih-LAR SKOR-ee-uh",
+      "ipa": "/sɪˈlɑːr ˈskɔːr.i.ə/"
+    },
+    {
+      "idx": 286,
+      "slug": "silar-s-spectral-claw",
+      "title": "Silar’s Spectral Claw",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "sih-LARZ SPEK-trul KLAW",
+      "ipa": "/sɪˈlɑːrz ˈspɛk.trəl klɔː/"
+    },
+    {
+      "idx": 287,
+      "slug": "silent-city",
+      "title": "Silent City",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SYE-lint SIT-ee",
+      "ipa": "/ˈsaɪ.lɪnt ˈsɪt.i/"
+    },
+    {
+      "idx": 288,
+      "slug": "silver-forest",
+      "title": "Silver Forest",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SIL-ver FOR-ist",
+      "ipa": "/ˈsɪl.vər ˈfɔːr.ɪst/"
+    },
+    {
+      "idx": 289,
+      "slug": "silver-hole",
+      "title": "Silver Hole",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SIL-ver HOHL",
+      "ipa": "/ˈsɪl.vər hoʊl/"
+    },
+    {
+      "idx": 290,
+      "slug": "sindelvasymor",
+      "title": "Sindelvasymor",
+      "category": "the-elite",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "sin-del-VAS-ih-mor",
+      "ipa": "/ˌsɪn.dɛlˈvæs.ɪ.mɔːr/"
+    },
+    {
+      "idx": 291,
+      "slug": "sorok",
+      "title": "Sorok",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "suh-ROOK",
+      "ipa": "/səˈrʊk/",
+      "note": "Canon spelling: Serukh"
+    },
+    {
+      "idx": 292,
+      "slug": "sthistu",
+      "title": "Sthistu",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "sih-THISS-too",
+      "ipa": "/sɪˈθɪs.tuː/"
+    },
+    {
+      "idx": 293,
+      "slug": "sura-and-sana",
+      "title": "Sura and Sana",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SOOR-uh and SAH-nuh",
+      "ipa": "/ˈsʊər.ə ænd ˈsɑː.nə/"
+    },
+    {
+      "idx": 294,
+      "slug": "sword-of-torados",
+      "title": "Sword of Torados",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SORD uv TOR-uh-dohs",
+      "ipa": "/sɔːrd əv ˈtɔːr.ə.doʊs/"
+    },
+    {
+      "idx": 295,
+      "slug": "syr-sable",
+      "title": "Syr Sable",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "SEER SAY-bul",
+      "ipa": "/sɪər ˈseɪ.bəl/"
+    },
+    {
+      "idx": 296,
+      "slug": "taer-para",
+      "title": "Taer Para",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "TAIR PAH-ruh",
+      "ipa": "/tɛər ˈpɑː.rə/"
+    },
+    {
+      "idx": 297,
+      "slug": "talar",
+      "title": "Talar",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "tuh-LAR",
+      "ipa": "/təˈlɑːr/"
+    },
+    {
+      "idx": 298,
+      "slug": "taleera",
+      "title": "Taleera",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "tuh-LEER-uh",
+      "ipa": "/təˈlɪər.ə/"
+    },
+    {
+      "idx": 299,
+      "slug": "talke",
+      "title": "Talke",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "TALK",
+      "ipa": "/tælk/"
+    },
+    {
+      "idx": 300,
+      "slug": "tameth",
+      "title": "Tameth",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "TAM-ith",
+      "ipa": "/ˈtæm.ɪθ/"
+    },
+    {
+      "idx": 301,
+      "slug": "tariq",
+      "title": "Tariq",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "TAIR-ik",
+      "ipa": "/ˈtær.ɪk/"
+    },
+    {
+      "idx": 302,
+      "slug": "tarkal",
+      "title": "Tarkal",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 303,
+      "slug": "tarmelian",
+      "title": "Tarmelian",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "tar-MEL-ee-in",
+      "ipa": "/tɑːrˈmɛl.i.ɪn/",
+      "note": "Canon spelling: Tarmellion"
+    },
+    {
+      "idx": 304,
+      "slug": "tarn",
+      "title": "Tarn",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "TARN",
+      "ipa": "/tɑːrn/"
+    },
+    {
+      "idx": 305,
+      "slug": "tasi",
+      "title": "Tasi",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "TAH-see",
+      "ipa": "/ˈtɑː.si/"
+    },
+    {
+      "idx": 306,
+      "slug": "tears-of-the-rains",
+      "title": "Tears of the Rains",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "TEERZ uv thuh RAYNZ",
+      "ipa": "/tɪərz əv ðə reɪnz/"
+    },
+    {
+      "idx": 307,
+      "slug": "telorin-nelis",
+      "title": "Telorin Nelis",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "tuh-LOR-in NEL-iss",
+      "ipa": "/təˈlɔːr.ɪn ˈnɛl.ɪs/"
+    },
+    {
+      "idx": 308,
+      "slug": "telorin-s-appraisal-lens",
+      "title": "Telorin’s Appraisal Lens",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "tuh-LOR-inz uh-PRAY-zul LENZ",
+      "ipa": "/təˈlɔːr.ɪnz əˈpreɪ.zəl lɛnz/"
+    },
+    {
+      "idx": 309,
+      "slug": "telorin-s-rune-catalog",
+      "title": "Telorin’s Rune Catalog",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "tuh-LOR-inz ROON KAT-uh-log",
+      "ipa": "/təˈlɔːr.ɪnz ruːn ˈkæt.ə.lɒɡ/"
+    },
+    {
+      "idx": 310,
+      "slug": "telorin-s-workshop",
+      "title": "Telorin’s Workshop",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "tuh-LOR-inz WURK-shop",
+      "ipa": "/təˈlɔːr.ɪnz ˈwɜːrk.ʃɒp/"
+    },
+    {
+      "idx": 311,
+      "slug": "tenn",
+      "title": "Tenn",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "TEN",
+      "ipa": "/tɛn/"
+    },
+    {
+      "idx": 312,
+      "slug": "thalancord",
+      "title": "Thalancord",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "THAL-in-kord",
+      "ipa": "/ˈθæl.ɪn.kɔːrd/"
+    },
+    {
+      "idx": 313,
+      "slug": "thalancord-s-arrival",
+      "title": "Thalancord's Arrival",
+      "category": "vignettes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "THAL-in-kordz uh-RYE-vul",
+      "ipa": "/ˈθæl.ɪn.kɔːrdz əˈraɪ.vəl/"
+    },
+    {
+      "idx": 314,
+      "slug": "the-accursed-altar",
+      "title": "The Accursed Altar",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh uh-KUR-sid AWL-ter",
+      "ipa": "/ðə əˈkɜːr.sɪd ˈɔːl.tər/"
+    },
+    {
+      "idx": 315,
+      "slug": "the-adarans",
+      "title": "The Adarans",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh uh-DAHR-unz",
+      "ipa": "/ðə əˈdɑːr.ənz/",
+      "note": "Canon spelling: The Adahrans"
+    },
+    {
+      "idx": 316,
+      "slug": "the-air-wisps",
+      "title": "The Air Wisps",
+      "category": "armaments",
+      "existing": null,
+      "status": "review",
+      "note": "REMOVE article (requested by D)"
+    },
+    {
+      "idx": 317,
+      "slug": "the-archive-of-pethengorom",
+      "title": "The Archive of Pethengorom",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh AR-kyv uv peth-EN-guh-rom",
+      "ipa": "/ðə ˈɑːr.kaɪv əv pɛθˈɛn.ɡə.rɒm/"
+    },
+    {
+      "idx": 318,
+      "slug": "the-armor-potency-runes",
+      "title": "The Armor Potency Runes",
+      "category": "armaments",
+      "existing": null,
+      "status": "review",
+      "note": "REMOVE article (requested by D)"
+    },
+    {
+      "idx": 319,
+      "slug": "the-ashen-houses",
+      "title": "The Ashen Houses",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh ASH-in HOW-ziz",
+      "ipa": "/ðə ˈæʃ.ɪn ˈhaʊ.zɪz/"
+    },
+    {
+      "idx": 320,
+      "slug": "the-aviary-of-nathalor",
+      "title": "The Aviary of Nathalor",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh AY-vee-air-ee uv NATH-uh-lor",
+      "ipa": "/ðə ˈeɪ.vi.ɛər.i əv ˈnæθ.ə.lɔːr/"
+    },
+    {
+      "idx": 321,
+      "slug": "the-axe-of-mano",
+      "title": "The Axe of Mano",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh AKS uv MAN-oh",
+      "ipa": "/ðə æks əv ˈmæn.oʊ/"
+    },
+    {
+      "idx": 322,
+      "slug": "the-battle-cant",
+      "title": "The Battle Cant",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh BAT-ul KANT",
+      "ipa": "/ðə ˈbæt.əl kænt/"
+    },
+    {
+      "idx": 323,
+      "slug": "the-beastmaster",
+      "title": "The Beastmaster",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh BEEST-mas-ter",
+      "ipa": "/ðə ˈbiːstˌmæs.tər/"
+    },
+    {
+      "idx": 324,
+      "slug": "the-beckoning-bell",
+      "title": "The Beckoning Bell",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh BEK-un-ing BEL",
+      "ipa": "/ðə ˈbɛk.ə.nɪŋ bɛl/"
+    },
+    {
+      "idx": 325,
+      "slug": "the-bewitching-bloom",
+      "title": "The Bewitching Bloom",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh bih-WICH-ing BLOOM",
+      "ipa": "/ðə bɪˈwɪtʃ.ɪŋ bluːm/"
+    },
+    {
+      "idx": 326,
+      "slug": "the-bloated-one",
+      "title": "The Bloated One",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh BLOH-tid WUN",
+      "ipa": "/ðə ˈbloʊ.tɪd wʌn/"
+    },
+    {
+      "idx": 327,
+      "slug": "the-bloom-tenders",
+      "title": "The Bloom Tenders",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh BLOOM TEN-derz",
+      "ipa": "/ðə bluːm ˈtɛn.dərz/"
+    },
+    {
+      "idx": 328,
+      "slug": "the-blooms-of-the-celestial-sands",
+      "title": "The Blooms of the Celestial Sands",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh BLOOMZ uv thuh suh-LES-chul SANDZ",
+      "ipa": "/ðə bluːmz əv ðə səˈlɛs.tʃəl sændz/"
+    },
+    {
+      "idx": 329,
+      "slug": "the-boon-of-the-crimson-moon",
+      "title": "The Boon of the Crimson Moon",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh BOON uv thuh KRIM-zin MOON",
+      "ipa": "/ðə buːn əv ðə ˈkrɪm.zɪn muːn/"
+    },
+    {
+      "idx": 330,
+      "slug": "the-breach",
+      "title": "The Breach",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh BREECH",
+      "ipa": "/ðə briːtʃ/"
+    },
+    {
+      "idx": 331,
+      "slug": "the-breath-of-aszurithice",
+      "title": "The Breath of Aszurithice",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh BRETH uv uh-ZOOR-ih-thiss",
+      "ipa": "/ðə brɛθ əv əˈzʊər.ɪ.θɪs/"
+    },
+    {
+      "idx": 332,
+      "slug": "the-broken-black-gem",
+      "title": "The Broken Black Gem",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh BROH-kin BLAK JEM",
+      "ipa": "/ðə ˈbroʊ.kɪn blæk dʒɛm/"
+    },
+    {
+      "idx": 333,
+      "slug": "the-cage-over-the-pit",
+      "title": "The Cage over the Pit",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh KAYJ OH-ver thuh PIT",
+      "ipa": "/ðə keɪdʒ ˈoʊ.vər ðə pɪt/"
+    },
+    {
+      "idx": 334,
+      "slug": "the-chamber-of-the-fallen",
+      "title": "The Chamber of the Fallen",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh CHAYM-ber uv thuh FAW-lin",
+      "ipa": "/ðə ˈtʃeɪm.bər əv ðə ˈfɔː.lɪn/"
+    },
+    {
+      "idx": 335,
+      "slug": "the-champions-of-celurna",
+      "title": "The Champions of Celurna",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh CHAM-pee-inz uv suh-LUR-nuh",
+      "ipa": "/ðə ˈtʃæm.pi.ɪnz əv səˈlɜːr.nə/"
+    },
+    {
+      "idx": 336,
+      "slug": "the-chapel-of-amora",
+      "title": "The Chapel of Amora",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh CHAP-ul uv uh-MOR-uh",
+      "ipa": "/ðə ˈtʃæp.əl əv əˈmɔːr.ə/"
+    },
+    {
+      "idx": 337,
+      "slug": "the-chapel-of-astar",
+      "title": "The Chapel of Astar",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh CHAP-ul uv AS-tar",
+      "ipa": "/ðə ˈtʃæp.əl əv ˈæs.tɑːr/"
+    },
+    {
+      "idx": 338,
+      "slug": "the-city-of-pine",
+      "title": "The City of Pine",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SIT-ee uv PYN",
+      "ipa": "/ðə ˈsɪt.i əv paɪn/",
+      "note": "Canon spelling: The City of Pyne"
+    },
+    {
+      "idx": 339,
+      "slug": "the-cleansing-scroll",
+      "title": "The Cleansing Scroll",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh KLEN-zing SKROHL",
+      "ipa": "/ðə ˈklɛn.zɪŋ skroʊl/"
+    },
+    {
+      "idx": 340,
+      "slug": "the-conversion-rite",
+      "title": "The Conversion Rite",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh kun-VUR-zhun RYT",
+      "ipa": "/ðə kənˈvɜːr.ʒən raɪt/"
+    },
+    {
+      "idx": 341,
+      "slug": "the-curse-of-the-huntress",
+      "title": "The Curse of the Huntress",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh KURS uv thuh HUN-tris",
+      "ipa": "/ðə kɜːrs əv ðə ˈhʌn.trɪs/"
+    },
+    {
+      "idx": 342,
+      "slug": "the-curseblood-hunters",
+      "title": "The Curseblood Hunters",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh KURS-blud HUN-terz",
+      "ipa": "/ðə ˈkɜːrs.blʌd ˈhʌn.tərz/"
+    },
+    {
+      "idx": 343,
+      "slug": "the-cursebreakers",
+      "title": "The Cursebreakers",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh KURS-bray-kerz",
+      "ipa": "/ðə ˈkɜːrsˌbreɪ.kərz/"
+    },
+    {
+      "idx": 344,
+      "slug": "the-damura",
+      "title": "The Damura",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh duh-MOOR-uh",
+      "ipa": "/ðə dəˈmʊər.ə/"
+    },
+    {
+      "idx": 345,
+      "slug": "the-deadstone-cells",
+      "title": "The Deadstone Cells",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh DED-stohn SELZ",
+      "ipa": "/ðə ˈdɛd.stoʊn sɛlz/"
+    },
+    {
+      "idx": 346,
+      "slug": "the-desecrated-tree",
+      "title": "The Desecrated Tree",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh DES-ih-kray-tid TREE",
+      "ipa": "/ðə ˈdɛs.ɪ.kreɪ.tɪd triː/"
+    },
+    {
+      "idx": 347,
+      "slug": "the-dimensional-portals",
+      "title": "The Dimensional Portals",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh dih-MEN-shun-ul POR-tulz",
+      "ipa": "/ðə dɪˈmɛn.ʃən.əl ˈpɔːr.təlz/"
+    },
+    {
+      "idx": 348,
+      "slug": "the-dragonfire-of-heldranc",
+      "title": "The Dragonfire of Heldranc",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh DRAG-un-fyer uv HEL-drahnk",
+      "ipa": "/ðə ˈdræɡ.ən.faɪər əv ˈhɛl.drɑːŋk/"
+    },
+    {
+      "idx": 349,
+      "slug": "the-dragonslayer-s-glaive",
+      "title": "The Dragonslayer’s Glaive",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh DRAG-un-slay-erz GLAYV",
+      "ipa": "/ðə ˈdræɡ.ənˌsleɪ.ərz ɡleɪv/"
+    },
+    {
+      "idx": 350,
+      "slug": "the-dreamless-elixirs",
+      "title": "The Dreamless Elixirs",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh DREEM-lis ih-LIK-serz",
+      "ipa": "/ðə ˈdriːm.lɪs ɪˈlɪk.sərz/"
+    },
+    {
+      "idx": 351,
+      "slug": "the-druids-of-athag-ir",
+      "title": "The Druids of Athag’ir",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh DROO-idz uv uh-THAG-eer",
+      "ipa": "/ðə ˈdruː.ɪdz əv əˈθæɡ.ɪər/"
+    },
+    {
+      "idx": 352,
+      "slug": "the-ebon-raiment",
+      "title": "The Ebon Raiment",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh EB-in RAY-mint",
+      "ipa": "/ðə ˈɛb.ɪn ˈreɪ.mɪnt/"
+    },
+    {
+      "idx": 353,
+      "slug": "the-elder-gods",
+      "title": "The Elder Gods",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh EL-der GODZ",
+      "ipa": "/ðə ˈɛl.dər ɡɒdz/"
+    },
+    {
+      "idx": 354,
+      "slug": "the-elite",
+      "title": "The Elite",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh ih-LEET",
+      "ipa": "/ðə ɪˈliːt/"
+    },
+    {
+      "idx": 355,
+      "slug": "the-embered-sword",
+      "title": "The Embered Sword",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh EM-berd SORD",
+      "ipa": "/ðə ˈɛm.bərd sɔːrd/"
+    },
+    {
+      "idx": 356,
+      "slug": "the-empire-of-raim",
+      "title": "The Empire of Raim",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh EM-pyer uv RAYM",
+      "ipa": "/ðə ˈɛm.paɪər əv reɪm/"
+    },
+    {
+      "idx": 357,
+      "slug": "the-empire-of-reim",
+      "title": "The Empire of Reim",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "REMOVE duplicate article — only The Empire of Raim (R-A-I-M) exists"
+    },
+    {
+      "idx": 358,
+      "slug": "the-entertainer-s-lute",
+      "title": "The Entertainer’s Lute",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh en-ter-TAY-nerz LOOT",
+      "ipa": "/ðə ˌɛn.tərˈteɪ.nərz luːt/"
+    },
+    {
+      "idx": 359,
+      "slug": "the-everdark",
+      "title": "The Everdark",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh EV-er-dark",
+      "ipa": "/ðə ˈɛv.ər.dɑːrk/"
+    },
+    {
+      "idx": 360,
+      "slug": "the-extending-blade",
+      "title": "The Extending Blade",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh ek-STEN-ding BLAYD",
+      "ipa": "/ðə ɪkˈstɛn.dɪŋ bleɪd/"
+    },
+    {
+      "idx": 361,
+      "slug": "the-eyes-of-the-red-scourge",
+      "title": "The Eyes of the Red Scourge",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh EYEZ uv thuh RED SKURJ",
+      "ipa": "/ðə aɪz əv ðə rɛd skɜːrdʒ/"
+    },
+    {
+      "idx": 362,
+      "slug": "the-fade-root",
+      "title": "The Fade Root",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh FAYD ROOT",
+      "ipa": "/ðə feɪd ruːt/"
+    },
+    {
+      "idx": 363,
+      "slug": "the-fading",
+      "title": "The Fading",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh FAY-ding",
+      "ipa": "/ðə ˈfeɪ.dɪŋ/"
+    },
+    {
+      "idx": 364,
+      "slug": "the-five-paths",
+      "title": "The Five Paths",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh FYV PATHZ",
+      "ipa": "/ðə faɪv pæθs/"
+    },
+    {
+      "idx": 365,
+      "slug": "the-forest-folk",
+      "title": "The Forest Folk",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh FOR-ist FOHK",
+      "ipa": "/ðə ˈfɔːr.ɪst foʊk/"
+    },
+    {
+      "idx": 366,
+      "slug": "the-fourth-age",
+      "title": "The Fourth Age",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh FORTH AYJ",
+      "ipa": "/ðə fɔːrθ eɪdʒ/"
+    },
+    {
+      "idx": 367,
+      "slug": "the-fourth-rank-spell-scrolls",
+      "title": "The Fourth-Rank Spell Scrolls",
+      "category": "armaments",
+      "existing": null,
+      "status": "review",
+      "note": "REMOVE article (requested by D)"
+    },
+    {
+      "idx": 368,
+      "slug": "the-fragments-of-the-god-stone",
+      "title": "The Fragments of the God Stone",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh FRAG-mints uv thuh GOD STOHN",
+      "ipa": "/ðə ˈfræɡ.mɪnts əv ðə ɡɒd stoʊn/"
+    },
+    {
+      "idx": 369,
+      "slug": "the-game-of-gambit",
+      "title": "The Game of Gambit",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GAYM uv GAM-bit",
+      "ipa": "/ðə ɡeɪm əv ˈɡæm.bɪt/"
+    },
+    {
+      "idx": 370,
+      "slug": "the-giant-scorpions",
+      "title": "The Giant Scorpions",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh JYE-int SKOR-pee-inz",
+      "ipa": "/ðə ˈdʒaɪ.ɪnt ˈskɔːr.pi.ɪnz/"
+    },
+    {
+      "idx": 371,
+      "slug": "the-glaurfeldt",
+      "title": "The Glaurfeldt",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GLOW-er-felt",
+      "ipa": "/ðə ˈɡlaʊ.ər.fɛlt/"
+    },
+    {
+      "idx": 372,
+      "slug": "the-gnawing-worms",
+      "title": "The Gnawing Worms",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh NAW-ing WURMZ",
+      "ipa": "/ðə ˈnɔː.ɪŋ wɜːrmz/"
+    },
+    {
+      "idx": 373,
+      "slug": "the-god-tree-cutting",
+      "title": "The God Tree Cutting",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GOD TREE KUT-ing",
+      "ipa": "/ðə ɡɒd triː ˈkʌt.ɪŋ/"
+    },
+    {
+      "idx": 374,
+      "slug": "the-godfall",
+      "title": "The Godfall",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GOD-fawl",
+      "ipa": "/ðə ˈɡɒd.fɔːl/"
+    },
+    {
+      "idx": 375,
+      "slug": "the-golden-apples",
+      "title": "The Golden Apples",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GOHL-din AP-ulz",
+      "ipa": "/ðə ˈɡoʊl.dɪn ˈæp.əlz/"
+    },
+    {
+      "idx": 376,
+      "slug": "the-grappling-arrows",
+      "title": "The Grappling Arrows",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GRAP-ling AIR-ohz",
+      "ipa": "/ðə ˈɡræp.lɪŋ ˈɛər.oʊz/"
+    },
+    {
+      "idx": 377,
+      "slug": "the-great-green-domain",
+      "title": "The Great Green Domain",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GRAYT GREEN doh-MAYN",
+      "ipa": "/ðə ɡreɪt ɡriːn doʊˈmeɪn/"
+    },
+    {
+      "idx": 378,
+      "slug": "the-great-wheel",
+      "title": "The Great Wheel",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GRAYT WEEL",
+      "ipa": "/ðə ɡreɪt wiːl/"
+    },
+    {
+      "idx": 379,
+      "slug": "the-greater-staff-of-healing",
+      "title": "The Greater Staff of Healing",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GRAY-ter STAF uv HEE-ling",
+      "ipa": "/ðə ˈɡreɪ.tər stæf əv ˈhiː.lɪŋ/"
+    },
+    {
+      "idx": 380,
+      "slug": "the-green-brazier",
+      "title": "The Green Brazier",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GREEN BRAY-zher",
+      "ipa": "/ðə ɡriːn ˈbreɪ.ʒər/"
+    },
+    {
+      "idx": 381,
+      "slug": "the-green-road",
+      "title": "The Green Road",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GREEN ROHD",
+      "ipa": "/ðə ɡriːn roʊd/"
+    },
+    {
+      "idx": 382,
+      "slug": "the-guardian-scarab",
+      "title": "The Guardian Scarab",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GAR-dee-in SKAIR-ub",
+      "ipa": "/ðə ˈɡɑːr.di.ɪn ˈskær.əb/"
+    },
+    {
+      "idx": 383,
+      "slug": "the-guardian-treant",
+      "title": "The Guardian Treant",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GAR-dee-in TREE-int",
+      "ipa": "/ðə ˈɡɑːr.di.ɪn ˈtriː.ɪnt/"
+    },
+    {
+      "idx": 384,
+      "slug": "the-guildhall-of-the-scourgeslayers",
+      "title": "The Guildhall of the Scourgeslayers",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh GILD-hawl uv thuh SKURJ-slay-erz",
+      "ipa": "/ðə ˈɡɪld.hɔːl əv ðə ˈskɜːrdʒˌsleɪ.ərz/"
+    },
+    {
+      "idx": 385,
+      "slug": "the-handmaidens",
+      "title": "The Handmaidens",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh HAND-may-dinz",
+      "ipa": "/ðə ˈhændˌmeɪ.dɪnz/"
+    },
+    {
+      "idx": 386,
+      "slug": "the-healer-s-gauntlets",
+      "title": "The Healer's Gauntlets",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh HEE-lerz GAWNT-lits",
+      "ipa": "/ðə ˈhiː.lərz ˈɡɔːnt.lɪts/"
+    },
+    {
+      "idx": 387,
+      "slug": "the-heart-and-hearth",
+      "title": "The Heart and Hearth",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh HART and HARTH",
+      "ipa": "/ðə hɑːrt ænd hɑːrθ/"
+    },
+    {
+      "idx": 388,
+      "slug": "the-heartroot-sanctuary",
+      "title": "The Heartroot Sanctuary",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh HART-root SANK-choo-air-ee",
+      "ipa": "/ðə ˈhɑːrt.ruːt ˈsæŋk.tʃu.ɛər.i/"
+    },
+    {
+      "idx": 389,
+      "slug": "the-heskin-tongue",
+      "title": "The Heskin Tongue",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh HES-kin TUNG",
+      "ipa": "/ðə ˈhɛs.kɪn tʌŋ/",
+      "note": "Canon spelling: The Heskan Tongue"
+    },
+    {
+      "idx": 390,
+      "slug": "the-house-of-luck",
+      "title": "The House of Luck",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh HOWS uv LUK",
+      "ipa": "/ðə haʊs əv lʌk/"
+    },
+    {
+      "idx": 391,
+      "slug": "the-hymn-of-remembrance",
+      "title": "The Hymn of Remembrance",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh HIM uv rih-MEM-brins",
+      "ipa": "/ðə hɪm əv rɪˈmɛm.brɪns/"
+    },
+    {
+      "idx": 392,
+      "slug": "the-ink-of-heartroot",
+      "title": "The Ink of Heartroot",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh INK uv HART-root",
+      "ipa": "/ðə ɪŋk əv ˈhɑːrt.ruːt/"
+    },
+    {
+      "idx": 393,
+      "slug": "the-k-bas-forest",
+      "title": "The K'bas Forest",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh kuh-BAHS FOR-ist",
+      "ipa": "/ðə kəˈbɑːs ˈfɔːr.ɪst/"
+    },
+    {
+      "idx": 394,
+      "slug": "the-kingdom-of-redemption",
+      "title": "The Kingdom of Redemption",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh KING-dum uv rih-DEMP-shun",
+      "ipa": "/ðə ˈkɪŋ.dəm əv rɪˈdɛmp.ʃən/"
+    },
+    {
+      "idx": 395,
+      "slug": "the-knights-of-mano",
+      "title": "The Knights of Mano",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh NYTS uv MAN-oh",
+      "ipa": "/ðə naɪts əv ˈmæn.oʊ/"
+    },
+    {
+      "idx": 396,
+      "slug": "the-last-rites-of-benedine",
+      "title": "The Last Rites of Benedine",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh LAST RYTS uv BEN-uh-dyne",
+      "ipa": "/ðə læst raɪts əv ˈbɛn.ə.daɪn/",
+      "note": "Alt: BEN-uh-deen also works"
+    },
+    {
+      "idx": 397,
+      "slug": "the-laughter-of-olesh",
+      "title": "The Laughter of Olesh",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh LAF-ter uv oh-LESH",
+      "ipa": "/ðə ˈlæf.tər əv oʊˈlɛʃ/"
+    },
+    {
+      "idx": 398,
+      "slug": "the-legions-of-shasir",
+      "title": "The Legions of Shasir",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh LEE-junz uv shah-SEER",
+      "ipa": "/ðə ˈliː.dʒənz əv ʃɑːˈsɪər/"
+    },
+    {
+      "idx": 399,
+      "slug": "the-librarium",
+      "title": "The Librarium",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh lye-BRAIR-ee-um",
+      "ipa": "/ðə laɪˈbrɛər.i.əm/"
+    },
+    {
+      "idx": 400,
+      "slug": "the-life-markings",
+      "title": "The Life Markings",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh LYF MAR-kingz",
+      "ipa": "/ðə laɪf ˈmɑːr.kɪŋz/"
+    },
+    {
+      "idx": 401,
+      "slug": "the-lightning-glass",
+      "title": "The Lightning Glass",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh LYT-ning GLAS",
+      "ipa": "/ðə ˈlaɪt.nɪŋ ɡlæs/"
+    },
+    {
+      "idx": 402,
+      "slug": "the-living-dark",
+      "title": "The Living Dark",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh LIV-ing DARK",
+      "ipa": "/ðə ˈlɪv.ɪŋ dɑːrk/"
+    },
+    {
+      "idx": 403,
+      "slug": "the-living-vines",
+      "title": "The Living Vines",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh LIV-ing VYNZ",
+      "ipa": "/ðə ˈlɪv.ɪŋ vaɪnz/"
+    },
+    {
+      "idx": 404,
+      "slug": "the-magic-of-the-void",
+      "title": "The Magic of the Void",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh MAJ-ik uv thuh VOYD",
+      "ipa": "/ðə ˈmædʒ.ɪk əv ðə vɔɪd/"
+    },
+    {
+      "idx": 405,
+      "slug": "the-medallions-of-nathalor",
+      "title": "The Medallions of Nathalor",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh muh-DAL-yunz uv NATH-uh-lor",
+      "ipa": "/ðə məˈdæl.jənz əv ˈnæθ.ə.lɔːr/"
+    },
+    {
+      "idx": 406,
+      "slug": "the-mendakes",
+      "title": "The Mendakes",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 407,
+      "slug": "the-mistwood",
+      "title": "The Mistwood",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh MIST-wood",
+      "ipa": "/ðə ˈmɪst.wʊd/"
+    },
+    {
+      "idx": 408,
+      "slug": "the-mistwood-spiders",
+      "title": "The Mistwood Spiders",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh MIST-wood SPY-derz",
+      "ipa": "/ðə ˈmɪst.wʊd ˈspaɪ.dərz/"
+    },
+    {
+      "idx": 409,
+      "slug": "the-molnaran-inferno",
+      "title": "The Molnaran Inferno",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh mohl-NAHR-in in-FUR-noh",
+      "ipa": "/ðə moʊlˈnɑːr.ɪn ɪnˈfɜːr.noʊ/"
+    },
+    {
+      "idx": 410,
+      "slug": "the-mound",
+      "title": "The Mound",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh MOWND",
+      "ipa": "/ðə maʊnd/"
+    },
+    {
+      "idx": 411,
+      "slug": "the-nameless-wizard",
+      "title": "The Nameless Wizard",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh NAYM-lis WIZ-erd",
+      "ipa": "/ðə ˈneɪm.lɪs ˈwɪz.ərd/"
+    },
+    {
+      "idx": 412,
+      "slug": "the-nameless-wizard-s-staff",
+      "title": "The Nameless Wizard's Staff",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh NAYM-lis WIZ-erdz STAF",
+      "ipa": "/ðə ˈneɪm.lɪs ˈwɪz.ərdz stæf/"
+    },
+    {
+      "idx": 413,
+      "slug": "the-night-of-blood",
+      "title": "The Night of Blood",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh NYT uv BLUD",
+      "ipa": "/ðə naɪt əv blʌd/"
+    },
+    {
+      "idx": 414,
+      "slug": "the-no-travel-zone",
+      "title": "The No-Travel Zone",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh NOH-TRAV-ul ZOHN",
+      "ipa": "/ðə ˈnoʊˌtræv.əl zoʊn/"
+    },
+    {
+      "idx": 415,
+      "slug": "the-nomura-beasts",
+      "title": "The Nomura Beasts",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh noh-MOOR-uh BEESTS",
+      "ipa": "/ðə noʊˈmʊər.ə biːsts/"
+    },
+    {
+      "idx": 416,
+      "slug": "the-northern-dungeon",
+      "title": "The Northern Dungeon",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh NOR-thern DUN-jun",
+      "ipa": "/ðə ˈnɔːr.ðərn ˈdʌn.dʒən/"
+    },
+    {
+      "idx": 417,
+      "slug": "the-oil-of-potency",
+      "title": "The Oil of Potency",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh OYL uv POH-tin-see",
+      "ipa": "/ðə ɔɪl əv ˈpoʊ.tɪn.si/"
+    },
+    {
+      "idx": 418,
+      "slug": "the-old-mother",
+      "title": "The Old Mother",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh OHLD MUTH-er",
+      "ipa": "/ðə oʊld ˈmʌð.ər/"
+    },
+    {
+      "idx": 419,
+      "slug": "the-old-oak-rings",
+      "title": "The Old Oak Rings",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh OHLD OHK RINGZ",
+      "ipa": "/ðə oʊld oʊk rɪŋz/"
+    },
+    {
+      "idx": 420,
+      "slug": "the-oracene",
+      "title": "The Oracene",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh OR-uh-seen",
+      "ipa": "/ðə ˈɔːr.ə.siːn/",
+      "note": "Canon spelling: The Auracine"
+    },
+    {
+      "idx": 421,
+      "slug": "the-overseer",
+      "title": "The Overseer",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh OH-ver-seer",
+      "ipa": "/ðə ˈoʊ.vər.sɪər/"
+    },
+    {
+      "idx": 422,
+      "slug": "the-pearl-sheathed-katana",
+      "title": "The Pearl-Sheathed Katana",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh PURL-sheethd kuh-TAH-nuh",
+      "ipa": "/ðə ˈpɜːrl.ʃiːðd kəˈtɑː.nə/"
+    },
+    {
+      "idx": 423,
+      "slug": "the-pendant-of-mintas-fae",
+      "title": "The Pendant of Mintas Fae",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh PEN-dint uv MIN-tas FAY",
+      "ipa": "/ðə ˈpɛn.dɪnt əv ˈmɪn.tæs feɪ/"
+    },
+    {
+      "idx": 424,
+      "slug": "the-phantasmal-servant",
+      "title": "The Phantasmal Servant",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh fan-TAZ-mul SUR-vint",
+      "ipa": "/ðə fænˈtæz.məl ˈsɜːr.vɪnt/"
+    },
+    {
+      "idx": 425,
+      "slug": "the-phantoms",
+      "title": "The Phantoms",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh FAN-tumz",
+      "ipa": "/ðə ˈfæn.təmz/"
+    },
+    {
+      "idx": 426,
+      "slug": "the-pink-leaf",
+      "title": "The Pink Leaf",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh PINK LEEF",
+      "ipa": "/ðə pɪŋk liːf/"
+    },
+    {
+      "idx": 427,
+      "slug": "the-pit-of-darkness",
+      "title": "The Pit of Darkness",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh PIT uv DARK-nis",
+      "ipa": "/ðə pɪt əv ˈdɑːrk.nɪs/"
+    },
+    {
+      "idx": 428,
+      "slug": "the-portal-network",
+      "title": "The Portal Network",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh POR-tul NET-wurk",
+      "ipa": "/ðə ˈpɔːr.təl ˈnɛt.wɜːrk/"
+    },
+    {
+      "idx": 429,
+      "slug": "the-porter-s-workshop",
+      "title": "The Porter's Workshop",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh POR-terz WURK-shop",
+      "ipa": "/ðə ˈpɔːr.tərz ˈwɜːrk.ʃɒp/"
+    },
+    {
+      "idx": 430,
+      "slug": "the-purifying-icicle",
+      "title": "The Purifying Icicle",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh PYOOR-ih-fye-ing EYE-sih-kul",
+      "ipa": "/ðə ˈpjʊər.ɪ.faɪ.ɪŋ ˈaɪ.sɪ.kəl/"
+    },
+    {
+      "idx": 431,
+      "slug": "the-quarry",
+      "title": "The Quarry",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh KWOR-ee",
+      "ipa": "/ðə ˈkwɔːr.i/"
+    },
+    {
+      "idx": 432,
+      "slug": "the-rainbow-coast",
+      "title": "The Rainbow Coast",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh RAYN-boh KOHST",
+      "ipa": "/ðə ˈreɪn.boʊ koʊst/"
+    },
+    {
+      "idx": 433,
+      "slug": "the-ripping-claw-of-the-blood-huntress",
+      "title": "The Ripping Claw of the Blood Huntress",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh RIP-ing KLAW uv thuh BLUD HUN-tris",
+      "ipa": "/ðə ˈrɪp.ɪŋ klɔː əv ðə blʌd ˈhʌn.trɪs/"
+    },
+    {
+      "idx": 434,
+      "slug": "the-rotting-were-bear",
+      "title": "The Rotting Were-bear",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh ROT-ing WAIR-bair",
+      "ipa": "/ðə ˈrɒt.ɪŋ ˈwɛər.bɛər/"
+    },
+    {
+      "idx": 435,
+      "slug": "the-ruins-of-akath",
+      "title": "The Ruins of Akath",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh ROO-inz uv uh-KATH",
+      "ipa": "/ðə ˈruː.ɪnz əv əˈkæθ/"
+    },
+    {
+      "idx": 436,
+      "slug": "the-salute-of-the-kindred",
+      "title": "The Salute of the Kindred",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh suh-LOOT uv thuh KIN-drid",
+      "ipa": "/ðə səˈluːt əv ðə ˈkɪn.drɪd/"
+    },
+    {
+      "idx": 437,
+      "slug": "the-scarab-swarm",
+      "title": "The Scarab Swarm",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SKAIR-ub SWORM",
+      "ipa": "/ðə ˈskær.əb swɔːrm/"
+    },
+    {
+      "idx": 438,
+      "slug": "the-scouting-arrows",
+      "title": "The Scouting Arrows",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SKOW-ting AIR-ohz",
+      "ipa": "/ðə ˈskaʊ.tɪŋ ˈɛər.oʊz/"
+    },
+    {
+      "idx": 439,
+      "slug": "the-scroll-of-true-speech",
+      "title": "The Scroll of True Speech",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SKROHL uv TROO SPEECH",
+      "ipa": "/ðə skroʊl əv truː spiːtʃ/"
+    },
+    {
+      "idx": 440,
+      "slug": "the-seal-of-greymoor",
+      "title": "The Seal of Greymoor",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SEEL uv GRAY-mor",
+      "ipa": "/ðə siːl əv ˈɡreɪ.mɔːr/"
+    },
+    {
+      "idx": 441,
+      "slug": "the-sethians",
+      "title": "The Sethians",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SETH-ee-inz",
+      "ipa": "/ðə ˈsɛθ.i.ɪnz/"
+    },
+    {
+      "idx": 442,
+      "slug": "the-shadow-tendrils",
+      "title": "The Shadow Tendrils",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SHAD-oh TEN-drilz",
+      "ipa": "/ðə ˈʃæd.oʊ ˈtɛn.drɪlz/"
+    },
+    {
+      "idx": 443,
+      "slug": "the-shamans-of-gangar",
+      "title": "The Shamans of Gangar",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SHAH-minz uv GAN-gar",
+      "ipa": "/ðə ˈʃɑː.mɪnz əv ˈɡæn.ɡɑːr/"
+    },
+    {
+      "idx": 444,
+      "slug": "the-shared-dreams",
+      "title": "The Shared Dreams",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SHAIRD DREEMZ",
+      "ipa": "/ðə ʃɛərd driːmz/"
+    },
+    {
+      "idx": 445,
+      "slug": "the-shifting-sands",
+      "title": "The Shifting Sands",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SHIF-ting SANDZ",
+      "ipa": "/ðə ˈʃɪf.tɪŋ sændz/"
+    },
+    {
+      "idx": 446,
+      "slug": "the-shiokian-altar",
+      "title": "The Shiokian Altar",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SHEE-ok-in AWL-ter",
+      "ipa": "/ðə ˈʃiː.ɒk.ɪn ˈɔːl.tər/",
+      "note": "Canon spelling: The Shiokan Altar"
+    },
+    {
+      "idx": 447,
+      "slug": "the-shiokian-archdruid-s-sigil",
+      "title": "The Shiokian Archdruid’s Sigil",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SHEE-ok-in ARCH-droo-idz SIJ-ul",
+      "ipa": "/ðə ˈʃiː.ɒk.ɪn ˈɑːrtʃˌdruː.ɪdz ˈsɪdʒ.əl/",
+      "note": "Canon spelling: The Shiokan Archdruid's Sigil"
+    },
+    {
+      "idx": 448,
+      "slug": "the-shiokian-druids",
+      "title": "The Shiokian Druids",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SHEE-ok-in DROO-idz",
+      "ipa": "/ðə ˈʃiː.ɒk.ɪn ˈdruː.ɪdz/",
+      "note": "Canon spelling: The Shiokan Druids"
+    },
+    {
+      "idx": 449,
+      "slug": "the-shiokian-wolves",
+      "title": "The Shiokian Wolves",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SHEE-ok-in WOOLVZ",
+      "ipa": "/ðə ˈʃiː.ɒk.ɪn wʊlvz/",
+      "note": "Canon spelling: The Shiokan Wolves"
+    },
+    {
+      "idx": 450,
+      "slug": "the-shores-of-redemption",
+      "title": "The Shores of Redemption",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SHORZ uv rih-DEMP-shun",
+      "ipa": "/ðə ʃɔːrz əv rɪˈdɛmp.ʃən/"
+    },
+    {
+      "idx": 451,
+      "slug": "the-shrine-guard",
+      "title": "The Shrine Guard",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SHRYN GARD",
+      "ipa": "/ðə ʃraɪn ɡɑːrd/"
+    },
+    {
+      "idx": 452,
+      "slug": "the-shrine-of-the-stars",
+      "title": "The Shrine of the Stars",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SHRYN uv thuh STARZ",
+      "ipa": "/ðə ʃraɪn əv ðə stɑːrz/"
+    },
+    {
+      "idx": 453,
+      "slug": "the-silver-reaches",
+      "title": "The Silver Reaches",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SIL-ver REE-chiz",
+      "ipa": "/ðə ˈsɪl.vər ˈriː.tʃɪz/"
+    },
+    {
+      "idx": 454,
+      "slug": "the-singing-circle",
+      "title": "The Singing Circle",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SING-ing SUR-kul",
+      "ipa": "/ðə ˈsɪŋ.ɪŋ ˈsɜːr.kəl/"
+    },
+    {
+      "idx": 455,
+      "slug": "the-singing-plains",
+      "title": "The Singing Plains",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SING-ing PLAYNZ",
+      "ipa": "/ðə ˈsɪŋ.ɪŋ pleɪnz/"
+    },
+    {
+      "idx": 456,
+      "slug": "the-six-kings",
+      "title": "The Six Kings",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SIKS KINGZ",
+      "ipa": "/ðə sɪks kɪŋz/"
+    },
+    {
+      "idx": 457,
+      "slug": "the-spacious-pouch",
+      "title": "The Spacious Pouch",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SPAY-shus POWCH",
+      "ipa": "/ðə ˈspeɪ.ʃəs paʊtʃ/"
+    },
+    {
+      "idx": 458,
+      "slug": "the-spawn-wars",
+      "title": "The Spawn Wars",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SPAWN WORZ",
+      "ipa": "/ðə spɔːn wɔːrz/"
+    },
+    {
+      "idx": 459,
+      "slug": "the-spectral-sorcerer",
+      "title": "The Spectral Sorcerer",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SPEK-trul SOR-ser-er",
+      "ipa": "/ðə ˈspɛk.trəl ˈsɔːr.sər.ər/"
+    },
+    {
+      "idx": 460,
+      "slug": "the-spectre-king",
+      "title": "The Spectre King",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SPEK-ter KING",
+      "ipa": "/ðə ˈspɛk.tər kɪŋ/"
+    },
+    {
+      "idx": 461,
+      "slug": "the-standing-stones",
+      "title": "The Standing Stones",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh STAN-ding STOHNZ",
+      "ipa": "/ðə ˈstæn.dɪŋ stoʊnz/"
+    },
+    {
+      "idx": 462,
+      "slug": "the-starfolk",
+      "title": "The Starfolk",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh STAR-fohk",
+      "ipa": "/ðə ˈstɑːr.foʊk/"
+    },
+    {
+      "idx": 463,
+      "slug": "the-starry-kingdom",
+      "title": "The Starry Kingdom",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh STAR-ee KING-dum",
+      "ipa": "/ðə ˈstɑːr.i ˈkɪŋ.dəm/"
+    },
+    {
+      "idx": 464,
+      "slug": "the-stone-man",
+      "title": "The Stone Man",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh STOHN MAN",
+      "ipa": "/ðə stoʊn mæn/"
+    },
+    {
+      "idx": 465,
+      "slug": "the-storms-of-akath",
+      "title": "The Storms of Akath",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh STORMZ uv uh-KATH",
+      "ipa": "/ðə stɔːrmz əv əˈkæθ/"
+    },
+    {
+      "idx": 466,
+      "slug": "the-storms-of-olesh",
+      "title": "The Storms of Olesh",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh STORMZ uv oh-LESH",
+      "ipa": "/ðə stɔːrmz əv oʊˈlɛʃ/"
+    },
+    {
+      "idx": 467,
+      "slug": "the-sunken-fields",
+      "title": "The Sunken Fields",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SUN-kin FEELDZ",
+      "ipa": "/ðə ˈsʌŋ.kɪn fiːldz/"
+    },
+    {
+      "idx": 468,
+      "slug": "the-swords-of-mano",
+      "title": "The Swords of Mano",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh SORDZ uv MAN-oh",
+      "ipa": "/ðə sɔːrdz əv ˈmæn.oʊ/"
+    },
+    {
+      "idx": 469,
+      "slug": "the-telorin-clef",
+      "title": "The Telorin Clef",
+      "category": "armaments",
+      "existing": null,
+      "status": "review",
+      "note": "REMOVE article (requested by D)"
+    },
+    {
+      "idx": 470,
+      "slug": "the-thinking-pools",
+      "title": "The Thinking Pools",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh THING-king POOLZ",
+      "ipa": "/ðə ˈθɪŋ.kɪŋ puːlz/"
+    },
+    {
+      "idx": 471,
+      "slug": "the-throne-of-stone-and-flame",
+      "title": "The Throne of Stone and Flame",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh THROHN uv STOHN and FLAYM",
+      "ipa": "/ðə θroʊn əv stoʊn ænd fleɪm/"
+    },
+    {
+      "idx": 472,
+      "slug": "the-tomb-beneath-nathalor",
+      "title": "The Tomb Beneath Nathalor",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh TOOM bih-NEETH NATH-uh-lor",
+      "ipa": "/ðə tuːm bɪˈniːθ ˈnæθ.ə.lɔːr/"
+    },
+    {
+      "idx": 473,
+      "slug": "the-tomes-of-sar-sareen",
+      "title": "The Tomes of Sar Sareen",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh TOHMZ uv SAR suh-REEN",
+      "ipa": "/ðə toʊmz əv sɑːr səˈriːn/"
+    },
+    {
+      "idx": 474,
+      "slug": "the-tree-of-sar-sareen",
+      "title": "The Tree of Sar Sareen",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh TREE uv SAR suh-REEN",
+      "ipa": "/ðə triː əv sɑːr səˈriːn/"
+    },
+    {
+      "idx": 475,
+      "slug": "the-tremor-signs",
+      "title": "The Tremor Signs",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh TREM-er SYNZ",
+      "ipa": "/ðə ˈtrɛm.ər saɪnz/"
+    },
+    {
+      "idx": 476,
+      "slug": "the-underground-forest",
+      "title": "The Underground Forest",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh UN-der-grownd FOR-ist",
+      "ipa": "/ðə ˈʌn.dər.ɡraʊnd ˈfɔːr.ɪst/"
+    },
+    {
+      "idx": 477,
+      "slug": "the-verdant-shamans",
+      "title": "The Verdant Shamans",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh VUR-dint SHAH-minz",
+      "ipa": "/ðə ˈvɜːr.dɪnt ˈʃɑː.mɪnz/"
+    },
+    {
+      "idx": 478,
+      "slug": "the-vessels",
+      "title": "The Vessels",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh VES-ulz",
+      "ipa": "/ðə ˈvɛs.əlz/"
+    },
+    {
+      "idx": 479,
+      "slug": "the-vestments-of-salhinurash",
+      "title": "The Vestments of Salhinurash",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh VEST-mints uv suh-LIN-uh-rahsh",
+      "ipa": "/ðə ˈvɛst.mɪnts əv səˈlɪn.ə.rɑːʃ/"
+    },
+    {
+      "idx": 480,
+      "slug": "the-vigors",
+      "title": "The Vigors",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh VIG-erz",
+      "ipa": "/ðə ˈvɪɡ.ərz/"
+    },
+    {
+      "idx": 481,
+      "slug": "the-voices-of-the-leaf",
+      "title": "The Voices of the Leaf",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh VOY-siz uv thuh LEEF",
+      "ipa": "/ðə ˈvɔɪ.sɪz əv ðə liːf/"
+    },
+    {
+      "idx": 482,
+      "slug": "the-wand-of-protection",
+      "title": "The Wand of Protection",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh WOND uv pruh-TEK-shun",
+      "ipa": "/ðə wɒnd əv prəˈtɛk.ʃən/"
+    },
+    {
+      "idx": 483,
+      "slug": "the-wand-of-tailwind",
+      "title": "The Wand of Tailwind",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh WOND uv TAYL-wind",
+      "ipa": "/ðə wɒnd əv ˈteɪl.wɪnd/"
+    },
+    {
+      "idx": 484,
+      "slug": "the-wildwood",
+      "title": "The Wildwood",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh WYLD-wood",
+      "ipa": "/ðə ˈwaɪld.wʊd/"
+    },
+    {
+      "idx": 485,
+      "slug": "the-winter-ghosts",
+      "title": "The Winter Ghosts",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh WIN-ter GOHSTS",
+      "ipa": "/ðə ˈwɪn.tər ɡoʊsts/"
+    },
+    {
+      "idx": 486,
+      "slug": "the-woodland-path",
+      "title": "The Woodland Path",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh WOOD-lund PATH",
+      "ipa": "/ðə ˈwʊd.lənd pæθ/"
+    },
+    {
+      "idx": 487,
+      "slug": "the-wreath-brooch-of-arleth",
+      "title": "The Wreath Brooch of Arleth",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh REETH BROOCH uv AR-leth",
+      "ipa": "/ðə riːθ bruːtʃ əv ˈɑːr.lɛθ/"
+    },
+    {
+      "idx": 488,
+      "slug": "the-wreath-token-of-safe-passage",
+      "title": "The Wreath Token of Safe Passage",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh REETH TOH-kin uv SAYF PAS-ij",
+      "ipa": "/ðə riːθ ˈtoʊ.kɪn əv seɪf ˈpæs.ɪdʒ/"
+    },
+    {
+      "idx": 489,
+      "slug": "the-wreath-wardens",
+      "title": "The Wreath Wardens",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh REETH WOR-dinz",
+      "ipa": "/ðə riːθ ˈwɔːr.dɪnz/"
+    },
+    {
+      "idx": 490,
+      "slug": "the-zintan",
+      "title": "The Zintan",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh ZIN-tin",
+      "ipa": "/ðə ˈzɪn.tɪn/"
+    },
+    {
+      "idx": 491,
+      "slug": "the-zintan-coins",
+      "title": "The Zintan Coins",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh ZIN-tin KOYNZ",
+      "ipa": "/ðə ˈzɪn.tɪn kɔɪnz/"
+    },
+    {
+      "idx": 492,
+      "slug": "the-zintan-golems",
+      "title": "The Zintan Golems",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh ZIN-tin GOH-lumz",
+      "ipa": "/ðə ˈzɪn.tɪn ˈɡoʊ.ləmz/"
+    },
+    {
+      "idx": 493,
+      "slug": "the-zintan-hounds",
+      "title": "The Zintan Hounds",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh ZIN-tin HOWNDZ",
+      "ipa": "/ðə ˈzɪn.tɪn haʊndz/"
+    },
+    {
+      "idx": 494,
+      "slug": "tumasa",
+      "title": "Tumasa",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "TOOM MAH-suh",
+      "ipa": "/tuːm ˈmɑː.sə/",
+      "note": "Canon spelling: Tum Masa"
+    },
+    {
+      "idx": 495,
+      "slug": "tumunz",
+      "title": "Tumunz",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "tuh-MOONZ",
+      "ipa": "/təˈmuːnz/"
+    },
+    {
+      "idx": 496,
+      "slug": "twin-moon",
+      "title": "Twin Moon",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "TWIN MOON",
+      "ipa": "/twɪn muːn/"
+    },
+    {
+      "idx": 497,
+      "slug": "tyne-s-fortress",
+      "title": "Tyne’s Fortress",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "TYNZ FOR-tris",
+      "ipa": "/taɪnz ˈfɔːr.trɪs/"
+    },
+    {
+      "idx": 498,
+      "slug": "ulric",
+      "title": "Ulric",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "UL-rik",
+      "ipa": "/ˈʌl.rɪk/"
+    },
+    {
+      "idx": 499,
+      "slug": "uma-sura",
+      "title": "Uma Sura",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "OO-muh SOOR-uh",
+      "ipa": "/ˈuː.mə ˈsʊər.ə/"
+    },
+    {
+      "idx": 500,
+      "slug": "umi",
+      "title": "Umi",
+      "category": "unsorted",
+      "existing": null,
+      "status": "review",
+      "note": "Flagged by D"
+    },
+    {
+      "idx": 501,
+      "slug": "underrealm",
+      "title": "Underrealm",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "UN-der-relm",
+      "ipa": "/ˈʌn.dər.rɛlm/"
+    },
+    {
+      "idx": 502,
+      "slug": "uyin",
+      "title": "Uyin",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "OO-yin",
+      "ipa": "/ˈuː.jɪn/"
+    },
+    {
+      "idx": 503,
+      "slug": "vabaldinur",
+      "title": "Vabaldinur",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "vuh-BAL-dih-ner",
+      "ipa": "/vəˈbæl.dɪ.nər/"
+    },
+    {
+      "idx": 504,
+      "slug": "vaerek-rathkin",
+      "title": "Vaerek Rathkin",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "VAIR-ik RATH-kin",
+      "ipa": "/ˈvɛər.ɪk ˈræθ.kɪn/"
+    },
+    {
+      "idx": 505,
+      "slug": "vaerek-s-draconic-sight",
+      "title": "Vaerek’s Draconic Sight",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "VAIR-iks druh-KON-ik SYT",
+      "ipa": "/ˈvɛər.ɪks drəˈkɒn.ɪk saɪt/"
+    },
+    {
+      "idx": 506,
+      "slug": "val-norein",
+      "title": "Val Norein",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "VAL nor-AYN",
+      "ipa": "/væl nɔːrˈeɪn/",
+      "note": "Canon spelling: Val'Norain"
+    },
+    {
+      "idx": 507,
+      "slug": "valeburn",
+      "title": "Valeburn",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "VAYL-burn",
+      "ipa": "/ˈveɪl.bɜːrn/"
+    },
+    {
+      "idx": 508,
+      "slug": "vallorca",
+      "title": "Vallorca",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "vuh-LOR-kuh",
+      "ipa": "/vəˈlɔːr.kə/"
+    },
+    {
+      "idx": 509,
+      "slug": "vallorca-s-keep",
+      "title": "Vallorca’s Keep",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "vuh-LOR-kuz KEEP",
+      "ipa": "/vəˈlɔːr.kəz kiːp/"
+    },
+    {
+      "idx": 510,
+      "slug": "valoris",
+      "title": "Valoris",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "vuh-LOR-iss",
+      "ipa": "/vəˈlɔːr.ɪs/"
+    },
+    {
+      "idx": 511,
+      "slug": "vana",
+      "title": "Vana",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "VAH-nuh",
+      "ipa": "/ˈvɑː.nə/"
+    },
+    {
+      "idx": 512,
+      "slug": "vehem-adahr",
+      "title": "Vehem Adahr",
+      "category": "demonic",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "veh-HEM uh-DAHR",
+      "ipa": "/vɛˈhɛm əˈdɑːr/"
+    },
+    {
+      "idx": 513,
+      "slug": "vendeso",
+      "title": "Vendeso",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ven-DAY-zoh",
+      "ipa": "/vɛnˈdeɪ.zoʊ/"
+    },
+    {
+      "idx": 514,
+      "slug": "vorn",
+      "title": "Vorn",
+      "category": "demonic",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "VORN",
+      "ipa": "/vɔːrn/"
+    },
+    {
+      "idx": 515,
+      "slug": "whispering-shadow",
+      "title": "Whispering Shadow",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "WIS-per-ing SHAD-oh",
+      "ipa": "/ˈwɪs.pər.ɪŋ ˈʃæd.oʊ/"
+    },
+    {
+      "idx": 516,
+      "slug": "white-rose",
+      "title": "White Rose",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "WYT ROHZ",
+      "ipa": "/waɪt roʊz/"
+    },
+    {
+      "idx": 517,
+      "slug": "white-sands-of-norr",
+      "title": "White Sands of Norr",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "WYT SANDZ uv NOR",
+      "ipa": "/waɪt sændz əv nɔːr/"
+    },
+    {
+      "idx": 518,
+      "slug": "wildsong",
+      "title": "Wildsong",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "WYLD-song",
+      "ipa": "/ˈwaɪld.sɒŋ/"
+    },
+    {
+      "idx": 519,
+      "slug": "winterlands",
+      "title": "Winterlands",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "WIN-ter-landz",
+      "ipa": "/ˈwɪn.tər.lændz/"
+    },
+    {
+      "idx": 520,
+      "slug": "wintermorn",
+      "title": "Wintermorn",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "WIN-ter-morn",
+      "ipa": "/ˈwɪn.tər.mɔːrn/"
+    },
+    {
+      "idx": 521,
+      "slug": "words-of-promise",
+      "title": "Words of Promise",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "WURDZ uv PROM-iss",
+      "ipa": "/wɜːrdz əv ˈprɒm.ɪs/"
+    },
+    {
+      "idx": 522,
+      "slug": "wraith",
+      "title": "Wraith",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RAYTH",
+      "ipa": "/reɪθ/",
+      "note": "Canon spelling: Raith (R-A-I-T-H; confirm merge with #243 Raith)"
+    },
+    {
+      "idx": 523,
+      "slug": "wren",
+      "title": "Wren",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "REN juh-KAHN",
+      "ipa": "/rɛn dʒəˈkɑːn/",
+      "note": "Canon name: Wren Jacan (add surname J-A-C-A-N)"
+    },
+    {
+      "idx": 524,
+      "slug": "wren-s-farewell-letter",
+      "title": "Wren’s Farewell Letter",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RENZ fair-WEL LET-er",
+      "ipa": "/rɛnz fɛərˈwɛl ˈlɛt.ər/"
+    },
+    {
+      "idx": 525,
+      "slug": "wren-s-lute",
+      "title": "Wren’s Lute",
+      "category": "armaments",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "RENZ LOOT",
+      "ipa": "/rɛnz luːt/"
+    },
+    {
+      "idx": 526,
+      "slug": "wretched-king",
+      "title": "Wretched King",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh RECH-id KING",
+      "ipa": "/ðə ˈrɛtʃ.ɪd kɪŋ/",
+      "note": "Canon title: The Wretched King (add 'The')"
+    },
+    {
+      "idx": 527,
+      "slug": "year-of-the-pink-sapling",
+      "title": "Year of the Pink Sapling",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "thuh YEER uv thuh PINK SAP-ling",
+      "ipa": "/ðə jɪər əv ðə pɪŋk ˈsæp.lɪŋ/",
+      "note": "Canon title: The Year of the Pink Sapling"
+    },
+    {
+      "idx": 528,
+      "slug": "yena",
+      "title": "Yena",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "YEN-uh",
+      "ipa": "/ˈjɛn.ə/"
+    },
+    {
+      "idx": 529,
+      "slug": "yn-rylith",
+      "title": "Yn’rylith",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "YIN-rih-lith",
+      "ipa": "/ˈjɪn.rɪ.lɪθ/"
+    },
+    {
+      "idx": 530,
+      "slug": "yollonde",
+      "title": "Yollonde",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "yoh-LOND",
+      "ipa": "/joʊˈlɒnd/"
+    },
+    {
+      "idx": 531,
+      "slug": "yudai-s-flame",
+      "title": "Yudai's Flame",
+      "category": "vignettes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "YOO-dyez FLAYM",
+      "ipa": "/ˈjuː.daɪz fleɪm/"
+    },
+    {
+      "idx": 532,
+      "slug": "yuo-nanaga",
+      "title": "Yuo Nanaga",
+      "category": "heroes",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "YOO-oh nuh-NAH-guh",
+      "ipa": "/ˈjuː.oʊ nəˈnɑː.ɡə/"
+    },
+    {
+      "idx": 533,
+      "slug": "zalafir",
+      "title": "Zalafir",
+      "category": "locations",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "zal-uh-FEER",
+      "ipa": "/ˌzæl.əˈfɪər/"
+    },
+    {
+      "idx": 534,
+      "slug": "zathorai",
+      "title": "Zathorai",
+      "category": "unsorted",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "zath-OR-eye",
+      "ipa": "/zæθˈɔːr.aɪ/"
+    },
+    {
+      "idx": 535,
+      "slug": "zimn",
+      "title": "Zimn",
+      "category": "ancients",
+      "existing": null,
+      "status": "locked",
+      "phonetic": "ZIM",
+      "ipa": "/zɪm/"
+    }
+  ]
+}

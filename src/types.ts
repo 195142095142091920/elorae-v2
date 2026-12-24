@@ -19,6 +19,7 @@ export interface ArticleRow {
   subcategory: string;
   hero_media_key: string;
   hero_alt: string;
+  hero_arts_json?: string;
   dossier_html: string;
   body_html: string;
   visibility: string;
@@ -38,8 +39,11 @@ export interface JournalChapterRow {
   summary_html: string;
   chronicle_html: string;
   hero_art_json: string;
+  cover_media_key?: string;
+  audio_media_key?: string;
   sort_order: number;
   visibility: string;
+  chronicle_visibility?: string;
   owner: string;
   updated_at: string;
 }

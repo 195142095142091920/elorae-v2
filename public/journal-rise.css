@@ -34,8 +34,8 @@ html.jr:not(.jr-classic) body.journal-rise main.read > nav.nt-chapnav { display:
 .jr-vig { position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.38), rgba(0,0,0,0) 20%, rgba(0,0,0,0) 50%, rgba(0,0,0,.62)); }
 .jr-veil { position: absolute; inset: 0; background: #070707; opacity: 0; }
 .jr-stage.jr-noart .jr-vig { background: radial-gradient(ellipse at 50% 45%, #1a1712 0%, #070707 70%); }
-.jr-topfade { position: fixed; z-index: 15; left: 0; right: 0; top: var(--jr-mast, 72px); height: 124px; pointer-events: none; opacity: 0;
-  background: linear-gradient(rgba(7,7,7,.97), rgba(7,7,7,.92) 42%, rgba(7,7,7,0)); }
+.jr-topfade { position: fixed; z-index: 15; left: 0; right: 0; top: 0; height: calc(var(--jr-mast, 72px) + 126px); pointer-events: none; opacity: 0;
+  background: linear-gradient(to bottom, #070707 0%, #070707 calc(var(--jr-mast, 72px) + 58px), rgba(7,7,7,.82) calc(var(--jr-mast, 72px) + 86px), rgba(7,7,7,0) 100%); }
 
 /* Chapter control: ‹ [III. XLVII ▾] › */
 .jr-nav { position: fixed; z-index: 16; top: calc(var(--jr-mast, 72px) + 16px); left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 6px;
@@ -86,6 +86,13 @@ html.jr:not(.jr-classic) body.journal-rise main.read > nav.nt-chapnav { display:
 .jr-cue { pointer-events: auto; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px; background: none; border: 0; padding: 4px 10px; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   text-transform: uppercase; letter-spacing: .26em; font-size: calc(10.5px * var(--fs,1.5094)); color: #c9c2b6; text-shadow: 0 1px 8px #000; }
 .jr-cue svg { width: 18px; height: 11px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; animation: jr-bob 2.2s ease-in-out infinite; }
+.jr-cue-row { pointer-events: auto; display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 2px; }
+.jr-cue-btn { cursor: pointer; appearance: none; -webkit-appearance: none; background: rgba(7,7,7,.52); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  border: 1px solid rgba(243,238,230,.2); border-radius: 999px; padding: 7px 18px; min-width: 96px;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; text-transform: uppercase; letter-spacing: .24em; font-size: calc(10px * var(--fs,1.5094));
+  color: #d8d1c5; text-shadow: 0 1px 6px #000; transition: color .18s, border-color .18s, background-color .18s; }
+.jr-cue-btn:hover, .jr-cue-btn:focus-visible { color: #fff; border-color: rgba(243,238,230,.5); background: rgba(7,7,7,.8); outline: none; }
+#sec-summary, #sec-full { scroll-margin-top: calc(var(--jr-mast, 72px) + 76px); }
 @keyframes jr-bob { 50% { transform: translateY(4px); } }
 .jr-cap { position: fixed; z-index: 14; left: 28px; bottom: 22px; max-width: 34vw; pointer-events: none; opacity: 0; transition: opacity .35s;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: calc(12px * var(--fs,1.5094)); color: #d6cfc3; letter-spacing: .02em; text-shadow: 0 1px 3px #000, 0 0 18px rgba(0,0,0,.9); }
@@ -354,6 +361,364 @@ html:not(.ee-editing) body.journal-rise main.read > h3.jb-c {
   background: rgba(7,7,7,.9); border: 1px solid rgba(243,238,230,.18); color: #f3eee6; font: calc(12px * var(--fs,1.5094)) "Helvetica Neue", Helvetica, Arial, sans-serif;
   opacity: 0; pointer-events: none; transition: opacity .18s, transform .18s; }
 .jr-cv-msg.on { opacity: 1; transform: translate(-50%, 0); }
+
+/* ========== Long-Form Book Reader Polish (v3) ========== */
+:root { --jr-rf-scale: 1; }
+html[data-rf="sm"] { --jr-rf-scale: .91; }
+html[data-rf="md"] { --jr-rf-scale: 1; }
+html[data-rf="lg"] { --jr-rf-scale: 1.13; }
+
+/* 1.5px reading progress hairline pinned to top edge */
+.jr-prog { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 60; pointer-events: none; background: transparent; }
+.jr-prog > span { display: block; width: 100%; height: 100%; transform-origin: 0 50%; transform: scaleX(0); background: rgba(201,191,169,.68); transition: transform .08s linear; }
+
+/* Keep masthead & chapter nav crisp above the solid topfade mask (no ghostly bleed-through) */
+.mast { position: sticky; z-index: 20; }
+html.jr-dim .jr-nav { opacity: 1; }
+
+/* Book-grade measure, typography, and zero text-shadow inside opaque frames */
+html:not(.ee-editing) body.journal-rise main.read > .jb-s,
+html:not(.ee-editing) body.journal-rise main.read > .jb-c {
+  max-width: 720px;
+  padding-left: 52px !important; padding-right: 52px !important;
+  font-family: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-optical-sizing: auto;
+}
+html:not(.ee-editing) body.journal-rise main.read > p.jb-s,
+html:not(.ee-editing) body.journal-rise main.read > p.jb-c {
+  font-size: calc(17.5px * var(--fs,1.5094) * var(--jr-rf-scale, 1));
+  line-height: 1.8;
+  color: #e6dfd3;
+  text-shadow: none !important;
+  text-wrap: pretty;
+  hanging-punctuation: first;
+}
+html:not(.ee-editing) body.journal-rise main.read > .jb-s.jb-top,
+html:not(.ee-editing) body.journal-rise main.read > .jb-c.jb-top { padding-top: 34px !important; }
+html:not(.ee-editing) body.journal-rise main.read > .jb-s.jb-bot,
+html:not(.ee-editing) body.journal-rise main.read > .jb-c.jb-bot { padding-bottom: 36px !important; }
+
+/* Subtle editorial drop cap on the opening paragraph of Full Chronicle */
+html:not(.ee-editing) body.journal-rise main.read > h3#sec-full + p.jb-c::first-letter {
+  float: left; font-size: 3.15em; line-height: .84; padding: .06em .14em 0 0; font-weight: 400; color: #f3ece0;
+}
+/* Quiet scene break ornament inside Full Chronicle */
+html:not(.ee-editing) body.journal-rise main.read > hr.jb-c {
+  border: 0 !important; height: auto !important; margin: 2em auto !important; text-align: center; background: none !important;
+}
+html:not(.ee-editing) body.journal-rise main.read > hr.jb-c::after {
+  content: "\00b7\2003\00b7\2003\00b7"; color: rgba(201,191,169,.5); font-size: 14px; letter-spacing: .2em;
+}
+
+/* Warm Dusk reading surface */
+html[data-rt="dusk"]:not(.ee-editing) body.journal-rise main.read > .jb-s::before { background: #1f1b17; border-color: rgba(243,238,230,.2); }
+html[data-rt="dusk"]:not(.ee-editing) body.journal-rise main.read > .jb-c::before { background: #191613; border-color: rgba(243,238,230,.14); }
+html[data-rt="dusk"]:not(.ee-editing) body.journal-rise main.read > p.jb-s,
+html[data-rt="dusk"]:not(.ee-editing) body.journal-rise main.read > p.jb-c { color: #ece4d7; }
+
+/* Parchment / Paper daytime reading surface */
+html[data-rt="parchment"]:not(.ee-editing) body.journal-rise main.read > .jb-s::before { background: #eae1d0; border-color: rgba(42,35,28,.18); }
+html[data-rt="parchment"]:not(.ee-editing) body.journal-rise main.read > .jb-c::before { background: #f3ede2; border-color: rgba(42,35,28,.14); }
+html[data-rt="parchment"]:not(.ee-editing) body.journal-rise main.read > p.jb-s,
+html[data-rt="parchment"]:not(.ee-editing) body.journal-rise main.read > p.jb-c { color: #221e19; }
+html[data-rt="parchment"]:not(.ee-editing) body.journal-rise main.read > h3.jb-s,
+html[data-rt="parchment"]:not(.ee-editing) body.journal-rise main.read > h3.jb-c { color: #6a6054 !important; }
+html[data-rt="parchment"]:not(.ee-editing) body.journal-rise main.read > h3#sec-full + p.jb-c::first-letter { color: #1a1612; }
+html[data-rt="parchment"]:not(.ee-editing) body.journal-rise main.read > p.jb-s a.al-link,
+html[data-rt="parchment"]:not(.ee-editing) body.journal-rise main.read > p.jb-c a.al-link { text-decoration-color: rgba(120,90,48,.45) !important; }
+html[data-rt="parchment"]:not(.ee-editing) body.journal-rise main.read > p.jb-s a.al-link:hover,
+html[data-rt="parchment"]:not(.ee-editing) body.journal-rise main.read > p.jb-c a.al-link:hover { color: #7a5422 !important; text-decoration-color: rgba(122,84,34,.9) !important; }
+
+/* Minimal Aa reader control integrated directly into the top navbar beside Edit/Log out */
+html.ee-editing .jr-aa-wrap { display: none !important; }
+.jr-aa-wrap { position: relative; display: inline-flex; align-items: center; }
+.jr-aa {
+  height: auto; width: auto; border-radius: 0; border: 0; background: none;
+  padding: 6px 8px; cursor: pointer;
+  color: rgba(236,230,220,.72);
+  font: 500 12px/1 "Newsreader", Georgia, serif; letter-spacing: .06em; text-transform: none;
+  transition: color .18s;
+}
+.jr-aa:hover, .jr-aa:focus-visible, .jr-aa[aria-expanded="true"] { color: #fff; outline: none; }
+.jr-aa-pop { position: absolute; right: 0; top: calc(100% + 12px); bottom: auto; z-index: 30; min-width: 224px; padding: 12px 14px; border-radius: 12px;
+  background: rgba(10,10,10,.94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border: 1px solid rgba(243,238,230,.16); box-shadow: 0 12px 34px rgba(0,0,0,.65);
+  display: flex; flex-direction: column; gap: 10px; }
+.jr-aa-pop[hidden] { display: none; }
+.jr-aa-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.jr-aa-lbl { font: 500 10px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #8f8a82; }
+.jr-aa-seg { display: flex; gap: 4px; }
+.jr-aa-seg button { cursor: pointer; background: rgba(243,238,230,.05); border: 1px solid rgba(243,238,230,.14); border-radius: 999px;
+  padding: 5px 10px; color: #c9c2b6; font: 500 10.5px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase;
+  transition: color .15s, border-color .15s, background-color .15s; }
+.jr-aa-seg button:hover { color: #fff; border-color: rgba(243,238,230,.38); }
+.jr-aa-seg button.on { color: #f3eee6; background: rgba(243,238,230,.16); border-color: rgba(243,238,230,.52); }
+
+/* Resume pill accent */
+.jr-cue-btn.jr-resume { border-color: rgba(201,191,169,.42); color: #efe8dc; }
+
+@media (max-width: 800px) {
+  html:not(.ee-editing) body.journal-rise main.read > .jb-s,
+  html:not(.ee-editing) body.journal-rise main.read > .jb-c { padding-left: 20px !important; padding-right: 20px !important; }
+  html:not(.ee-editing) body.journal-rise main.read > p.jb-s,
+  html:not(.ee-editing) body.journal-rise main.read > p.jb-c { font-size: calc(16.5px * var(--fs,1.5094) * var(--jr-rf-scale, 1)); line-height: 1.74; }
+  .jr-aa-wrap { position: relative; }
+  .jr-aa { font-size: 12px; padding: 6px 6px; }
+}
+
+/* Minimal Chapter Covers grid toggle beside the dropdown pill + embossed 2:3 book cover grid modal */
+.jr-covers-btn {
+  display: inline-grid; place-items: center; width: 32px; height: 32px; padding: 0; margin-left: 2px;
+  border-radius: 50%; border: 1px solid rgba(243,238,230,.14);
+  background: rgba(7,7,7,.56); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  color: rgba(216,209,197,.78); cursor: pointer; pointer-events: auto;
+  transition: color .18s, border-color .18s, background-color .18s;
+}
+.jr-covers-btn svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.4; }
+.jr-covers-btn:hover, .jr-covers-btn:focus-visible, .jr-covers-btn[aria-expanded="true"] {
+  color: #f3e4c2; border-color: rgba(205,180,138,.6); background: rgba(12,12,11,.92); outline: none;
+}
+html.ee-editing .jr-covers-btn, html.ee-editing .jr-covers-modal { display: none !important; }
+
+.jr-covers-modal {
+  position: fixed; inset: 0; z-index: 40;
+  background: rgba(5,5,5,.86); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  overflow-y: auto; padding: 84px 24px 64px;
+}
+.jr-covers-modal[hidden] { display: none; }
+html.jr-covers-boot .jr-covers-modal { display: block !important; background: #070707; }
+html.jr-covers-boot .jr-stage, html.jr-covers-boot .jr-hero, html.jr-covers-boot main.read { visibility: hidden; }
+.jr-covers-sheet { max-width: 1180px; margin: 0 auto; }
+.jr-covers-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  margin-bottom: 24px; padding-bottom: 14px; border-bottom: 1px solid rgba(243,238,230,.12);
+}
+.jr-covers-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.jr-covers-right { display: flex; align-items: center; gap: 10px; }
+.jr-covers-views { display: inline-flex; gap: 4px; padding: 3px; border-radius: 999px; background: rgba(243,238,230,.04); border: 1px solid rgba(243,238,230,.12); }
+.jr-covers-views .jr-covers-tab { border-color: transparent; background: transparent; padding: 5px 11px; }
+.jr-covers-views .jr-covers-tab.on { border-color: rgba(205,180,138,.6); background: rgba(205,180,138,.16); }
+.jr-covers-tab {
+  padding: 6px 13px; border-radius: 999px;
+  background: rgba(243,238,230,.04); border: 1px solid rgba(243,238,230,.14);
+  color: #9c9486; cursor: pointer;
+  font: 500 10px/1 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: .18em; text-transform: uppercase; transition: all .18s;
+}
+.jr-covers-tab:hover { color: #f3eee6; border-color: rgba(243,238,230,.36); }
+.jr-covers-tab.on { color: #f5e7c9; border-color: #cdb48a; background: rgba(205,180,138,.15); }
+.jr-covers-close {
+  width: 34px; height: 34px; border-radius: 50%; padding: 0;
+  background: rgba(243,238,230,.04); border: 1px solid rgba(243,238,230,.16);
+  color: #d8d1c5; font-size: 20px; line-height: 1; cursor: pointer;
+  display: grid; place-items: center; transition: color .18s, border-color .18s;
+}
+.jr-covers-close:hover { color: #fff; border-color: rgba(205,180,138,.6); }
+
+.jr-covers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px 20px;
+}
+.jr-covers-modal.is-shelf { overflow-y: hidden; }
+.jr-covers-modal.is-shelf .jr-covers-sheet { max-width: none; }
+.jr-covers-modal.is-shelf .jr-covers-head { max-width: 1180px; margin: 0 auto 28px; }
+.jr-covers-modal.is-shelf .jr-covers-grid {
+  display: flex; flex-wrap: nowrap; align-items: center; gap: 32px;
+  overflow-x: auto; overflow-y: hidden; scroll-snap-type: none;
+  padding: 24px 48px 44px; cursor: grab;
+  scrollbar-width: thin; scrollbar-color: rgba(205,180,138,.36) transparent;
+}
+.jr-covers-modal.is-shelf .jr-covers-grid.is-drag { cursor: grabbing; user-select: none; }
+.jr-covers-modal.is-shelf .jr-covers-grid::-webkit-scrollbar { height: 6px; }
+.jr-covers-modal.is-shelf .jr-covers-grid::-webkit-scrollbar-thumb { background: rgba(205,180,138,.34); border-radius: 99px; }
+.jr-covers-modal.is-shelf .jr-book { flex: none; width: clamp(290px, 24vw, 370px); user-select: none; -webkit-user-drag: none; }
+.jr-covers-modal.is-shelf .jr-book img { pointer-events: none; -webkit-user-drag: none; user-select: none; }
+.jr-book {
+  position: relative; aspect-ratio: 2 / 3;
+  border-radius: 4px; overflow: hidden;
+  background: #0d0c0b;
+  border: 1px solid rgba(243,238,230,.12);
+  text-decoration: none; color: #f3eee6;
+  display: flex; flex-direction: column; justify-content: space-between;
+  transition: transform .26s cubic-bezier(.22,1,.36,1), border-color .22s;
+}
+.jr-book:hover {
+  transform: translateY(-6px);
+  border-color: rgba(205,180,138,.72);
+}
+.jr-book.on {
+  border-color: #cdb48a;
+  box-shadow: 0 0 0 1px #cdb48a;
+}
+.jr-book-art {
+  position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: center; opacity: 1; display: block;
+}
+.jr-book.is-custom {
+  background: #070707;
+  box-shadow: none;
+}
+.jr-book.is-custom .jr-book-top {
+  opacity: 0;
+  transform: translateY(-3px);
+  transition: opacity .22s ease, transform .22s ease;
+}
+.jr-book.is-custom:hover .jr-book-top,
+.jr-book.is-custom:focus-visible .jr-book-top {
+  opacity: 1;
+  transform: none;
+}
+.jr-book.is-custom.on {
+  border-color: #cdb48a;
+  box-shadow: 0 0 0 1px #cdb48a;
+}
+.jr-book-grad {
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(to bottom, rgba(7,7,7,.42) 0%, rgba(7,7,7,0) 26%, rgba(7,7,7,0) 64%, rgba(7,7,7,.78) 100%);
+}
+.jr-book-top {
+  position: relative; z-index: 4; padding: 14px 14px 0;
+  font: 500 8.5px/1.25 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: .22em; text-transform: uppercase; color: #f3e4c2;
+  text-shadow: 0 1px 3px rgba(0,0,0,.98), 0 2px 10px rgba(0,0,0,.92), 0 0 18px rgba(0,0,0,.82);
+}
+.jr-book-bot { position: relative; z-index: 4; padding: 0 14px 16px; }
+.jr-book-title {
+  margin: 0; font-family: "Newsreader", Georgia, serif;
+  font-size: 17px; line-height: 1.22; font-weight: 400; color: #f6f1e8;
+  text-shadow: 0 2px 8px rgba(0,0,0,.92);
+}
+.jr-book-tag {
+  margin-top: 5px; font: 400 8.5px/1.2 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: .16em; text-transform: uppercase; color: rgba(205,180,138,.8);
+}
+@media (max-width: 720px) {
+  .jr-covers-modal { padding: 68px 14px 48px; }
+  .jr-covers-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px; }
+  .jr-book-title { font-size: 14.5px; }
+}
+
+/* Chapter Book Cover Display:
+   Single unified Rise-to-Frontispiece morph on scroll (default).
+   At scroll=0 (--jr-m=0): classic lowered centered Rise title, cover hidden.
+   As you scroll (--jr-m: 0 -> 1): the same title block glides up & right while the crisp 2:3 cover
+   emerges beside it on the left into a centered Frontispiece — zero duplicate titles.
+   Aa toggle switches Front / Plate / Off. */
+.jr-front-art { display: none; }
+.jr-hero-copy { display: flex; flex-direction: column; align-items: center; }
+
+.jr-cover-plate {
+  display: none;
+  width: min(310px, 76vw);
+  aspect-ratio: 2 / 3;
+  margin: 28px auto 40px;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid rgba(243,238,230,.12);
+  box-shadow: 0 22px 58px rgba(0,0,0,.78);
+}
+.jr-cover-plate img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;
+}
+html[data-rc="plate"] .jr-cover-plate { display: block; }
+html.ee-editing .jr-cover-plate,
+html.ee-editing .jr-front-art { display: none !important; }
+
+/* Default ("front"): hide duplicate h2 in main so only ONE title ever exists */
+html:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) main.read.has-cover > h2.jr-std-h2 {
+  display: none !important;
+}
+
+/* Unified Rise -> Frontispiece choreographed cinematic morph inside sticky .jr-hero.has-cover */
+html:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover {
+  position: sticky;
+  top: var(--jr-mast, 72px);
+  height: calc(100vh - var(--jr-mast, 72px));
+  height: calc(100svh - var(--jr-mast, 72px));
+  display: grid;
+  grid-template-columns: clamp(240px, 26vw, 340px) minmax(0, 1fr);
+  column-gap: clamp(32px, 4.5vw, 56px);
+  align-items: center;
+  justify-items: start;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 28px;
+  perspective: 1400px;
+}
+html:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) main.read.has-cover {
+  margin-top: 60vh !important;
+}
+html:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover .jr-front-art {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid rgba(205,180,138,.18);
+  box-shadow: 0 18px 46px rgba(0,0,0,.6);
+  opacity: 0;
+  filter: blur(8px) brightness(.7);
+  transform: translate3d(-44px, 28px, -60px) rotateY(-14deg) scale(.9);
+  transform-origin: left center;
+  transition:
+    opacity .85s cubic-bezier(.22,1,.36,1) .08s,
+    transform .95s cubic-bezier(.16,1,.3,1) .05s,
+    filter .85s cubic-bezier(.22,1,.36,1) .08s,
+    box-shadow .95s ease .12s,
+    border-color .85s ease .12s;
+  will-change: opacity, transform, filter;
+}
+html.jr-morphed:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover .jr-front-art {
+  opacity: 1;
+  filter: blur(0) brightness(1);
+  transform: translate3d(0, 0, 0) rotateY(0deg) scale(1);
+  border-color: rgba(205,180,138,.36);
+  box-shadow: 0 32px 84px rgba(0,0,0,.88), 0 0 42px rgba(205,180,138,.14);
+}
+html:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover .jr-front-art img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;
+}
+html:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover .jr-hero-copy {
+  width: 100%;
+  align-items: center;
+  text-align: center;
+  transform: translate3d(-190px, 31vh, 0);
+  transition: transform .88s cubic-bezier(.16,1,.3,1);
+  will-change: transform;
+}
+html.jr-morphed:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover .jr-hero-copy {
+  transform: translate3d(0, 0, 0);
+}
+html:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover .jr-kicker {
+  transition: letter-spacing .85s cubic-bezier(.22,1,.36,1), color .6s ease;
+}
+html.jr-morphed:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover .jr-kicker {
+  color: #cdb48a;
+  letter-spacing: .38em;
+}
+@media (max-width: 820px) {
+  html:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+  }
+  html:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover .jr-front-art {
+    width: min(200px, 52vw);
+    transform: translate3d(0, 26px, 0) scale(.9);
+  }
+  html.jr-morphed:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover .jr-front-art {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  html:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover .jr-hero-copy {
+    transform: translate3d(0, 22vh, 0);
+  }
+  html.jr-morphed:not([data-rc="plate"]):not([data-rc="off"]):not(.ee-editing) .jr-hero.has-cover .jr-hero-copy {
+    transform: translate3d(0, 0, 0);
+  }
+}
 
 /* vs1: verse in journal chronicles (<blockquote class="verse">, one <p> per stanza, <br> per line).
    Set like a printed book's poetry: indented, italic, lines kept whole (a long line wraps with a deeper indent). */

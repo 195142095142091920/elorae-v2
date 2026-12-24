@@ -3,10 +3,8 @@
    generated copies stand in for, widens Plates + Lore past the reading column, and styles the
    plates row, ornament headings, drop cap and sticky side box. Hero, title and Dossier untouched. */
 html.cx-on body.art-codex #description,
-html.cx-on body.art-codex #lore > blockquote.art-quote,
 html.cx-on body.art-codex #lore > ul.art-facts,
 html.cx-on body.art-codex #related,
-html.cx-on.cx-dos body.art-codex #dossier > blockquote.art-quote,
 html.cx-on.cx-dos body.art-codex #dossier > ul.art-facts { display: none !important; }
 
 /* Wider band for Plates + Lore, centred on the reading column (same centre, rail or not). */
@@ -113,11 +111,187 @@ body.article .art-body .cx-links h4 { text-align: left; margin-bottom: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { .cx-row { scroll-behavior: auto; } .cx-pic, .cx-row > figure.cx-plate { transition: none; } }
 
-/* cx7: a Description that differs from the hero epithet stays visible (codex-layout.js sets html.cx-desc). */
-html.cx-on.cx-desc body.art-codex #description { display: block !important; }
+/* cx7: #description stays hidden beneath .art-sheet-head so epithet/description never doubles up. */
 /* cx7: a Lore whose first paragraph is empty still gets the drop cap on its first written paragraph. */
 html.cx-on body.art-codex #lore > p.art-life:first-of-type:empty + p.art-life::first-letter {
   float: left; font-size: 4.1em; line-height: .8; padding: .08em .12em 0 0; color: #cdb48a;
+}
+
+/* ==========================================================================
+   cx9 (2026-12-23): Editorial Article Layout Upgrade
+   1. Stationary editorial header (replaces title-travel.js sliding title)
+   2. Dossier collapsed into sleek inline metadata strip above Lore
+   3. Unified Newsreader optical serif + 720px measure + solid nav topfade
+   4. Compact 2-column Particulars grid on mobile + clean mobile chrome
+   ========================================================================== */
+
+/* Solid dark topfade behind fixed masthead so scrolling article text never ghosts behind nav */
+body.article::before {
+  content: ""; position: fixed; top: 0; left: 0; right: 0; height: 92px; z-index: 9;
+  pointer-events: none;
+  background: linear-gradient(to bottom, #070707 0%, #070707 52%, rgba(7,7,7,.84) 76%, rgba(7,7,7,0) 100%);
+  opacity: var(--ar-veil, 0);
+  transition: opacity .2s ease;
+}
+body.article > section.art-hero.no-art ~ main.art-body { position: relative; }
+html.ar-past body.article::before { opacity: 1; }
+
+/* Single-title cross-dissolve: hero title fades out cleanly in the first 40% of rise;
+   sheet editorial header fades & settles in smoothly after 45% so two titles never coexist. */
+html:not(.ee-editing) body.article > section.art-hero:not(.no-art) .art-title {
+  opacity: clamp(0, calc(1 - var(--ar-veil, 0) * 2.6), 1) !important;
+  transform: translateY(calc(clamp(0, var(--ar-veil, 0) * 2.6, 1) * -10px));
+  will-change: opacity, transform;
+}
+.art-sheet-head {
+  display: none; text-align: center; margin: 0 auto 6px; padding: 8px 16px 0; max-width: 720px;
+}
+html.cx-on body.article > section.art-hero:not(.no-art) ~ main.art-body > .art-sheet-head {
+  display: block;
+  --sh-p: clamp(0, calc((var(--ar-veil, 0) - 0.42) / 0.42), 1);
+  opacity: var(--sh-p);
+  transform: translateY(calc((1 - var(--sh-p)) * 16px));
+  will-change: opacity, transform;
+}
+html.ar-past.cx-on body.article > section.art-hero:not(.no-art) ~ main.art-body > .art-sheet-head {
+  opacity: 1; transform: none;
+}
+html.ee-editing .art-sheet-head { display: none !important; }
+.art-sheet-name {
+  margin: 0; font-family: "Newsreader", "Iowan Old Style", Georgia, serif;
+  font-weight: 400; font-size: clamp(32px, 4.2vw, 48px); line-height: 1.1;
+  letter-spacing: .04em; color: #f3eee6;
+}
+.art-sheet-ep {
+  margin: 10px 0 0; font: 500 11px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: .28em; text-transform: uppercase; color: #cdb48a;
+}
+
+/* Sleek inline Dossier metadata strip directly beneath editorial header */
+html.cx-on:not(.cx-dos):not(.ee-editing) body.art-codex #dossier {
+  margin: 0 auto 30px; padding: 0 16px 18px; max-width: 720px; text-align: center;
+  border-bottom: 1px solid rgba(243,238,230,.12);
+}
+html.cx-on:not(.cx-dos):not(.ee-editing) body.art-codex #dossier > h2 { display: none; }
+html.cx-on:not(.cx-dos):not(.ee-editing) body.art-codex #dossier dl.art-dossier {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline;
+  gap: 6px 22px; margin: 0; padding: 0; border: 0;
+}
+html.cx-on:not(.cx-dos):not(.ee-editing) body.art-codex #dossier dl.art-dossier dt {
+  display: none;
+}
+html.cx-on:not(.cx-dos):not(.ee-editing) body.art-codex #dossier dl.art-dossier dd {
+  margin: 0; padding: 0; font-family: "Newsreader", Georgia, serif;
+  font-size: 16px; line-height: 1.5; color: #b7b0a4;
+}
+/* Hide first dd (Name) when it duplicates the stationary header above */
+html.cx-on:not(.cx-dos):not(.ee-editing) body.article > section.art-hero:not(.no-art) ~ main.art-body #dossier dl.art-dossier dt:first-of-type + dd {
+  display: none;
+}
+html.cx-on:not(.cx-dos):not(.ee-editing) body.art-codex #dossier dl.art-dossier dd a {
+  color: #cdb48a; text-decoration: none; border-bottom: 1px solid rgba(205,180,138,.32);
+  padding-bottom: 1px; transition: color .2s, border-color .2s;
+}
+html.cx-on:not(.cx-dos):not(.ee-editing) body.art-codex #dossier dl.art-dossier dd a:hover {
+  color: #f3eee6; border-bottom-color: rgba(243,238,230,.6);
+}
+
+/* Unified Newsreader book typography & comfortable 720px reading measure */
+@media (min-width: 801px) {
+  html.cx-on body.art-codex #lore,
+  html.cx-on.cx-dos body.art-codex #dossier {
+    grid-template-columns: 96px minmax(0, 720px) 280px;
+    column-gap: 44px;
+  }
+}
+html.cx-on body.art-codex #lore p.art-life,
+html.cx-on.cx-dos body.art-codex #dossier p.art-life {
+  font-family: "Newsreader", "Iowan Old Style", Georgia, serif;
+  font-optical-sizing: auto;
+  font-size: clamp(18px, 1.3vw, 20px);
+  line-height: 1.78;
+  color: #e6dfd4;
+}
+html.cx-on body.art-codex .cx-side {
+  font-family: "Newsreader", "Iowan Old Style", Georgia, serif;
+  border-color: rgba(243,238,230,.12);
+  background: rgba(7,7,7,.52);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+html.cx-on body.art-codex .cx-facts li {
+  font-size: 15.5px; line-height: 1.4; padding: 8px 0;
+}
+
+/* Top-of-article Chronicle Quotes: light, delicate, smaller than body text, italicized epigraphs */
+html.cx-on body.art-codex #lore > blockquote.art-quote {
+  display: block;
+  margin: 0 0 14px;
+  padding: 2px 0 2px 18px;
+  border: 0;
+  border-left: 1px solid rgba(205,180,138,.36);
+  background: transparent;
+  border-radius: 0;
+  text-align: left;
+}
+html.cx-on body.art-codex #lore > blockquote.art-quote:nth-of-type(n+4) {
+  display: none;
+}
+html.cx-on body.art-codex #lore > blockquote.art-quote:last-of-type {
+  margin-bottom: 34px;
+}
+html.cx-on body.art-codex #lore > blockquote.art-quote:last-of-type::after {
+  content: "";
+  display: block;
+  width: min(240px, 52%);
+  height: 1px;
+  margin: 26px auto 0;
+  background: linear-gradient(90deg, transparent, rgba(205,180,138,.38), transparent);
+}
+html.cx-on body.art-codex #lore > blockquote.art-quote p {
+  margin: 0;
+  font-family: "Newsreader", "Iowan Old Style", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(13.5px, 1vw, 15px);
+  line-height: 1.62;
+  color: rgba(235,228,215,.80);
+}
+html.cx-on body.art-codex #lore > blockquote.art-quote cite {
+  display: block;
+  margin-top: 6px;
+  font: 400 9.5px/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: rgba(162,154,141,.76);
+  font-style: normal;
+}
+html.cx-on body.art-codex #lore > blockquote.art-quote cite a {
+  color: rgba(205,180,138,.84);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(205,180,138,.28);
+  padding-bottom: 1px;
+  transition: color .2s, border-color .2s;
+}
+html.cx-on body.art-codex #lore > blockquote.art-quote cite a:hover {
+  color: #f3eee6;
+  border-bottom-color: rgba(243,238,230,.65);
+}
+
+/* Mobile hierarchy: compact 2-column Particulars grid + hide admin buttons on phones */
+@media (max-width: 800px) {
+  body.article::before { height: 74px; }
+  .art-sheet-head { margin-bottom: 14px; }
+  .art-sheet-name { font-size: 30px; }
+  html.cx-on body.art-codex .cx-side { padding: 18px 16px; margin: 0 0 28px; }
+  html.cx-on body.art-codex .cx-facts {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px;
+  }
+  html.cx-on body.art-codex .cx-facts li { font-size: 14px; padding: 7px 0; }
+  body.article .v2-edit-btn,
+  body.article .v2-logout-btn,
+  body.article .nav-edit,
+  body.article .nav-logout { display: none !important; }
 }
 
 /* cx6: edit mode (html.cx-edit) keeps the Art column beside the lore text; the text keeps its reading column (an empty column

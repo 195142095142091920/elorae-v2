@@ -64,12 +64,18 @@
     var p = t.parentElement;
     return !!p && !p.closest(SKIP);
   }
+  var firstOnly = !!(doc.body && doc.body.classList.contains("journal-page"));
+  var seenSlugs = null;
   function linkText(t) {
     var s = t.nodeValue, m, last = 0, frag = null, n = 0;
     rx.lastIndex = 0;
     while ((m = rx.exec(s))) {
       var start = m.index + m[1].length, word = m[2], slug = slugFor(word);
       if (!slug) continue;
+      if (firstOnly && seenSlugs) {
+        if (seenSlugs[slug]) { rx.lastIndex = start + word.length; continue; }
+        seenSlugs[slug] = 1;
+      }
       frag = frag || doc.createDocumentFragment();
       if (start > last) frag.appendChild(doc.createTextNode(s.slice(last, start)));
       var a = doc.createElement("a");
@@ -85,6 +91,7 @@
     return n;
   }
   function linkIn(node) {
+    if (firstOnly && node.nodeType === 1 && node.tagName === "H3") { seenSlugs = {}; return 0; }
     if (node.nodeType === 3) return accept(node) ? linkText(node) : 0;
     var list = [], w = doc.createTreeWalker(node, NodeFilter.SHOW_TEXT, { acceptNode: function (t) { return accept(t) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT; } });
     while (w.nextNode()) list.push(w.currentNode);
@@ -98,6 +105,8 @@
     if (stopped || editing() || !map) return;
     var t0 = performance.now();
     if (!build()) return;
+    firstOnly = !!(doc.body && doc.body.classList.contains("journal-page"));
+    seenSlugs = firstOnly ? {} : null;
     var me = ++pass, blocks = [], i = 0, n = 0;
     Array.prototype.forEach.call(doc.querySelectorAll(SCOPE), function (s) { blocks.push.apply(blocks, s.childNodes); });
     (function slice() {
